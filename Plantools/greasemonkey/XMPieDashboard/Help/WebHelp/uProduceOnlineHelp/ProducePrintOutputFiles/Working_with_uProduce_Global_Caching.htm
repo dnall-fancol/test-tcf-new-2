@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Working_with_uProduce_Global_Caching</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\User Guide\FM\ProducePrintOutputFiles.fm" />
+ <link rel="stylesheet" href="ProducePrintOutputFiles.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Producing Print Output Files\nWorking with Global Caching\nWorking with uProduce Global Caching");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction.htm\">Producing Print Output Files<\/a> &gt; <a href=\"Working_with_Global_Caching.htm\">Working with Global Caching<\/a> &gt; Working with uProduce Global Caching<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_82226_Working_with"></a>Working with uProduce Global Caching</p>
+ <p class="FM_bBody">The uProduce Global Caching feature caches the graphic descriptions of reusable elements in the process of <span class="FM_Emphasis">producing</span> Print Output files. This feature is available for PPML, Scitex VPS, Xerox VIPP, PostScript and Optimized PDF Print Output formats.</p>
+ <p class="FM_bBody">The following sections provide instructions on <a href="#XREF_69967_Enabling_uProduce">Enabling uProduce Global Caching</a>&#160;and on <a href="#XREF_48743_Clearing_the_RIP">Clearing uProduce Global Caching (Temporary Files)</a>.</p>
+ <p class="FM_h3Heading3"><a name="XREF_69967_Enabling_uProduce"></a>Enabling uProduce Global Caching</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the uProduce Dashboard, select a Document you intend to produce multiple times and click <span class="FM_ScreenObject">Process</span>.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>On the <span class="FM_ScreenObject">Process</span>&#160;page, go to the <span class="FM_ScreenObject">Advanced Parameters</span>&#160;section and check <span class="FM_ScreenObject">Use uProduce Global Caching</span>.</p>
+ <p class="FM_n1Num1Mid">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Click <span class="FM_ScreenObject">Submit</span>. </p>
+ <p class="FM_bBody">While the job is being processed for the first time, reusable content is identified and saved along with uProduce’s temporary files. The next time you process this Document, this content will be reused. In addition, any new content created by the current job will be added to the temporary files.</p>
+ <p class="FM_h3Heading3"><a name="XREF_48743_Clearing_the_RIP"></a>Clearing uProduce Global Caching (Temporary Files)</p>
+ <p class="FM_bkBodyKeepWithNext">The temporary files created by uProduce Global Caching feature take up disk space. It is recommended to clear the temporary files periodically to ensure you have sufficient disk space to complete the production successfully. The following procedure explains how to clear the uProduce Global Cache.</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Login to uProduce as an administrator.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Click the <span class="FM_ScreenObject">Settings</span>&#160;button. </p>
+ <p class="FM_c1Cont1">The <span class="FM_ScreenObject">Settings</span> page is displayed.</p>
+ <p class="FM_n1Num1Mid">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>On the <span class="FM_ScreenObject">Temporary Files </span>page, click the <span class="FM_ScreenObject">Delete</span> button.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Introduction.htm#XREF_18882_Introduction">Introduction</a>&#160;</p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipients.htm#XREF_40422_Recipients_Range">Recipients</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Range.htm#XREF_84750_Range_verify">Range</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Production_and_Deployment.htm#XREF_98087_Production_and">Production and Deployment</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Tracking.htm#XREF_30550_Tracking">Tracking</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Policies.htm#XREF_19113_Policies">Policies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Copies.htm#XREF_26185_Copies">Copies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Imposition.htm#XREF_88009_Imposition">Imposition</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Parameters.htm#XREF_19570_Advanced_Parameters">Advanced Parameters</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="JDF.htm#XREF_95245_JDF">JDF</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Working_with_Global_Caching.htm#XREF_55263_Working_with">Working with Global Caching</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+.contextMenu {
+	position: absolute;
+	width: 120px;
+	z-index: 99999;
+	border: solid 1px #CCC;
+	background: #EEE;
+	padding: 0px;
+	margin: 0px;
+	display: none;
+}
+
+.contextMenu LI {
+	list-style: none;
+	padding: 0px;
+	margin: 0px;
+}
+
+.contextMenu A {
+	color: #333;
+	text-decoration: none;
+	display: block;
+	line-height: 20px;
+	height: 20px;
+	background-position: 6px center;
+	background-repeat: no-repeat;
+	outline: none;
+	padding: 1px 5px;
+	padding-left: 28px;
+}
+
+.contextMenu LI.hover A {
+	color: #FFF;
+	background-color: #3399FF;
+}
+
+.contextMenu LI.disabled A {
+	color: #AAA;
+	cursor: default;
+}
+
+.contextMenu LI.hover.disabled A {
+	background-color: transparent;
+}
+
+.contextMenu LI.separator {
+	border-top: solid 1px #CCC;
+}
+
+.contextMenu LI.edit A { background-image: url(images/page_white_edit.png); }
+.contextMenu LI.cut A { background-image: url(images/cut.png); }
+.contextMenu LI.copy A { background-image: url(images/page_white_copy.png); }
+.contextMenu LI.copy-blue A { background-image: url(../../images/copy.png); }
+.contextMenu LI.paste A { background-image: url(images/page_white_paste.png); }
+.contextMenu LI.delete A { background-image: url(images/page_white_delete.png); }
+.contextMenu LI.quit A { background-image: url(images/door.png); }
+
+.contextMenu LI.add A { background-image: url(images/add.png); }
+.contextMenu LI.linkDashboard A { background-image: url(../../images/icons/board16.png); }
+.contextMenu LI.linkImageReport A { background-image: url(../../images/camera216.png); }
+.contextMenu LI.linkAnnotationCenter A { background-image: url(../../images/annotation_center.png); }
+.contextMenu LI.linkJJ A { background-image: url(../../images/job_bag.png); }
+.contextMenu LI.getGroupHistory A { background-image: url(../../images/history-icon.png); }
+.contextMenu LI.getDesignMaster A { background-image: url(../../images/eye.png); }
+.contextMenu LI.updateGroupPriority A { background-image: url(../../images/priority-red16.png); }
+.contextMenu LI.approve A { background-image: url(../../images/flag_green.png); }
+.contextMenu LI.cardLevel A { background-image: url(../../images/card-level.png); }
+.contextMenu LI.report A { background-image: url(../../images/reporticon.png); }
+.contextMenu LI.override A { background-image: url(../../images/override.png); }
+.contextMenu LI.truck A { background-image: url(../../images/ship_small.png); }
+.contextMenu LI.updateBackground A { background-image: url(../../images/background.png); }
+.contextMenu LI.linkSchedule A { background-image: url(../../images/calendar_sm.png); }
+.contextMenu LI.linkDataRepository A { background-image: url(../../images/reporticon.png); }
+.contextMenu LI.linkOSLE A { background-image: url(../../images/SL16x16.png); }
+.contextMenu LI.linkToImpo A { background-image: url(../../images/chain-link.png); }
+.contextMenu LI.forceShowAfterImpo A { background-image: url(images/page_white_paste.png); }
+.contextMenu LI.linkPU A { background-image: url(../../images/minipu.png); }

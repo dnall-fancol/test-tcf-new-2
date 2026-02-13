@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Recipient_Table_Selection</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\AdaptDSForWeb.fm" />
+ <link rel="stylesheet" href="AdaptDSForWeb.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Adapting Data Source for Web\nRecipient Table Selection");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"AdaptDSForWeb.htm\">Adapting Data Source for Web<\/a> &gt; Recipient Table Selection<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_60178_Recipient_Table"></a>Recipient Table Selection</p>
+ <p class="FM_h3Heading3">Recipients Step</p>
+ <p class="FM_bBody">The <span class="FM_ScreenObject">Recipients</span> step enables you to configure which of the Data Source's Recipient Tables will be adapted for use in Web Campaigns. Recipient Tables contain a list of the Campaign's Recipients. A Recipient Table is a critical component of any uProduce Campaign: any Campaign must include at least one Recipient Table. </p>
+ <p class="FM_bBody">In this step, select one or more Recipient Tables that you wish to use in your Campaign, by marking the checkbox left of of the <span class="FM_ScreenObject">Table Name</span> column. The table list contains the tables that you have previously defined as Recipient Tables in the <span class="FM_ScreenObject">Data Source Details</span>&#160;page. Make sure you are selecting the correct table by inspecting the number of Recipients in the table.</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="border-spacing: 0;float: alignleft; width: 325.46pt;" cellspacing="0">
+  <tr style=" height : 48.00pt;">
+  <td style="width : 18.000pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteIcon">&nbsp;</p>
+</td>
+  <td style="width : 307.464pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteText"><span class="FM_Bold">Note: </span>Adapting Data Source for Web Wizard adds the XMPieRecipientKey both to the Recipient Table and to the Plan’s Schema. Therefore, Recipient Tables that are not selected to be adapted for Web will become unmapped. </p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_bBody">If no Recipient Table is detected in the Data Source, it is not possible adapt this Data Source for Web. Go back to the <span class="FM_ScreenObject">Data Source Details</span>&#160;page and click <span class="FM_ScreenObject">Add tables</span>&#160;to define at least one Recipient Table</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="border-spacing: 0;float: alignleft; width: 324.50pt;" cellspacing="0">
+  <tr style=" height : 36.00pt;">
+  <td style="width : 26.678pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteIcon">&nbsp;</p>
+</td>
+  <td style="width : 297.822pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteText"><span class="FM_Bold">Note: </span>It is possible to adapt for web Recipient Tables that do not match the Recipient Schema in the Plan. However, you will still need to map them to the Plan before use. </p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_h3Heading3">About Local Data Sources</p>
+ <p class="FM_bBody">Local Data Sources enable using file-based data in uProduce Web Campaigns.</p>
+ <p class="FM_bBody">File-based data, such as Excel, Access, or CSV files, is not suited for the demands of Web Campaigns. uProduce enables importing such file-based data into a dedicated data storage space as Local Data Sources, thus enabling using it in Web Campaigns. </p>
+ <p class="FM_bBody">Local Data Sources can be exported from uProduce to any supported file-based format.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Sample_Resulting_URL.htm#XREF_11818_Sample_Resulting">Sample Resulting URL</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

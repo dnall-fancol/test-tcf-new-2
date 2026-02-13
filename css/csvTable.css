@@ -1,0 +1,47 @@
+/* CSS Document */
+.csvTable
+{
+	border-collapse: collapse;
+}
+
+.csvCaption
+{
+	padding: 2px 3px;
+	background-color: #999;
+	color: #FFF;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+.csvTrHead
+{
+	
+}
+
+
+.csvTh
+{
+	border: solid 1px #999;
+	padding: 2px 3px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	background-color: #F5F5F5;
+}
+
+
+
+.csvTrData
+{
+	
+}
+
+
+.csvTd
+{
+	border: solid 1px #CCC;
+	padding: 2px 3px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+}
+

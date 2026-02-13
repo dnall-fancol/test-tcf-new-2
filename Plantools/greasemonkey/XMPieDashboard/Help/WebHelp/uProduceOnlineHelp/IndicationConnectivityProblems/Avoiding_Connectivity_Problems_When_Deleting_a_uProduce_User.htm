@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Avoiding_Connectivity_Problems_When_Deleting_a_uProduce_User</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\IndicationConnectivityProblems.fm" />
+ <link rel="stylesheet" href="IndicationConnectivityProblems.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Handling Connectivity Issues\nAvoiding Connectivity Problems When Deleting a uProduce User");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"IndicationConnectivityProblems.htm\">Handling Connectivity Issues<\/a> &gt; Avoiding Connectivity Problems When Deleting a uProduce User<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_67728_Avoiding"></a>Avoiding Connectivity Problems When Deleting a uProduce User</p>
+ <p class="FM_bfBodyAfterHeading">Deleting a uProduce user whose credentials are used to access other applications (RURL Wizard, uStore, Circle or any other custom applications using uProduce API) may cause connectivity problems.</p>
+ <p class="FM_bfBodyAfterHeading">For more information on possible connectivity problems, see <a href="Indication_of_Connectivity_Problems.htm#XREF_75256_Indication_of">Indication of Connectivity Problems</a>.</p>
+ <p class="FM_bBody">&nbsp;</p>
+ <p class="FM_prProcedure">To prevent these connectivity problems, perform the following steps before deleting this user:</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a name="XREF_39262_1_Pass_the_user_s"></a>Pass the user’s access permissions to another uProduce user</p>
+ <p class="FM_n2fNum2First">a.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Create a new user or use another existing user.</p>
+ <p class="FM_n2Num2Mid">b.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the <span class="FM_ScreenObject">Users</span>&#160;tab, select a user and click <span class="FM_ScreenObject">Edit</span>.</p>
+ <p class="FM_n2lNum2Last">c.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the <span class="FM_ScreenObject">Can View Accounts</span>&#160;list, grant this user the access to all Accounts of the user that you wish to delete.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a name="XREF_30805_2_Configure_the"></a>Configure the access permissions of the new user in the relevant applications</p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">RURL Wizard</span></p>
+ <p class="FM_n3fNum3First">i.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Login to the RURL Wizard with the new/another existing user.</p>
+ <p class="FM_n3Num3Mid">ii.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Configure</span> all sites created by the user that you wish to delete.</p>
+ <p class="FM_b2Bul2Mid" style="font-weight : bold;"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold" style="font-weight : bold; "><b>uStore</b></span></p>
+ <p class="FM_n3fNum3First">i.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Login to uStore as administrator.</p>
+ <p class="FM_n3Num3Mid">ii.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In all stores defined by the user that you wish to delete, open the <span class="FM_ScreenObject">Store Setup</span>&#160;page and change the <span class="FM_ScreenObject">User </span>and <span class="FM_ScreenObject">Password</span>&#160;fields to match the new uProduce user configuration.</p>
+ <p class="FM_b2Bul2Mid" style="font-weight : bold;"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold" style="font-weight : bold; "><b>Circle</b></span></p>
+ <p class="FM_n3fNum3First">i.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Change the <span class="FM_ScreenObject">User Name</span>&#160;and <span class="FM_ScreenObject">Password</span>&#160;in the <span class="FM_ScreenObject">uProduce System</span>&#160;dialog. This must be done once per Circle Agent.</p>
+ <p class="FM_n3Num3Mid">ii.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Change <span class="FM_ScreenObject">User Name</span>&#160;and <span class="FM_ScreenObject">Password</span>&#160;in the <span class="FM_ScreenObject">uProduce Campaign</span>&#160;dialog. This must be done in each Circle Project which used the user name/password of the user you wish to delete.</p>
+ <p class="FM_b2lBul2Last" style="font-weight : bold;"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold" style="font-weight : bold; "><b>In any other custom applications using uProduce API</b></span></p>
+ <p class="FM_c2Cont2">Change the ‘<span class="FM_ScreenObject">uProduce User Name</span>’ and ‘<span class="FM_ScreenObject">uProduce Password</span>’ in any API defined by the user that you wish to delete.</p>
+ <p class="FM_n1lNum1Last">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Return to uProduce</p>
+ <p class="FM_c1Cont1">Now you can delete the uProduce user without causing any connectivity problems.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Indication_of_Connectivity_Problems.htm#XREF_75256_Indication_of">Indication of Connectivity Problems</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Solving_Connectivity_Problems_After_Changing_User_Credentials.htm#XREF_98037_Solving">Solving Connectivity Problems After Changing User Credentials in uProduce</a></p>
+ <p class="FM_c1Cont1">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

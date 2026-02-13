@@ -1,0 +1,26 @@
+<%@ master language="C#" autoeventwireup="true" inherits="DashboardNoHeaderMaster, App_Web_dashboardnoheadermaster.master.cdcab7d2" %>
+<%@ Register Src="UIControls/XMPieTitle.ascx" TagName="XMPieTitle" TagPrefix="xmpie" %>
+<%@ Register Src="UIControls/MasterJS.ascx" TagName="MasterJS" TagPrefix="xmpie" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head id="Head1" runat="server">
+    <xmpie:XMPieTitle ID="XMPieTitle1" runat="server" />
+    <script src="/XMPieDashboard/Handlers/LoadScripts.ashx?Scripts=jQuery/jQuery-Latest.min%2cjQuery/UI/ui.core.min%2cjQuery/UI/ui.tabs.min%2cjQuery/UI/ui.dialog.min%2cjQuery/UI/ui.draggable.min%2cjQuery/Plugins/jquery.printElement.min%2cJsonParser.min%2cXMPiEScripts.min&BuildNum=<!-- #include virtual='/XmpieDashboard/BuildNumber.txt' -->" language="javascript" type="text/javascript"></script>
+    <link rel="stylesheet" href="/XMPieDashboard/Styles/jQueryUI/ui.all.css" type="text/css"/>  
+	<link rel="stylesheet" href="/XMPieDashboard/app_themes/default/select2.css" type="text/css"/>
+</head>
+<body id="NoHeaderMasterBody" style="height:100%;" onload="gUploadStarted=0;ResizeDiv();">
+    <form id="form1" runat="server" class="form1">
+    <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <asp:PlaceHolder runat="server" id="plhWaitingDiv"></asp:PlaceHolder>
+        <div  >            
+            <asp:contentplaceholder id="MainContentPlaceHolder" runat="server">
+            </asp:contentplaceholder>
+        </div>
+    </form>
+</body>
+</html>
+
+<xmpie:MasterJS ID="MasterJS1" runat="server" />

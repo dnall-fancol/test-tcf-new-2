@@ -1,0 +1,1 @@
+<%@ WebService Class=XMPieWSAPI.SheetSize_SSP %>

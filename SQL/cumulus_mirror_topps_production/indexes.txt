@@ -1,0 +1,16 @@
+#Indexes[0]
+
+* PRIMARY RECORD_ID
+* INDEX NameNoExt(14)
+* INDEX FileFormat(20)
+* INDEX originals
+* INDEX DetailsCollector(50)
+
+[0] Must look up 'cudbm_assetrecords' column names in 'cudbm_lay_assetrecords', then add indexes to 'cudbm_assetrecords' by FID value. (With the exception of 'RECORD_ID'.)
+
+
+#Examples (should work if FIDs match)
+ALTER TABLE  `cumulus_mirror_topps_production`.`cudbm_assetrecords` ADD INDEX  `idx_namenoext` (  `FID_47656e4d` ( 14 ) );
+ALTER TABLE  `cumulus_mirror_topps_production`.`cudbm_assetrecords` ADD INDEX  `idx_fileformat` (  `FID_46466d74` ( 20 ) );
+ALTER TABLE  `cumulus_mirror_topps_production`.`cudbm_assetrecords` ADD INDEX  `idx_originals` (  `FID_47656e30` );
+ALTER TABLE  `cumulus_mirror_topps_production`.`cudbm_assetrecords` ADD INDEX  `idx_detailscollector` (  `FID_47656e56` ( 50 ) );

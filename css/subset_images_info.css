@@ -1,0 +1,119 @@
+.image_warning_wrap img {
+    width: 16px;
+}
+
+.green_color_text {
+    background-color: #e2fbdb !important;
+}
+
+#rex_image_view_printable_csv {
+    margin-left: 15px;
+}
+
+#rex_image_view_printable_csv:hover {
+    cursor: pointer;
+}
+
+.show_annotations_on_click:hover {
+    cursor: pointer;
+}
+
+.anno_details_pu {
+    display: block;
+    margin-bottom: 10px !important;
+}
+
+.subset_is_dnc {
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.is_dnc_row {
+    float: right;
+    font-weight: 900;
+    margin-right: 5px;
+    color: #df2c26;
+}
+
+.dnc_row_hilight {
+    opacity: .50;
+}
+
+.subset_retouch_vendor, .project_effects {
+    margin-right: 15px;
+}
+
+#dropdown_filters {
+    display: block;
+    clear: both;
+    width: 300px;
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    margin-top: 15px;
+    z-index: 12;
+    height: auto;
+}
+
+#main_content {
+    width: 99% !important;
+}
+
+.image_plate_side_title {
+    font-weight: 900;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.image-status-rejected {
+    color: red;
+    font-weight: 900;
+}
+
+.main_label {
+    font-weight: 900;
+    font-size: 12px;
+    margin-right: 7px;
+}
+
+#main_table {
+    margin-top: 10px;
+}
+
+#main_table thead th.source-col-header {
+    color: dodgerblue;
+}
+
+#image_filters {
+    margin-top: 10px;
+    width: 100%;
+    clear: both;
+    display: block;
+}
+
+#image_filters > div {
+    display: inline;
+    margin-right: 20px;
+}
+
+#image_filters span {
+    margin-right: 10px;
+}
+
+img.view_licensor_image {
+    width: 12px;
+    height: 12px;
+}
+
+#tpia_pu_status_filter_wrap {
+    display: inline;
+}
+
+#target_date {
+    margin-right: 10px;
+}
+
+#board_toggle {
+    margin-right: 4px;
+}

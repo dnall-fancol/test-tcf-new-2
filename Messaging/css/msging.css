@@ -1,0 +1,197 @@
+@import url("button_style.css");
+table img { height: 16px; padding-right: 5px; }
+.msg_reply, .msg_delete { cursor: pointer; }
+#message_menu { margin-bottom: 15px; width: 58%; float: left; }
+#currentTypeName { float: right; width: 41%; margin-top: 12px; }
+#currentTypeName a, #currentTypeName p { float: right; text-align: right; }
+#right_box #recipientsTable_wrapper input { display: inline !important; }
+#recipientsTable_paginate { float: right !important; clear: right; }
+.msg_close:hover { cursor: pointer; }
+
+/*.DesignSubmission, .Showstopper, .GeneralMessage { font-weight: 600; }
+.DesignSubmission { color: #666; }
+.Showstopper { color: red; }
+.GeneralMessage { color: green; }*/
+.msg_hide { cursor: pointer; }
+
+.messageStat { border: 1px dotted #666; margin-left: 30px; padding: 2px 5px; margin-bottom: 3px; font-size: 10px; float: right; }
+
+#inbox_body .subject a, #inbox_body .author a { color: #666; text-decoration: none; }
+#inbox_body .subject a { color: #067EBD; }
+
+input, select { margin-top: 8px !important; }
+
+select { margin-right: 15px !important;}
+
+#messaging_box_menu {
+    float: left; 
+    clear: left;
+}
+
+#system_messages {
+	margin-top: 60px;
+	height: 240px !important;
+	width: 370px !important;
+	overflow: auto;
+}
+
+#system_messages h6 {
+	display: block;
+}
+
+#system_messages a {
+	text-decoration: none;
+	color: #067EBD;
+}
+#system_messages a:hover {
+	text-decoration: underline;
+}
+
+#system_messages .type {
+	margin-top: 10px;
+	font-weight: 900;
+}
+
+#system_messages .date {
+	font-weight: 300;
+	padding-left: 10px;
+}
+
+#system_messages .info {
+	display: block;
+	margin-left: 20px;
+}
+
+.add_to_button {
+	background: no-repeat 0px -2px url(../../ObjectManagementTools/ui/add.png); 
+    padding-left: 20px; 
+    margin-top: 5px;
+	text-decoration: none;
+	color: #067EBD;
+	font-size: 12px;
+}
+
+.add_to_button:hover {
+	text-decoration: underline;
+}
+
+#no_messages a {
+	border-bottom: 1px dotted #067EBD;
+	text-decoration: none;
+	color: #067EBD;
+	font-size: 11px;
+}
+
+#no_messages a:hover {
+	border-bottom: none;
+}
+
+#messaging_box_menu a {
+    text-decoration: none;
+    font-size: 12px;
+    color: #067EBD;
+}
+
+#messaging_box_menu a:hover {
+    border-bottom: 1px dotted #067EBD;
+}
+
+#message_menu a, #currentTypeName a {
+    font-size: 13px;
+    color: #666;
+    font-weight: 900;
+    text-decoration: none;
+    margin-right: 25px;
+}
+
+#msgingProjects td {
+	padding: 2px 5px;
+	
+}
+
+#msgingProjects .projectCode {
+	font-weight: 900;
+	color: #333;
+}
+
+#msgingProjects .projectName {
+	font-weight: 900;
+	color: #666;
+}
+
+#msgingProjects a {
+	text-decoration: none;
+}
+
+#msgingProjects a:hover {
+	text-decoration: underline;
+}
+
+.projectCode, .subsetCode, .cardCode { font-size: 11px; }
+.cardCode { color: #067EBD; border: 1px dotted #666; margin-left: 15px; padding: 2px 5px 2px 5px; font-size: 11px; }
+
+.hasReply { color: red; }
+.isAddressed { color: green; }
+
+#message_menu a:hover, #currentTypeName a:hover {
+}
+
+#left_box { float: left; width: 540px !important; }
+
+#right_box { float: right; margin-right: 10px !important; width: 330px; }
+
+#message_menu a img {
+    margin-right: 5px;
+    height: 26px; 
+}
+
+#recipientsTable {
+    width: 190px;
+    float: right; 
+}
+
+#messaging_center { margin-top: 20px !important; }
+
+.addRecipient { color: #666; }
+
+#recipientsTable_length, #recipientsTable_info { display: none; }
+
+#recipientsTable_filter { width: 100%; margin-bottom: 10px; margin-top: 15px; }
+
+#recipientsList { display: block; max-width: 550px !important;  }
+
+.emailInList { display: block; }
+
+.projectBox, .subsetBox { letter-spacing: 0px; }
+.subsetBox { margin-left: 15px; }
+
+h6 { font-size: 11px; padding: 0 !important; margin: 0 !important;}
+
+h6 a { color: inherit; text-decoration: none; }
+
+h6 .projectName, h6 .subsetName { color: #666; font-size: 10px; margin-left: 7px; }
+
+h6 a:hover { text-decoration: underline; }
+
+.latestMessage { display: block; margin-top: 2px; padding-bottom: 5px; }
+.messageSubject { color: #067EBD; text-decoration: none; }
+.messageSubject:hover { text-decoration: underline; }
+.messageAuthor { text-decoration: none; }
+
+.border_left { border-left: 1px dotted #ccc ; padding-left: 10px; } 
+
+.head { border-bottom: 1px dotted #ccc; color: #067EBD; }
+
+.noHover { text-decoration: none !important; }
+.noColor { color: #666; }
+.postedByDate { margin-top: -20px !important; margin-bottom: 10px !important; }
+
+.managersList { float: right; text-align: right; margin-top: 25px; }
+.managersList li { list-style-type: disc; margin-top: 5px; float: right; text-align: right; display: block; clear: right; }
+
+p { font-size: 13px; }
+
+.rightMenuLink { font-size: 13px; color: #666; display: block !important; text-decoration: none; padding: 5px 3px; }
+.rightMenuLink:hover { text-decoration: underline; }
+
+#messaging_center .messageBody { margin-bottom: 40px; }

@@ -1,0 +1,83 @@
+/* RadWindow / XMPie skin */
+
+.RadWindow_XMPie .rwTopLeft,
+.RadWindow_XMPie .rwTopRight,
+.RadWindow_XMPie .rwTitlebar,
+.RadWindow_XMPie .rwFooterLeft,
+.RadWindow_XMPie .rwFooterRight,
+.RadWindow_XMPie .rwFooterCenter,
+.RadWindow_XMPie .rwTopResize,
+.RadWindow_XMPie .rwStatusbar div,
+.RadWindow_XMPie .rwStatusbar,
+.RadWindow_XMPie .rwPopupButton,
+.RadWindow_XMPie .rwPopupButton span,
+.RadWindow_XMPie .rwMinimizedWindow .rwCorner
+{
+	display:none;
+    background-image: url('Window/WindowHorizontalSprites.gif');
+}
+
+.RadWindow_XMPie .rwBodyLeft,
+.RadWindow_XMPie .rwBodyRight,
+.RadWindow_XMPie .rwStatusbarRow .rwCorner
+{
+	display:none;
+	background-image: url('Window/WindowVerticalSprites.gif');
+}
+
+.RadWindow_XMPie .rwStatusbar input
+{
+	display:none;
+    background-color: #f7f3e9;
+}
+
+.RadWindow_XMPie .rwControlButtons a
+{
+	display:none;
+    background-image: url('Window/CommandButtonSprites.gif');
+}
+
+.RadWindow_XMPie a.rwIcon
+{
+	display:none;
+	background-image: url('Window/WindowHorizontalSprites.gif');
+}
+
+div.RadWindow_XMPie .rwTitlebarControls em
+{
+	display:none;
+	color: black;
+}
+
+div.RadWindow_XMPie .rwDialogInput
+{
+	display:none;
+	border-top: solid 1px #abadb3;
+	border-right: solid 1px #dbdfe6;
+	border-bottom: solid 1px #e3e9ef;
+	border-left: solid 1px #e2e3ea;
+}
+
+div.RadWindow_XMPie .rwDialogInput:hover
+{
+	display:none;
+	border-top: solid 1px #5794bf;
+	border-right: solid 1px #b7d5ea;
+	border-bottom: solid 1px #c7e2f1;
+	border-left: solid 1px #c5daed;
+	color: #565656;
+}
+
+div.RadWindow_XMPie td.rwLoading
+{
+	display:none;
+    background-color: #fff;
+}
+
+.RadWindow_XMPie
+{
+	background:none;
+	border:1px solid black;
+	padding:0;
+	margin:0;
+}

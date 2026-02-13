@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Recipient_Key_Format</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\AdaptCampaignForWeb.fm" />
+ <link rel="stylesheet" href="AdaptCampaignForWeb.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Adapting Campaign for Web\nRecipient Key Format");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction_to_Adapt_Campaign_for_Web_Wizard.htm\">Adapting Campaign for Web<\/a> &gt; Recipient Key Format<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_57088_Recipient_Key"></a>Recipient Key Format</p>
+ <p class="FM_bBody">The Recipient Key value is the dynamic part of the Response URL (RURL) address which uniquely identifies each Recipient. In many Campaigns the Recipient Key uses the Recipient's first and/or last name, resulting in RURL addresses such as:</p>
+ <p class="FM_bBody" style="color   : #0000ff;"><span class="FM_links" style="color   : #0000ff; "><font color="blue" >http://www.mySite.com/John.Smith</font></span></p>
+ <p class="FM_bBody">In the example above, <span class="FM_Emphasis">John.Smith</span>&#160;is the Recipient Key value. For more information, see the <span class="FM_ScreenObject">RURL Structure</span> section below.</p>
+ <p class="FM_bBody">The <span class="FM_ScreenObject">Recipient Key Format</span>&#160;defines how to create the Recipient Key value for each Recipient. This definition affects two types of Recipients:</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Existing Recipients: </span>Recipients listed in the Recipient Table that was selected in the previous step. A new Recipient Key value is created automatically for each Recipient that does not already have one.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">New Recipients</span>: Recipients that will be added to the Recipient Table later, through a RURL web site. </p>
+ <p class="FM_h3Heading3">RURL Structure</p>
+ <p class="FM_bBody">The RURL Address consists of the Site Domain followed by the Recipient Key.</p>
+ <p class="FM_h3Heading3">Defining the Recipient Key Format</p>
+ <p class="FM_bBody">In the <span class="FM_ScreenObject">Recipient Key Format </span>text box, enter field names enclosed by double square brackets, such as <span class="FM_Emphasis">[[First Name]]</span>. Fields names are the column headers in your Recipient Table. They are listed to the right of the <span class="FM_ScreenObject">Recipient Key Format</span>, under the label <span class="FM_ScreenObject">Click to Insert a Field</span>. You may click a field name to insert it, or type it manually into the <span class="FM_ScreenObject">Recipient Key Format </span>text box.</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="border-spacing: 0;float: alignleft; width: 341.14pt;" cellspacing="0">
+  <tr style=" height : 22.00pt;">
+  <td style="width : 26.678pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteIcon">&nbsp;</p>
+</td>
+  <td style="width : 314.464pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p style="padding-top : 2.000pt; padding-left : 0.000pt; padding-right : 0.000pt; padding-bottom : 0.000pt; font-family : Arial; font-style : normal; font-weight : normal; font-size  : 9.0pt; color   : #000000; text-decoration : none; letter-spacing : 0.01em;">Note: The list of fields under the label &quot;Click to insert a Field&quot; contains fields from the Recipient Table, and not ADOR Objects</p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_bBody">The first and last name are often used in the <span class="FM_ScreenObject">Recipient Key Format</span>. For instance, in the example above , the Recipient Key Format may be:</p>
+ <p class="FM_bBody" style="font-style : italic;"><span class="FM_Emphasis" style="font-style : italic; "><i>[[First Name]].[[Last Name]]</i></span></p>
+ <p class="FM_bBody"><span class="FM_Emphasis">First Name</span>&#160;and <span class="FM_Emphasis">Last Name</span>&#160;used above are references to fields - columns in the Recipent Table. While most Recipient tables contain this information, the columns are labeled differently in each Recipient Table. For example, in your Campaign, these columns may be labeled <span class="FM_Emphasis">FName</span>&#160;and <span class="FM_Emphasis">LName</span>. In this case, the Recipient Key Format would be:</p>
+ <p class="FM_bBody" style="font-style : italic;"><span class="FM_Emphasis" style="font-style : italic; "><i>[[FName]].[[LName]]</i></span></p>
+ <p class="FM_bBody">Although the first and last name are typically used in the <span class="FM_Bold">Recipient Key Format</span>, any other field can be used instead, such as email or phone number. In any case, the <span class="FM_Bold">Recipient Key Format</span>&#160;must include at least one field from the Recipient Table. &#160;Since the Recipient Key is part of the RURL, it is recommended to keep it short in order to avoid long RURL addresses.</p>
+ <p class="FM_h3Heading3">Creating Unique Recipient Keys</p>
+ <p class="FM_bBody">The Recipient Key values created by uProduce are always unique within each Recipient Table. If the values in the fields used in the <span class="FM_ScreenObject">Recipient Key Format</span>&#160;are identical for two Recipients, uProduce automatically adds a unique numeric suffix to one of them. Any consequent Recipient that has the same field values will also have a unique numeric suffix added to its Recipient Key value. </p>
+ <p class="FM_bBody">The numeric suffix can be configured by clicking the <span class="FM_ScreenObject">Advanced Settings</span>&#160;link, on the right side of the <span class="FM_ScreenObject">Recipient Key Format </span>text box.</p>
+ <p class="FM_h3Heading3">How the Recipient Key Format Affects Your Campaign</p>
+ <p class="FM_bBody">After successfully completing this Wizard (clicking <span class="FM_Bold">Finish</span>), the following changes are applied to the Campaign's data and Plan:</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>A new column labeled <span class="FM_ScreenObject">XMPieRecipientKey</span>&#160;is added to all Recipient Tables selected in the previous step, if one did not already exist in them.</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The value in the <span class="FM_ScreenObject">XMPieRecipientKey</span>&#160;column is set for all Recipients in all Recipient Tables, based on the Recipient Key Format. For Recipients that already have a value in this column, the existing value is kept.</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The Plan's INSERT expression is modified to reflect the defined Recipient Key Format. As a result, each new Recipient that will be added to the system via Web (for example, through &quot;Refer a Friend&quot;) will be assigned a Recipient Key according to the defined Recipient Key Format. This modification can be disabled in the <span class="FM_ScreenObject">Advanced Settings</span> page.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Data_Source_and_Recipient_Table_Selection.htm#XREF_31671_Data_Source_and">Data Source and Recipient Table Selection</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Billing_Model.htm#XREF_93812_Billing_Model">Billing Model</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm#XREF_80486_Advanced_Data">Advanced Data Source Settings Page (recommended for advanced users only)</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Site_Domain.htm#XREF_67772_RURL_Base_Address">Site Domain</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipient_Key_Placement.htm#XREF_58537_Recipient_Key">Recipient Key Placement</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Sample_Resulting_URL.htm#XREF_14508_Sample_Resulting">Sample Resulting URL</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Handling_Duplicate_Recipient_Key_Values.htm#XREF_87306_Handling_Duplicate">Handling Duplicate Recipient Key Values</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Modifying_the_Plan_INSERT_Expression.htm#XREF_61705_Modifying_the_Plan">Modifying the Plan INSERT Expression</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Configure_Campaign_Tracking.htm#XREF_74737_Configure_Campaign">Configure Campaign Tracking</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

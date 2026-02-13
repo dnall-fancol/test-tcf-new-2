@@ -1,0 +1,106 @@
+﻿	#shadowBox {
+		/*position:relative;*/
+		width: 100%;
+		height:100%;
+		margin:0;
+		padding:0;
+		min-width:1000px;
+		overflow:hidden;
+		/*background-image: url(/XMPieDashboard/Images/right_shadow.jpg);
+		background-repeat:repeat-y;
+		background-position:right top;
+		margin: 15px auto 0 auto;*/
+	}
+		
+	#masterContainer {
+		width: auto;
+		height:auto;
+		margin:20px;
+	}
+
+	#masterContainer div.masterBox	{
+		border-bottom-style:solid;
+		border-color: #52ba1f;
+		border-bottom-width: 5px; 
+		margin-top: 0px;
+		width: 100%;
+		height:100%;
+		float:left;		
+	}
+	
+	.masterFooter	
+	{
+		/*clear:both;*/
+		position:absolute;
+		bottom:20px;
+		left:0;
+		height:5px;
+		background-color:#52ba1f;
+		display: inline-block;
+		width:100%;
+	}
+
+	#innerContainer	{
+		border-width: 0 1px;
+		border-color: #17ae50;
+		border-style: solid;
+		background-color:White;	
+		width: auto;
+		height:auto;	
+	}
+	
+	#innerContainer div.innerBox {
+		position:relative;
+		margin:  0 15px;
+		border-style: solid;
+		border-width: 1px;
+		border-bottom:none;	
+		border-color: #7eccda;
+		width: auto;
+		height:auto;
+	}
+	
+	#DashboardWithLeftDivMasterBody	#treeNavigation {
+		border-right:1px solid #b8b8b8;
+		height:100%;
+		width:179px;
+		/*position:absolute;*/
+		/*left:0;*/
+		/*top:0;*/
+		float:left;
+	}
+
+	#DashboardWithLeftDivMasterBody	#mainContent {
+		width:auto;
+		height:auto;
+		/*position:absolute;*/
+		/*left:180px;*/
+		/*top:0;*/
+		/*margin-left:180;*/
+		/*float:left;*/
+	}		
+	
+	#divSubTitle {
+		font-size: 9px;
+		float:right;
+		padding-right:15px;
+	}
+	
+	.mainarea {	
+		min-height:400px;
+		height:auto;
+		width:auto;
+		overflow:hidden;	
+	}
+    
+    #divNoHeaderMaster, #bodyNoHeaderMaster
+    {
+    	background-color:White;
+    }
+    
+    .AdminFooter {
+		font-size: 10px;
+		/*width: 990px;*/
+		margin-left:20px;
+	}
+	

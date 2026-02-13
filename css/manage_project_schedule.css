@@ -1,0 +1,155 @@
+select, label, #component_div, #type, #btnSubmit {
+    display: inline !important;
+}
+
+#btnSubmit {
+    margin-right: 20px;
+}
+
+label {
+    text-transform: none !important;
+    font-size: 11px !important;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+form fieldset {
+    border-color: #666666;
+    border-width: 1px;
+    border-style: solid;
+    padding: 10px;
+    margin: 0;
+}
+
+form fieldset legend {
+    font-size: 1.1em;
+}
+
+table {
+    width: auto;
+    height: auto;
+}
+
+.sortheader {
+    text-transform: none !important;
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+}
+
+#selectf2p, #copycheckedf2p {
+    width: 100px;
+    padding: 2px 4px;
+    margin-left: 10px;
+}
+
+table thead tr th {
+    font-size: 10px !important;
+}
+
+.estimated_date_set_manual {
+    display: none;
+}
+
+.pgm_date_input, .pgm_date_input_for_design_task {
+    font-size: 10px !important;
+    width: 70px !important;
+    padding: 2px !important;
+    background: #FFF !important;
+}
+
+.pgm_date_input:disabled, .pgm_date_input_for_design_task:disabled {
+    background: #ECECEC !important;
+}
+
+.satisfied_pgm_manually_ghost_image, .estimated_date_previous_img {
+    width: 10px;
+    position: absolute;
+    opacity: .50;
+    z-index: 12;
+}
+
+.satisfied_pgm_manually_ghost_image:hover, .estimated_date_previous_img:hover {
+    cursor: default;
+}
+
+.estimated_date_previous_img {
+    width: 10px;
+    margin-top: 12px;
+}
+
+.view_proj_sched_link {
+    float: right;
+    margin-right: 15px;
+    color: #2D9AD3;
+    text-decoration: none;
+}
+
+.view_proj_sched_link:hover {
+    text-decoration: underline;
+}
+
+#save_previous_estimated_date_confirm_button, #cancel_previous_estimated_date_button {
+    color: #2D9AD3;
+    text-decoration: none;
+}
+
+#save_previous_estimated_date_confirm_button:hover, #cancel_previous_estimated_date_button:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.subset_is_dnc {
+    font-weight: 900;
+    font-size: 9px;
+    margin-left: 5px;
+}
+
+.border_none, .no_border {
+    border: none !important;
+    padding: 2px !important;
+}
+
+tr:hover, tr:hover td {
+    background-color: #f3f3f3 !important;
+}
+
+tr.mps-subset-board-row, tr.mps-subset-board-row td {
+    background-color: #ececec;
+}
+
+tr.mps-subset-board-row {
+    display: none;
+}
+
+span.expand-subset-board, span.collapse-subset-board {
+    margin-left: 2px;
+    margin-right: 1px;
+}
+
+span.expand-subset-board:hover, span.collapse-subset-board:hover {
+    cursor: pointer;
+}
+
+span.collapse-subset-board {
+    display: none;
+}
+
+#board-numbers-filter-wrap {
+    display: none;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.board-number-filter {
+    margin-right: 2px;
+}
+
+.board-number-filter label {
+    margin-right: 0;
+}
+
+.dnr-flag {
+    margin-left: 3px;
+    text-decoration: underline;
+}

@@ -1,0 +1,66 @@
+#main_content { margin-left: 0px; width: 100%; margin-top: 15px; }
+.document_heading { font-size: 13px; font-weight: 600; text-transform: none; margin-top: 0px; margin-bottom: 0px; display: inline; }
+#document_published { color: red; display: none; }
+#document_round { margin-left: 25px; }
+.comments_holder { margin-left: 50px; }
+#proof_top_info { display: block; }
+.add_comment { margin-left: 5px; }
+.add_comment:hover { cursor: pointer; }
+#overall_options { display: inline; float: left; width: 12%;  }
+.individual_category a, #download_document { color: #2D9AD3; text-decoration: none; display: inline;}
+.individual_category a:hover, #download_document:hover { border-bottom: 1px solid #2D9AD3; }
+#assign_proof_to { display: inline; max-width: 150px; float: right; }
+.status_display, .status_display_replacer { height: 16px; width: 16px; margin-bottom: 10px; }
+.right30 { margin-right: 30px; }
+#table_res { float: left; width: 86%; padding-left: 10px; }
+#rowsContainer {  }
+.image_display { width: 140px; }
+.page_checker { margin-bottom: 15px; }
+.page_number_display { font-weight: 900; }
+/*td, table, th { border: none !important; background-color: whiteSmoke !important; }*/
+.status_display:hover { cursor: pointer; }
+#return_errors li { color: #f76258; }
+#return_errors { margin-top: 15px; display: block; clear: both; float: left; }
+.new_annotation {  }
+.page { display: block; width: 100%; clear: both; float: left; border-bottom: 1px solid #e5e5e5; border-left: 1px solid #e5e5e5; padding: 20px 0px 20px 15px; }
+.action_wrapper { width: 20px; text-align: center; float: left; }
+.image_wrapper { float: left; margin-left: 20px; }
+.annotations_wrapper { float: left; margin-left: 20px; }
+#return_to_rex {  }
+.annotations_holder { display: block; clear: both; float: left;  }
+.new_annotations_wrapper { float: left; display: block; clear: both; margin-top: 15px; }
+.annotation_description { margin-right: 10px; color: #257E9F; }
+.anno_created { margin-left: 10px; }
+.add_annotation_button:hover { cursor: pointer; }
+.new_annotation { height: 35px; width: 250px; border: 1px dotted #bbb; background-color: #f6f6f6; font-size: 11px; padding: 4px 4px; }
+.add_annotation_button { margin-bottom: 15px; margin-left: 7px; width: 12px; }
+
+.delete_annotation { padding: 0px 10px 0px 0px; display: none; margin-left: 10px; }
+.delete_annotation img { width: 9px; }
+.delete_annotation:hover { cursor: pointer; }
+
+.star_annotation { padding: 0px 5px 0px 0px; margin-left: 10px; }
+.star_annotation img { width: 9px; }
+.star_annotation:hover { cursor: pointer; }
+
+.individual_annotation { width: 550px; display: block; clear: both; }
+
+.categories_holder { float: left; margin-top: 10px; clear:left; }
+.individual_category { display: block; clear: left; }
+.individual_category a { font-size: 10px; }
+
+#download_document_wrapper { float: right; margin-right: 20px; margin-top: 2px; }
+#returned_file, #submit_return_to_rex_file { margin-top: 10px; }
+
+.button2 { margin-top: 8px; padding: 0px 0px; }
+.button2:hover { text-decoration: underline; }
+
+.proof_side { margin: 20px 10px; }
+#download_document_wrapper .button2 { padding: 3px 8px; }
+#download_document_wrapper .button2:hover { text-decoration: underline; }
+.address_annotation { display: none; margin-left: 5px; margin-right: 5px; }
+.addressed { color: #8DCE9A; }
+.possible_panel_config_view input { width: 20px; }
+.possible_panel_config_view select { width: 100px; }
+.possible_panel_config_view { float: left; clear: both; margin-top: 15px; margin-bottom: 15px; padding: 0px; }
+.possible_panel_config_table thead tr th { font-size: 11px; }

@@ -1,0 +1,118 @@
+td img{
+    width:15px;
+    height:auto;
+}
+select, label, #component_div, #type, #btnSubmit { display: inline !important; }
+label {
+    text-transform: none !important;
+    font-size: 11px !important;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+fieldset {
+  text-align:center;
+  margin-top: 10px;
+  width: 85%;
+  border-color: #000;
+  border-color: #666666;
+  border-width: 1px;
+  border-style: solid;
+  padding: 10px;
+  margin: 0;
+}
+fieldset legend {
+    font-size:1.1em;
+    font-weight:bold;
+}
+table{
+    width:auto;
+    height:auto;
+}
+.achieved{
+    text-transform: none !important;
+    text-decoration:none;
+    font-weight:bolder;
+    color:#008000;
+}
+.past_due{
+    text-transform: none !important;
+    text-decoration:none;
+    font-weight:bold;
+    color:#FF0000;
+}
+.one_week{
+    text-transform: none !important;
+    text-decoration:none;
+    font-weight:bold;
+    color:#0000FF;
+}
+.default_text{
+    text-transform: none !important;
+    text-decoration:none;
+    font-weight:bold;
+    color:#000000;
+}
+.sortheader{
+    text-transform: none !important;
+    color:#000000;
+    font-weight:normal;
+    text-decoration:none;
+}
+.showHideDiv{
+    text-transform: none !important;
+    color:#FF0000;
+    font-weight:bold;
+    text-decoration:none;
+}
+#anyid { float: left; }
+td a { text-decoration: none; color: #067EBD; }
+td a:hover { text-decoration: underline; color: #2D9AD3; }
+#time_elapsed { display: block; position: absolute; top: 40px; right: 25px; }
+#date_range_wrapper { position: absolute; top: 18px; left: 420px; }
+#submit_date_range { padding: 2px 4px; width: 56px; display: inline; margin-left: 10px; }
+.date-pick { width: 80px !important; margin-left: 10; }
+.range_label { margin-left: 10px; float: left; }
+#filter_assigned_to_user { text-decoration: underline; }
+#filter_assigned_to_user:hover { cursor: pointer; }
+#remove_ps_container_filters { margin-left: 10px; }
+#remove_ps_container_filters img { width: 12px; }
+.ready_to_dl_container { color: #666; }
+.supplied_complete_column, .supplied_complete_wrap { display: none; }
+.supplied_complete_column:hover, .supplied_complete_wrap:hover, .percent_column:hover, .percent_column_wrap:hover {
+    cursor: pointer;
+}
+.dm_sched_postfix { font-weight: 900; font-size: smaller; float: right; }
+
+.dropdown_filters {
+    display: none;
+    width: 250px;
+    height: 75px;
+    padding-left: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-shadow: 0 0 8px 2px #888;
+    position: absolute;
+    z-index: 12;
+    background-color: #f5f5f5;
+    right: 1%;
+    top: 43px;
+}
+.dropdown_filters select { padding-top: 2px; padding-bottom: 2px; margin-left: 0px; }
+.dropdown_filters_button { float: right; color: #067EBD; text-decoration: none; font-weight: 300; font-size: 12px; margin-right: 43px; }
+.dropdown_filters_button:hover { text-decoration: underline; }
+.dropdown_filters a { text-decoration: none; color: #067EBD; margin-left: 15px; }
+.dropdown_filters a:hover { text-decoration: underline; }
+.hide_out_of_sequence { display: none; }
+.filter_text { font-size: 11px; font-weight: 300; }
+.drop_filter_entry { display: block; margin-bottom: 5px; margin-left: 15px; margin-top: 5px; }
+.open_message, .estimated_date_previous_img {
+    width: 8px !important;
+    height: 8px !important;
+    margin-left: 3px;
+    margin-right: 0;
+}
+.estimated_date_previous_img { margin-left: 1px; }
+.estimated_date_previous_img:hover { cursor: default; }
+.due_date_td_wrap { padding-right: 18px; }
+.sched-wrap-head-filters-wrap select { margin-left: 0; }
+.edit-uesr-milestone-estimated-date-icon { margin-left: 5px; width: 12px; }

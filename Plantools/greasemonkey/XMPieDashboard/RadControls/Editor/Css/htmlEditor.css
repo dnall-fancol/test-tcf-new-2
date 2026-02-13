@@ -1,0 +1,32 @@
+﻿.Telerik.RadEditor .reTool .InsertADOR
+{
+	background : Transparent url('/XMPieDashboard/RadControls/Editor/images/Insert_ADOR.png') center no-repeat;
+	width:71px !important;
+	display:block !important;
+	border:0px;
+	vertical-align:middle !important;
+}
+
+.Telerik.RadEditor .reTool .InsertADOR:hover
+{
+	background : Transparent url('/XMPieDashboard/RadControls/Editor/images/Insert_ADOR_hover.png') center no-repeat;
+	width:71px !important;
+	display:block !important;
+	vertical-align:middle !important;
+}
+
+.Telerik.RadEditor .reTool .InsertEmailFooter
+{
+	background : Transparent url('/XMPieDashboard/RadControls/Editor/images/Insert_Email_Footer.png') center no-repeat;
+	width:100px !important;
+	display:block !important;
+	vertical-align:middle !important;
+}
+
+.Telerik.RadEditor .reTool .InsertEmailFooter:hover
+{
+	background : Transparent url('/XMPieDashboard/RadControls/Editor/images/Insert_Email_Footer_hover.png') center no-repeat;
+	width:100px !important;
+	display:block !important;
+	vertical-align:middle !important;
+}

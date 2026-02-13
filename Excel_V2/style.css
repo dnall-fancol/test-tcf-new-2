@@ -1,0 +1,37 @@
+body {
+    
+}
+
+#wrapper {
+    width: 100%;
+}
+
+select {
+    min-width: 80px;
+    float: left;
+}
+
+.sheet {
+    width: 100%;
+    float: left;    
+}
+.sheet h3 {
+    margin-bottom: 15px;
+}
+
+.sheet div {
+    float: left;
+    text-align: center;
+    margin-left: 15px;
+}
+
+.sheet div h6 {
+    display: inline;
+    float: left;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.sheet div select {
+    margin-bottom: 15px;
+}

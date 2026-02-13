@@ -1,0 +1,50 @@
+﻿<?xml version='1.0' encoding='utf-8' ?>
+<tocdata>
+<item name="Welcome" url="Welcome.htm" />
+<book name="Producing Print Output Files" >
+  <item name="Introduction" url="uProduceOnlineHelp/ProducePrintOutputFiles/Introduction.htm" />
+  <item name="Recipients" url="uProduceOnlineHelp/ProducePrintOutputFiles/Recipients.htm" />
+  <book name="Range" url="uProduceOnlineHelp/ProducePrintOutputFiles/Range.htm" >
+    <item name="Using the Merge Output Option" url="uProduceOnlineHelp/ProducePrintOutputFiles/Using_the_Merge_Output_Option.htm" />
+  </book>
+  <item name="Production and Deployment" url="uProduceOnlineHelp/ProducePrintOutputFiles/Production_and_Deployment.htm" />
+  <item name="Tracking" url="uProduceOnlineHelp/ProducePrintOutputFiles/Tracking.htm" />
+  <item name="Policies" url="uProduceOnlineHelp/ProducePrintOutputFiles/Policies.htm" />
+  <item name="Copies" url="uProduceOnlineHelp/ProducePrintOutputFiles/Copies.htm" />
+  <book name="Imposition" >
+    <item name="Changing_Measurement_Units_during_the_Process_Phase" url="uProduceOnlineHelp/ProducePrintOutputFiles/Changing_Measurement_Units_during_the_Process_Phase.htm" />
+  </book>
+  <book name="Advanced Parameters" url="uProduceOnlineHelp/ProducePrintOutputFiles/Advanced_Parameters.htm" >
+    <item name="Working_with_PDF_Job_Options" url="uProduceOnlineHelp/ProducePrintOutputFiles/Working_with_PDF_Job_Options.htm" />
+  </book>
+  <item name="JDF" url="uProduceOnlineHelp/ProducePrintOutputFiles/JDF.htm" />
+  <book name="Working with Global Caching" url="uProduceOnlineHelp/ProducePrintOutputFiles/Working_with_Global_Caching.htm" >
+    <item name="Working with uProduce Global Caching" url="uProduceOnlineHelp/ProducePrintOutputFiles/Working_with_uProduce_Global_Caching.htm" />
+    <item name="Working with the RIP Global Caching" url="uProduceOnlineHelp/ProducePrintOutputFiles/Working_with_the_RIP_Global_Caching.htm" />
+  </book>
+</book>
+<book name="Handling Connectivity Issues" url="uProduceOnlineHelp/IndicationConnectivityProblems/IndicationConnectivityProblems.htm" >
+  <item name="Indication of Connectivity Problems" url="uProduceOnlineHelp/IndicationConnectivityProblems/Indication_of_Connectivity_Problems.htm" />
+  <item name="Avoiding Connectivity Problems When Deleting a uProduce User" url="uProduceOnlineHelp/IndicationConnectivityProblems/Avoiding_Connectivity_Problems_When_Deleting_a_uProduce_User.htm" />
+  <item name="Solving Connectivity Problems After Changing User Credentials" url="uProduceOnlineHelp/IndicationConnectivityProblems/Solving_Connectivity_Problems_After_Changing_User_Credentials.htm" />
+</book>
+<book name="Adapting Campaign for Web" >
+  <item name="Introduction to Adapt Campaign for Web Wizard" url="uProduceOnlineHelp/AdaptCampaignForWeb/Introduction_to_Adapt_Campaign_for_Web_Wizard.htm" />
+  <item name="Data Source and Recipient Table Selection" url="uProduceOnlineHelp/AdaptCampaignForWeb/Data_Source_and_Recipient_Table_Selection.htm" />
+  <item name="Billing Model" url="uProduceOnlineHelp/AdaptCampaignForWeb/Billing_Model.htm" />
+  <item name="Advanced Data Source Settings Page" url="uProduceOnlineHelp/AdaptCampaignForWeb/Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm" />
+  <item name="Site Domain" url="uProduceOnlineHelp/AdaptCampaignForWeb/Site_Domain.htm" />
+  <item name="Recipient Key Placement" url="uProduceOnlineHelp/AdaptCampaignForWeb/Recipient_Key_Placement.htm" />
+  <item name="Recipient Key Format" url="uProduceOnlineHelp/AdaptCampaignForWeb/Recipient_Key_Format.htm" />
+  <item name="Sample Resulting URL" url="uProduceOnlineHelp/AdaptCampaignForWeb/Sample_Resulting_URL.htm" />
+  <item name="Handling Duplicate Recipient Key Values" url="uProduceOnlineHelp/AdaptCampaignForWeb/Handling_Duplicate_Recipient_Key_Values.htm" />
+  <item name="Modifying the Plan INSERT Expression" url="uProduceOnlineHelp/AdaptCampaignForWeb/Modifying_the_Plan_INSERT_Expression.htm" />
+  <item name="Configure Campaign Tracking" url="uProduceOnlineHelp/AdaptCampaignForWeb/Configure_Campaign_Tracking.htm" />
+  <item name="Creating Personalized Websites using RURL Wizard" url="uProduceOnlineHelp/AdaptCampaignForWeb/Creating_Personalized_Websites_using_RURL_Wizard.htm" />
+</book>
+<book name="Adapting Data Source for Web" url="uProduceOnlineHelp/AdaptDSForWeb/AdaptDSForWeb.htm" >
+  <item name="Recipient Table Selection" url="uProduceOnlineHelp/AdaptDSForWeb/Recipient_Table_Selection.htm" />
+  <item name="Sample Resulting URL" url="uProduceOnlineHelp/AdaptDSForWeb/Sample_Resulting_URL.htm" />
+</book>
+
+</tocdata>

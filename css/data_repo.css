@@ -1,0 +1,17 @@
+select, label, #component_div, #type, #btnSubmit { display: inline !important; }
+.border_none, .no_border { border: none !important; padding:2px !important; }
+label {
+    text-transform: none !important;
+    font-size: 11px !important;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+.popup_dr_set:hover { text-decoration: underline; }
+.popup_dr_set { color: #067EBD; text-decoration: none; }
+.raw_set_wrapper { font-size: 11px; background-color: white !important; padding: 15px; width: 798px !important; height: 543px !important; }
+.raw_set_wrapper:hover { background-color: white !important; }
+.dnc_status_str { float: right; font-weight: 900; font-size: 10px; color: #DF2C26; margin-right: 20px; }
+#target_date {
+    margin-left: 10px;
+}

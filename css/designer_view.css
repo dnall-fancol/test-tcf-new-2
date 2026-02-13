@@ -1,0 +1,31 @@
+td.col_art_director a img { vertical-align: middle; margin-right: 5px; }
+#main_table { margin-top: 10px; }
+#main_table a { text-decoration: none; }
+img.led, img.dash-led-light { width: 20px; margin-left: 0; }
+td.col_ss_sl a img { margin-left: 3px; }
+a.add_note img, a.add_designer img { width: 10px;}
+a.add_designer img { margin-right: 8px; }
+span.note_created { margin-right: 8px; font-weight: 900; margin-left: 5px; }
+span.note_user { margin-right: 10px; font-weight: 900; }
+.dvNoteHidden { display: none; }
+div.dvNote:not(.dvNoteHidden):nth-of-type(1) { display: inline; }
+h5 { margin-top: 0; margin-bottom: 0; display: inline; }
+#top-right-filters { display: inline; float: right; margin-right: 10px; }
+#top-left-filters { display: inline; margin-left: 25px; }
+#top-left-filters img { width: 18px; }
+#hide-hidden-notes { display: none; }
+#hide-hidden-notes:hover, #show-hidden-notes:hover { cursor: pointer; }
+label, input { display:block; }
+form label { font-weight: bold; font-size: 12px; text-transform: none; }
+input.text { margin-bottom:12px; width:95%; padding: .4em; }
+fieldset { padding:0; border:0; margin-top:10px; }
+h1 { font-size: 1.2em; margin: .6em 0; }
+.ui-dialog .ui-state-error { padding: .3em; }
+.validateTips { border: 1px solid transparent; padding: 0.3em; }
+table thead tr th, table tbody td { font-size: 11px; padding: 3px 7px; }
+img.table-header-image { width: 12px; margin-left: 5px; }
+#rd_dialog > div { padding-top: 20px; padding-bottom: 20px; }
+#rd_create_estimate { width: 110px; }
+div h5 { text-decoration: underline; }
+button.floating-form-button { display: block; margin-top: 10px; }
+.dvr_col_status { font-size: 12px; font-family: Verdana Arial sans-serif; }

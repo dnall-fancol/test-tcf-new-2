@@ -1,0 +1,166 @@
+#content {
+    width: 97%;
+    padding-right: 35px !important;
+}
+
+table {
+    height: auto;
+}
+
+#filters_job_part {
+    max-width: 35px;
+}
+
+.mass-assignment-row {
+    clear: both;
+    margin-bottom: 10px;
+}
+
+.mass-assignment-row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.mass-assignment-col {
+    float: left;
+    margin-right: 20px;
+}
+
+#mass_assignment_note, #mass_assignment_note_vds_qc {
+    width: 300px !important;
+}
+
+.mass-assignment-note-col {
+    max-width: 325px;
+}
+
+.note-editor .save-btn {
+    margin-top: 7px;
+}
+
+.mass-submit-button {
+    margin-right: 10px;
+}
+
+#main-table {
+    width: 99% !important;
+}
+
+#main-table th, table.fixedHeader-floating th {
+    padding: 10px 7px !important;
+    font-size: 11px !important;
+}
+
+#main-table td.note_vds_qc, #main-table td.note {
+    word-break: break-word !important;
+}
+
+#main-table td.description, #main-table th.description {
+    max-width: 170px;
+}
+
+.internal-hold-list {
+    color: #be0000;
+    font-weight: bold;
+    display: block;
+    margin-top: 3px;
+}
+
+.sweet-alert{width: 800px !important;}
+.sweet-alert .animate{ display: none !important;}
+.pcr_index .sweet-alert{max-height: 75%; overflow-y: scroll !important;}
+.pcr_index .sweet-alert .project_info, .pcr_index .sweet-alert h2{ margin-bottom: 0;}
+
+.hold-reason-content-trigger {
+    display: block;
+}
+
+.hold-reason-content-trigger img {
+    width: 18px;
+}
+
+.hold-reason-content-trigger:hover {
+    cursor: pointer;
+}
+
+.dataTables_wrapper .dataTables_processing {
+    position: fixed !important;
+    z-index: 1000;
+    top: 30%;
+    left: 50%;
+    width: 30%;
+    height: 40px;
+    margin-left: -20%;
+    margin-top: -25px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 1.4em;
+    background: white;
+    color: #989898;
+    border: 1px solid #989898;
+}
+
+#exportJobJacketListPage {
+    text-decoration: none;
+}
+
+#exportJobJacketListPage:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#hold_reasons_wrap {
+    display: none;
+    max-width: 230px;
+}
+
+label.hold-reason-types-label {
+    display:flex;
+    align-items: baseline;
+    font-size: 12px;
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+
+input[type=checkbox].hold-reason-types-chk {
+    margin-right: 8px;
+}
+
+#filters_submit {
+    float: left;
+    margin-right: 30px;
+    margin-left: 8px;
+}
+
+.filters-bottom-buttons {
+    margin-bottom: 10px;
+}
+
+.custom-hold-reason-txt {
+    margin-top: 10px;
+}
+
+#main-table_length {
+    margin-left: 15px;
+}
+
+#headerFooterTextWrap {
+    float: left;
+    margin-left: 15px;
+}
+
+.show-jj-note:hover {
+    cursor: pointer;
+}
+
+.show-jj-note img {
+    height: 14px;
+    width: 14px;
+}
+
+.composition-sys-disp, .cap-routing-flag, .tier-flag {
+    color: red;
+    font-size: smaller;
+}

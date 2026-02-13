@@ -1,0 +1,13 @@
+table thead tr th { font-weight: 900; font-size: 10px; line-height: 15px; }
+a { color: #2D9AD3; }
+a:hover { text-decoration: underline; }
+h5 { text-transform: none; margin: 0px; padding: 0px; display: inline; }
+#main_table { margin-top: 10px; clear: both; }
+#project_info_holder { margin-left: 40px; }
+#right_top_menu { float: right; }
+.sorting { background: none }
+#main_table td { padding-top: 4px; padding-bottom: 4px; }
+.dataTables_wrapper { margin-top: 15px; }
+.dataTables_length { margin-bottom: 10px; }
+#project_info_holder select { margin-left: 6px; margin-right: 20px; }
+#subset_select { max-width: 250px; }

@@ -1,0 +1,80 @@
+
+/*****************************************************************************/
+/* these below are not skin/border size specific. Shared between all skins */
+/*****************************************************************************/
+.RadSplitter_Default.nested,
+.RadSplitter_Default.nestedHorizontal 
+{
+	border-width: 0px;
+}
+
+/************ nested vertical ****************/
+.RadSplitter_Default.nested .pane, 
+.RadSplitter_Default.nested .resizeBar,
+.RadSplitter_Default.nested .resizeBarOver,
+.RadSplitter_Default.nested .resizeBarInactive  
+{
+	border-top: 0px;
+	border-bottom: 0px;
+}
+
+.RadSplitter_Default.nested .pane.first,
+.RadSplitter_Default.nested .resizeBar.first,
+.RadSplitter_Default.nested .resizeBarOver.first,
+.RadSplitter_Default.nested .resizeBarInactive.first
+{
+	border-left: 0px;
+}
+
+.RadSplitter_Default.nested .pane.last, 
+.RadSplitter_Default.nested .resizeBar.last,
+.RadSplitter_Default.nested .resizeBarOver.last,
+.RadSplitter_Default.nested .resizeBarInactive.last
+{
+	border-right: 0px;
+}
+
+.RadSplitter_Default.nested .pane.first.last, 
+.RadSplitter_Default.nested .resizeBar.first.last,
+.RadSplitter_Default.nested .resizeBarOver.first.last,
+.RadSplitter_Default.nested .resizeBarInactive.first.last
+{
+	border-left: 0px;
+	border-right: 0px;
+}
+
+/************ nested horizontal ****************/
+
+.RadSplitter_Default.nestedHorizontal .paneHorizontal, 
+.RadSplitter_Default.nestedHorizontal .resizeBarHorizontal,
+.RadSplitter_Default.nestedHorizontal .resizeBarOverHorizontal,
+.RadSplitter_Default.nestedHorizontal .resizeBarInactiveHorizontal
+{
+	border-left: 0px;
+	border-right: 0px;
+}
+
+.RadSplitter_Default.nestedHorizontal .paneHorizontal.first,
+.RadSplitter_Default.nestedHorizontal .resizeBarHorizontal.first,
+.RadSplitter_Default.nestedHorizontal .resizeBarOverHorizontal.first,
+.RadSplitter_Default.nestedHorizontal .resizeBarInactiveHorizontal.first
+{
+	border-top: 0px;
+}
+
+.RadSplitter_Default.nestedHorizontal .paneHorizontal.last, 
+.RadSplitter_Default.nestedHorizontal .resizeBarHorizontal.last,
+.RadSplitter_Default.nestedHorizontal .resizeBarOverHorizontal.last,
+.RadSplitter_Default.nestedHorizontal .resizeBarInactiveHorizontal.last
+{
+	border-bottom: 0px;
+}
+
+.RadSplitter_Default.nestedHorizontal .paneHorizontal.first.last, 
+.RadSplitter_Default.nestedHorizontal .resizeBarHorizontal.first.last,
+.RadSplitter_Default.nestedHorizontal .resizeBarOverHorizontal.first.last,
+.RadSplitter_Default.nestedHorizontal .resizeBarInactiveHorizontal.first.last
+{
+	border-top: 0px;
+	border-bottom: 0px;
+}

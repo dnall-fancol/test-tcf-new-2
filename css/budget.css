@@ -1,0 +1,92 @@
+table tbody td {
+    border-bottom: none;
+}
+#inputs {
+    width: 240px;
+    border: none;
+    float: left;
+}
+#inputs tr, #inputs td {
+    background: inherit;
+    border: none;
+}
+#inputs td {
+    font-weight: 900;
+}
+#inputs select {
+    margin-left: 0px;
+}
+.two_dig {
+    width: 35px;
+}
+.four_dig {
+    width: 35px;
+}
+#project_info {
+    padding-left: 7px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+#budget_results_holder {
+    float: right;
+    width: 400px;
+}
+#total_cost_row {
+    font-weight: 900;
+    border: 1px solid #666 !important;
+}
+#total_cost_row td {
+    border: 1px solid #666 !important;
+}
+#project_name {
+    margin-left: 15px;
+}
+#inputs, #budget_results_holder {
+    display: none;
+}
+.label {
+    font-weight: 900;
+    margin-right: 10px;
+}
+.new_button {
+    margin-bottom: 10px;
+    border-radius: 0px;
+    -webkit-border-radius: 0px;
+    -moz-border-radius: 0px;
+    text-shadow: 0px;
+    -webkit-text-shadow: 0px;
+    -moz-text-shadow: 0px;
+    max-width: none;
+    clear: none;
+    display: inline;
+}
+#save {
+    width: 35px;
+}
+#calculate {
+    width: 50px;
+    float: right;
+}
+#send_budget_to_hbs {
+    width: 110px;
+    float: right;
+    display: none;
+}
+#existing_billings {
+    font-weight: 900;
+    margin-left: 15px;
+    display: none;
+}
+#billings_for_project {
+    display: none;
+}
+#billing_name, #billing_note {
+    width: 240px;
+}
+#save_budget_result {
+    margin-left: 10px;
+}
+#force_create_new_wrap {
+    display: none;
+    margin-top: 10px;
+}

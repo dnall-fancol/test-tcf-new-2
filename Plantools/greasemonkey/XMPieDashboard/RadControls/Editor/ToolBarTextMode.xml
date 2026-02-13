@@ -1,0 +1,45 @@
+<root>
+  <modules>
+    <module name="RadEditorStatistics" dockingZone="Module" enabled="true" visible="false" dockable="true" />
+    <module name="RadEditorDomInspector" dockingZone="Module" enabled="true" visible="false" dockable="true" />
+    <module name="RadEditorNodeInspector" dockingZone="Module" enabled="true" visible="false" dockable="true" />
+    <module name="RadEditorDiagnostics" dockingZone="Module" enabled="true" visible="false" dockable="true" />
+  </modules>
+
+  <tools name="MainToolbar" dockable="true" enabled="true">
+    <tool name="Undo" />
+    <tool name="Redo" />
+    <tool separator="true"/>
+    <tool name="Cut" />
+    <tool name="Copy" />
+    <tool name="Paste" shortcut="CTRL+!"/>
+     <tool name="FindAndReplace" />
+  </tools>
+  
+  <links>
+  </links>
+  <snippets>
+
+  </snippets>
+
+  <symbols>
+
+  </symbols>
+  <fontNames>
+  </fontNames>
+  <fontSizes>
+  </fontSizes>
+
+  <colors>
+  </colors>
+  <classes>
+  </classes>
+
+  <paragraphs>
+  </paragraphs>
+
+  <dialogParameters>
+  </dialogParameters>
+  <languages>
+  </languages>
+</root>

@@ -1,0 +1,62 @@
+﻿/*	Styles for JobList.aspx */
+
+	#JobListBody {
+		background-color:#dbdbdb;
+		height:100%;
+	}
+	
+	#JobListBodyContainer {
+		width: 994px;
+		height:78%;
+		margin: 15px auto 25px auto;
+		padding-top:89px;
+	}
+	
+	#header {
+		background-image: url(/XMPieDashboard/Images/right_shadow.jpg);
+		background-repeat:repeat-y;
+		background-position:right top;			
+	}
+		
+	#JobListBodyDashboardHeaderDiv {
+		height: 89px;
+		margin-top: -89px;
+		width: 990px;
+	}
+	
+	#JobListContent {
+		background-image: url(/XMPieDashboard/Images/right_shadow.jpg);
+		background-repeat:repeat-y;
+		background-position:right top;	
+		height:100%;		
+	}
+	
+	#JobListBodyAdminFooter {
+		font-size: 10px;
+		height: 10px;
+		margin-top: 6px;
+		margin-bottom: -10px;
+	}
+		
+	#JobListBodyMasterContainer {
+		width: 990px;
+		height:100%;
+		border-bottom-style:solid;
+		border-color: #52ba1f;
+		border-bottom-width: 5px; 		
+		background-color:White;
+
+	}
+	
+	#JobListBodyInnerContainer	{
+		border-width: 0 1px;
+		border-color: #17ae50;
+		border-style: solid;
+		height:100%;	
+	}
+	
+	#JobListBodyInnerBox {
+		margin: 0 15px 0 15px;
+		height:100%;
+	}	
+	

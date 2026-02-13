@@ -1,0 +1,29 @@
+GET dev.rex3.com/Krio/ToppsCardFactory_NEW/Checklist/Project/
+X-API-KEY: AD2F5B14-6FF0-4DD4-AB7B-26D2C6AF9308
+
+###
+
+GET toppscardfactory.rex3.com/Checklist/Project/
+X-API-KEY: AD2F5B14-6FF0-4DD4-AB7B-26D2C6AF9308
+
+###
+
+GET toppscardfactory.rex3.com/Checklist?projectCode=24TBB1
+X-API-KEY: AD2F5B14-6FF0-4DD4-AB7B-26D2C6AF9308
+
+###
+
+GET dev.rex3.com/Krio/ToppsCardFactory_NEW/Checklist?projectCode=99ZZZZ
+X-API-KEY: AD2F5B14-6FF0-4DD4-AB7B-26D2C6AF9308
+
+###
+
+GET dev.rex3.com/Krio/ToppsCardFactory_NEW/Checklist/Status.php?projectCode=10OAKP
+X-API-KEY: AD2F5B14-6FF0-4DD4-AB7B-26D2C6AF9308
+
+###
+
+GET toppscardfactory.rex3.com/Checklist/Status.php?projectCode=26UCL1
+X-API-KEY: F583C974-7A43-40AB-BAF6-1BE7074510BA
+
+###

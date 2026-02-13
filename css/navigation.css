@@ -1,0 +1,59 @@
+/* NAVIGATION  -------------------------------------------------------------- */
+#nav {
+	width:960px;
+    height: 40px;
+    z-index: 5;
+}
+#nav ul.sf-menu {
+	float:left;
+	font:11px Verdana, Arial, Helvetica, sans-serif;
+	line-height:1.0;
+    list-style-type: none;
+    margin: 0 0 0 0;
+}
+#nav .sf-menu a {
+	padding:11px 13px;
+	z-index:200;
+	display:block;
+	position:relative;
+	color:#c4c4c4;
+	text-decoration:none;
+}
+#nav .sf-menu li {
+	background:transparent;
+	z-index:200;
+	float:left;
+	position:relative;
+}
+#nav .sf-menu li:hover { visibility:inherit; /* fixes IE7 'sticky bug' */ }
+#nav .sf-menu li:hover, #nav .sf-menu li.sfHover, #nav .sf-menu a:focus, #nav .sf-menu a:hover, #nav .sf-menu a:active {
+	color:#fff;
+	outline:0;
+	background:#222;
+}
+#nav .sf-menu ul li:hover, #nav .sf-menu ul a:focus, #nav .sf-menu ul a:hover, #nav .sf-menu ul a:active { background:#333; }
+.sf-menu ul {
+	position:absolute;
+	top:-999em;
+	width:13em;
+	background:#222;
+    margin: 0;
+    list-style-type: none;
+}
+.sf-menu ul li { width:100%; }
+.sf-menu li:hover ul, .sf-menu li.sfHover ul {
+	left:0;
+	top:2.5em;
+	z-index:99;
+}
+ul.sf-menu li:hover li ul, ul.sf-menu li.sfHover li ul { top:-999em; }
+ul.sf-menu li li:hover ul, ul.sf-menu li li.sfHover ul {
+	left:-13em;
+	top:0;
+}
+ul.sf-menu li li:hover li ul, ul.sf-menu li li.sfHover li ul { top:-999em; }
+ul.sf-menu li li li:hover ul, ul.sf-menu li li li.sfHover ul {
+	left:-13em;
+	top:0;
+}
+.sf-sub-indicator { display:none; }

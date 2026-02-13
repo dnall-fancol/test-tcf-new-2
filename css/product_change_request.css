@@ -1,0 +1,113 @@
+h5 {
+    margin-top: 0;
+}
+
+table.pcr_layout, table.pcr_layout tbody td {
+    background-color: #F5F5F5;
+    border: none;
+}
+
+.pcr_layout label, .pcr_container_wrap label {
+    text-transform: none;
+    color: #666666;
+    margin: 0;
+    font-weight: bold;
+    font-size: 12px;
+    display: block;
+}
+
+input[type=text], textarea {
+    width: 90%;
+}
+
+input[type=submit] {
+    float: right;
+}
+
+.other-change-type-wrap {
+    display: none;
+}
+
+#errors li {
+    color: red;
+}
+
+#success_messages li {
+    color: #008000;
+}
+
+#errors, #success_messages {
+    float: right;
+}
+
+#main_content {
+    width: 98%;
+}
+
+.subset_ids_wrap {
+    width: 50%;
+}
+
+span.radio-wrap {
+    margin-right: 10px;
+}
+
+label.inline {
+    display: inline;
+    margin-right: 10px;
+}
+
+table.no-bottom-pad-tds tbody tr td {
+    padding-bottom: 0;
+}
+
+#main-table_filter {
+    display: none;
+}
+
+#main-table_length {
+    margin-bottom: 10px;
+}
+
+#request_history {
+    width: auto;
+    margin-top: 10px;
+}
+
+.pcr_container_wrap {
+    padding-left: 10px;
+}
+
+.urgent-flag-tbl {
+    width: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.filters {
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    padding: 3px 5px;
+    background-color: #e5e5e5;
+}
+
+.filters table tbody td {
+    background-color: #e5e5e5;
+}
+
+.division_project_select_filter {
+    margin-bottom: 10px;
+}
+
+#bagWrap {
+    margin-top: 10px;
+}
+
+#bagWrap h5 {
+    margin-top: 10px;
+     margin-bottom: 0px;
+}
+
+#finalizeBag {
+    margin-top: 10px;
+}

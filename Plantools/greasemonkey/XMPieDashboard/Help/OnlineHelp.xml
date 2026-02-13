@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<OnlineHelp relativePath="/XMPieDashboard/Help/WebHelp/" mainHelpPage="">
+  <Pages>
+    <Page id="" absoluteUrl="/XMPieDashboard/Document/DocumentProcessINDD.aspx" helpPage="Introduction.htm#uProduceProcessPage/ProducePrintOutputFiles/Introduction.htm"></Page>
+    <Page id="" absoluteUrl="/XMPieDashboard/JobCenter/JobList.aspx" helpPage="!SSL!/WebHelp/uProduce_OLH_Test.htm"></Page>
+  </Pages>
+  <Sections>
+    <Section name="Recipients section" id="001" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Recipients.htm" comment=""></Section>
+    <Section name="Range section" id="002" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Range.htm" comment=""></Section>
+    <Section name="Production and Deployment section" id="003" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Production_and_Deployment.htm" comment=""></Section>
+    <Section name="Tracking section" id="004" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Tracking.htm" comment=""></Section>
+    <Section name="Policies section" id="005" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Policies.htm" comment=""></Section>
+    <Section name="Copies section" id="006" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Copies.htm" comment=""></Section>
+    <Section name="Step and Repeat section" id="007" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Imposition.htm" comment=""></Section>
+    <Section name="Advanced Parameters section" id="008" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/Advanced_Parameters.htm" comment=""></Section>
+	<Section name="JDF section" id="009" helpPage="uProduceOnlineHelp/ProducePrintOutputFiles/JDF.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="010" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Introduction_to_Adapt_Campaign_for_Web_Wizard.htm" comment=""></Section>
+	  <Section name="Upload Campaign Advanced Data" id="011" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="012" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Data_Source_and_Recipient_Table_Selection.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="013" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Site_Domain.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="015" helpPage="uProduceOnlineHelp/AdaptDSForWeb/Sample_Resulting_URL.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="016" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Creating_Personalized_Websites_using_RURL_Wizard.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="017" helpPage="uProduceOnlineHelp/AdaptDSForWeb/Recipient_Table_Selection.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="018" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Recipient_Key_Format.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="019" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Sample_Resulting_URL.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="020" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Handling_Duplicate_Recipient_Key_Values.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="021" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Modifying_the_Plan_INSERT_Expression.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="022" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Configure_Campaign_Tracking.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="023" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Billing_Model.htm" comment=""></Section>
+	  <Section name="Upload Campaign" id="024" helpPage="uProduceOnlineHelp/AdaptCampaignForWeb/Recipient_Key_Placement.htm" comment=""></Section>
+  </Sections>
+</OnlineHelp>

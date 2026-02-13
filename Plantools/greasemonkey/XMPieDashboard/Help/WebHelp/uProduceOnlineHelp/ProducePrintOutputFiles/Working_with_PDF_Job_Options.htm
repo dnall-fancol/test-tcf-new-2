@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Working_with_PDF_Job_Options</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\User Guide\FM\ProducePrintOutputFiles.fm" />
+ <link rel="stylesheet" href="ProducePrintOutputFiles.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Producing Print Output Files\nAdvanced Parameters\nWorking_with_PDF_Job_Options");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction.htm\">Producing Print Output Files<\/a> &gt; <a href=\"Advanced_Parameters.htm\">Advanced Parameters<\/a> &gt; Working_with_PDF_Job_Options<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_19864_Working_with_PDF"></a>Working <a name="CSH_2"></a>with PDF Job Options</p>
+ <p class="FM_bBody">When processing a Print Output file, where&#160;the <span class="FM_ScreenObject">Print Format</span>&#160;is either PDF or <br />PDF/VT-1, you can control its PDF generation settings. These settings include choices of image compression parameters, fonts handling and output intent color profiles.</p>
+ <p class="FM_bBody">These settings are controlled by choosing an Adobe <span class="FM_Emphasis">Job options</span>&#160;file. <br />Job options files contain PDF generation settings and are normally created and edited in either Adobe InDesign or Adobe Distiller.</p>
+ <p class="FM_h3Heading3">Using Job Options</p>
+ <p class="FM_bBody">uProduce uses PDF job options to print and proof PDF and PDF/VT-1 Documents. uProduce provides two default job options files:</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Code">XMPieHighQuaility</span>&nbsp;—&nbsp;high quality, default for creating print output through the <span class="FM_ScreenObject">Process</span>&#160;page.</p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Code">XMPieProofQuaility</span>&nbsp;—&nbsp;proof quality, default for creating proofs through the <span class="FM_ScreenObject">Proof</span> page.</p>
+ <p class="FM_bBody">For Process jobs, you can replace the default job options file with other files. <br />This is done by going to the <span class="FM_ScreenObject">Process</span>&#160;page’s <span class="FM_ScreenObject">Advanced</span>&#160;section and changing the selection in the<span class="FM_ScreenObject"> PDF Export Settings</span> list.</p>
+ <p class="FM_bBody">For Proof jobs, you <span class="FM_Emphasis">cannot</span>&#160;replace the default job options file. However, you can edit its settings, as explained in the following section.</p>
+ <p class="FM_h3Heading3">Modifying or Adding New Job Options</p>
+ <p class="FM_bBody">You may wish to set different selections for the PDF generation settings. <br />For example, you may wish to select a specific color profile for the output intent. To do this, either modify the existing job options files, or add a new job options file (for Process jobs only). This is done by changing the contents of the uProduce job options folder.</p>
+ <p class="FM_bBody">Job options files are placed in the following uProduce folder:</p>
+ <p class="FM_coCode" style="font-family : Courier New; font-size  : 9.5pt;"><span class="FM_CodeNarrow" style="font-family : Courier New; font-style : normal; font-weight : normal; font-size  : 9.5pt; color   : #000000; text-decoration : none; letter-spacing : 0.00em; "><font size="2" color="black" style="font-size:9.500000pt;">&lt;XMPie Installation Drive&gt;:\XMPie\XMPieData\Shared\Settings\JobOptions</font></span></p>
+ <p class="FM_bBody">You can modify existing job options files, to change the way these files create PDF print files. For example, to change the PDF generation settings of a Proof job, edit the <span class="FM_Code">XMPieProofQuaility </span>file.</p>
+ <p class="FM_bBody">You can also add new job options for Process jobs. The new files you place in the <span class="FM_Code">JobOptions</span><span class="FM_CodeNarrow">&#160;</span>folder are added to the <span class="FM_ScreenObject">Process</span>&#160;page’s <span class="FM_ScreenObject">PDF Export Settings</span> list.</p>
+ <p class="FM_h4Heading4">Working with Job Options on Extension Servers</p>
+ <p class="FM_bBody">If you are working in a PersonalEffect Cluster configuration, the uProduce Director that manages the Cluster synchronizes its <span class="FM_Code">JobOptions</span>&#160;folder with those of all Extension Servers. There is no need to manually update the <span class="FM_Code">JobOptions</span><span class="FM_CodeNarrow">&#160;</span>folders on the Extension Servers.</p>
+ <p class="FM_bBody">While job options are handled automatically, you are required to handle color profiles manually. A job options file allows you to choose a color profile that serves as the output intent for PDF output. Color profiles are NOT synchronized by the uProduce Director on all Extension Servers. Therefore, if you use a non- system-default color profile, you must install it on all Extension Servers.</p>
+ <p class="FM_h4Heading4">Restrictions on Job Options Selections</p>
+ <p class="FM_bBody">The XMPie production process requires certain hard-coded settings, which override the settings in the job options file. You should be aware of these restrictions when you modify job options or add new ones. These overridden settings depend on the type of PDF you are processing, with some uProduce internal considerations:</p>
+ <p class="FM_b1fBul1First" style="font-weight : bold;">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>PDF Print Format</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Single-Record PDF</span>&nbsp;—&nbsp;when generating a separate PDF for each recipient (that is, when going to the <span class="FM_ScreenObject">Process</span>&#160;page’s <a href="Production_and_Deployment.htm#XREF_98087_Production_and">Production and Deployment</a>&#160;section, setting <span class="FM_ScreenObject">Print Format</span>&#160;to <span class="FM_ScreenObject">PDF</span>&#160;and enabling <span class="FM_ScreenObject">Separate file for each record</span>), there are no restrictions.</p>
+ <p class="FM_b2Bul2Mid"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Optimized PDF</span>&nbsp;—&nbsp;when generating batch PDF print output for <span class="FM_Emphasis">more than five recipients</span>, the production process creates a PostScript file, which is later transformed into a PDF file through a mechanism called &quot;Distilling&quot;. In this case, any job options apply to Adobe InDesign, but not to Adobe Distiller, are ignored. Note that any settings that are implemented in PDF, but not in Postscript, are ignored as well.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Others</span>&nbsp;—&nbsp;when generating batch PDF print output for <span class="FM_Emphasis">five recipients or</span>&#160;<span class="FM_Emphasis">less</span>, the production creates a PDF directly with InDesign. In this case, the following settings are ignored:</p>
+ <p class="FM_b3fBul3First"><span class="FM_BulletedSymbol">t<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_ScreenObject">Optimize for fast web view</span>&nbsp;—&nbsp;set to off.</p>
+ <p class="FM_b3lBul3Last"><span class="FM_BulletedSymbol">t<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_ScreenObject">Marks and Bleeds</span>&nbsp;—&nbsp;all settings are ignored.</p>
+ <p class="FM_b1lBul1Last" style="font-weight : bold;">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>PDF/VT-1 Print Format</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_ScreenObject">Optimize for fast web view</span>&nbsp;—&nbsp;set to off.</p>
+ <p class="FM_b2Bul2Mid"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_ScreenObject">Acrobat Compatibility Level </span>and <span class="FM_ScreenObject">Standard</span>&#160;are ignored, as PDF/VT-1 requires specific settings.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_ScreenObject">Marks and Bleeds</span>&nbsp;—&nbsp;all settings are ignored.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Introduction.htm#XREF_18882_Introduction">Introduction</a>&#160;</p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipients.htm#XREF_40422_Recipients_Range">Recipients</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Range.htm#XREF_84750_Range_verify">Range</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Production_and_Deployment.htm#XREF_98087_Production_and">Production and Deployment</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Tracking.htm#XREF_30550_Tracking">Tracking</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Policies.htm#XREF_19113_Policies">Policies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Copies.htm#XREF_26185_Copies">Copies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Imposition.htm#XREF_88009_Imposition">Imposition</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Parameters.htm#XREF_19570_Advanced_Parameters">Advanced Parameters</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="JDF.htm#XREF_95245_JDF">JDF</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Working_with_Global_Caching.htm#XREF_55263_Working_with">Working with Global Caching</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

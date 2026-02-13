@@ -1,0 +1,57 @@
+<UserScriptConfig>
+	<Script basedir="Auto_Login_CF" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="Logs into Card Factory upon reaching the login page." enabled="true" filename="Auto_Login_CF.user.js" installTime="1359562090111" modified="1359562168190" name="Auto Login CF" namespace="Auto Login CF" runAt="document-end" uuid="13e58875-4e6c-4c03-bb04-66d78eb81d32" version="1" installurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/Auto_Login_CF/Auto_Login_CF.user.js" updateurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/Auto_Login_CF/Auto_Login_CF.user.js">
+		<Grant>none</Grant>
+		<Include>http://toppscardfactory.rex3.com/login/Login.php?*</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="XMP_LOGIN" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="XMP_LOGIN.user.js" installTime="1359551295857" modified="1359551475203" name="XMP_LOGIN" namespace="XMP_LOGIN" runAt="document-end" uuid="a378fbdf-8b1e-497e-96d7-933fcb1f15ef" version="1" installurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/XMP_LOGIN/XMP_LOGIN.user.js" updateurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/XMP_LOGIN/XMP_LOGIN.user.js">
+		<Grant>none</Grant>
+		<Include>http://192.168.14.194/XMPieDashboard/login.aspx*</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="EPACE_LOGIN" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="EPACE_LOGIN.user.js" installTime="1359566770884" modified="1359567110746" name="EPACE LOGIN" namespace="EPACE LOGIN" runAt="document-end" uuid="ea197870-7c42-4c5f-ad19-cb0d4fecc9db" version="1" installurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/EPACE_LOGIN/EPACE_LOGIN.user.js" updateurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/EPACE_LOGIN/EPACE_LOGIN.user.js">
+		<Grant>none</Grant>
+		<Include>http://192.168.14.16/epace/login.html</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="Greasemonkey_API_Test" checkRemoteUpdates="1" dependhash="8f35707275b3e0507956497ab6478639f3616a2f" description="Checks what Greasemonkey functionality is available in your browser." enabled="false" filename="greasemonkey_api_test.user.js" installTime="1359500981333" modified="1359501363750" name="Greasemonkey API Test" namespace="inge.org.uk/userscripts" runAt="document-end" uuid="7ee24a6d-e4eb-4233-9fea-4714246efa68" version="0.1.0" installurl="http://inge.org.uk/userscripts/greasemonkey_api_test.user.js" updateurl="http://inge.org.uk/userscripts/greasemonkey_api_test.user.js">
+		<Grant>GM_addStyle</Grant>
+		<Grant>GM_deleteValue</Grant>
+		<Grant>GM_getResourceText</Grant>
+		<Grant>GM_getResourceURL</Grant>
+		<Grant>GM_getValue</Grant>
+		<Grant>GM_listValues</Grant>
+		<Grant>GM_log</Grant>
+		<Grant>GM_openInTab</Grant>
+		<Grant>GM_registerMenuCommand</Grant>
+		<Grant>GM_setValue</Grant>
+		<Grant>GM_xmlhttpRequest</Grant>
+		<Grant>unsafeWindow</Grant>
+		<Include>http://userscripts.org/scripts/show/109145</Include>
+		<Include>http://toppscardfactory.rex3.com/DataTools/compositionDataSetDriver.php</Include>
+		<Resource name="resourceScript" filename="greasemonkey_api_test.user-1.js" mimetype="application/javascript"/>
+		<Resource name="resourceIcon" filename="tick.png" mimetype="image/png"/>
+	</Script>
+	<Script basedir="Produce_Template_Button_Filter" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="Produce_Template_Button_Filter.user.js" installTime="1359652630757" modified="1359652626823" name="Produce_Template_Button_Filter" namespace="Produce_Template_Button_Filter" runAt="document-end" uuid="1ca8c607-18db-403c-a380-9e39a5a7ab06" version="1" installurl="http://toppscardfactory.rex3.com/plantools/greasemonkey/Produce_Template_Button_Filter.user.js" updateurl="http://toppscardfactory.rex3.com/plantools/greasemonkey/Produce_Template_Button_Filter.user.js">
+		<Grant>none</Grant>
+		<Include>http://192.168.14.194/XMPieDashboard/Document/DocumentDetails.aspx?AccountID=*&amp;AccountName=Topps+Card+Factory*</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="Topps_uProduce_Job_Filter" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="Topps_uProduce_Job_Filter.user.js" installTime="1360018414095" modified="1360078284995" name="Topps_uProduce_Job_Filter" namespace="Topps_uProduce_Job_Filter" runAt="document-end" uuid="7b7b2faf-5f2a-4730-8105-5d5b76881630" version="1" installurl="http://toppscardfactory.rex3.com/plantools/greasemonkey/Topps_uProduce_Job_Filter.user.js" updateurl="http://toppscardfactory.rex3.com/plantools/greasemonkey/Topps_uProduce_Job_Filter.user.js">
+		<Grant>GM_getValue</Grant>
+		<Grant>GM_setValue</Grant>
+		<Include>http://192.168.14.194/XMPieDashboard/Document/DocumentProcessINDD.aspx?AccountID=*&amp;AccountName=Topps+Card+Factory*</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="PICKUP" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="PICKUP.user.js" installTime="1359654296466" modified="1359655858605" name="PICKUP" namespace="PICKUP" runAt="document-end" uuid="510751ea-aca9-4371-ad41-7c397e5d7579" version="1" installurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/PICKUP/PICKUP.user.js" updateurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/PICKUP/PICKUP.user.js">
+		<Grant>none</Grant>
+		<Include>http://toppscardfactory.rex3.com/DataTools/dupevar.php</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+	<Script basedir="Most_Recent_Job_Shortcut" checkRemoteUpdates="1" dependhash="41e6ce06ec5bac4dc4bd5605b18e765141c4149d" description="" enabled="true" filename="Most_Recent_Job_Shortcut.user.js" installTime="1360075719422" modified="1360078732886" name="Most_Recent_Job Shortcut" namespace="Most_Recent_Job Shortcut" runAt="document-end" uuid="e23c9523-ff2a-4cdc-aa4b-52f7d99b9bbf" version="1" installurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/Most_Recent_Job_Shortcut/Most_Recent_Job_Shortcut.user.js" updateurl="file:///C:/Documents%20and%20Settings/operator/Application%20Data/Mozilla/Firefox/Profiles/k56aas9f.default/gm_scripts/Most_Recent_Job_Shortcut/Most_Recent_Job_Shortcut.user.js">
+		<Grant>GM_getValue</Grant>
+		<Grant>GM_setValue</Grant>
+		<Include>http://192.168.14.194/XMPieDashboard/JobCenter/JobList.aspx?*</Include>
+		<Require filename="jquery.min.js"/>
+	</Script>
+</UserScriptConfig>

@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Introduction to Adapt Campaign for Web Wizard</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\AdaptCampaignForWeb.fm" />
+ <link rel="stylesheet" href="AdaptCampaignForWeb.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Adapting Campaign for Web\nIntroduction to Adapt Campaign for Web Wizard");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction_to_Adapt_Campaign_for_Web_Wizard.htm\">Adapting Campaign for Web<\/a> &gt; Introduction to Adapt Campaign for Web Wizard<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2">Introduction to Adapt Campaign for Web Wizard</p>
+ <p class="FM_bfBodyAfterHeading">Typically, a Print Campaign is not ready for web usage. To prepare a Print Campaign for the web, uProduce provides the <span class="FM_Emphasis">Adapt Campaign for Web Wizard</span>. </p>
+ <p class="FM_bfBodyAfterHeading">The Adapt Campaign for Web Wizard gathers all the information needed to adapt a Campaign for web. This Wizard can be invoked either during the CPKG upload, or from an existing Campaign in uProduce.</p>
+ <p class="FM_bfBodyAfterHeading">A Web Campaign, or a Cross-Media Campaign, has special requirements that do not exist for Print-Only Campaigns. The Adapt Campaign for Web Wizard addresses these requirements in the following manner:</p>
+ <p class="FM_n1fNum1First" style="font-weight : bold;">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>Using Local Data Sources</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Need</span>: File-based Data Sources (for example, Excel, Access, etc.) are not suitable for a website, since they do not provide sufficient support for simultaneous and interactive access from multiple users.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Solution</span>: The Adapt Campaign for Web Wizard imports file-based Data Sources and makes them suitable for Web Campaigns.</p>
+ <p class="FM_n1Num1Mid" style="font-weight : bold;">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>Port Creation </b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Need</span>: Every XMPie website must have an Interactive Content Port (ICP). The Port is used for providing personalized information for the recipient as well as for updating recipient information and adding new recipients. In previous versions, Print Campaigns did not have ICP Ports. </p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Solution</span>: the uCreate Print connectivity to uProduce leverages upon the ICP Port capabilities. The Port conveys the ADOR Objects as well as the tracking information between the two components. Web Campaign Wizard creates a Port for the Campaign. In the <span class="FM_ScreenObject">RURL</span>&#160;step of the Web Campaign Wizard, you will be required to define a friendly Response URL for your website (see<span class="FM_Emphasis">&#160;Chapter 4: Adapting Campaigns for Web </span>in the <span class="FM_Emphasis">uProduce for e-Media User Guide</span>).</p>
+ <p class="FM_n1Num1Mid" style="font-weight : bold;">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>Recipient Key</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Need</span>: The personalized part of a RURL should contain a human-readable unique Recipient identifier (&quot;XMPie Recipient Key&quot;, such as &quot;John.Smith232&quot;). The uCreate Print Campaign’s Data Source may not contain such values. </p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Solution</span>: Web Campaign Wizard creates a unique Recipient Key:</p>
+ <p class="FM_n3fNum3First">i.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Adds the <span class="FM_Code">XMPieRecipientKey</span>&#160;column, if it does not already exist, to the imported Recipient Tables, and updates the Plan’s Recipient Schema to include it.</p>
+ <p class="FM_n3Num3Mid">ii.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Populates the <span class="FM_Code">XMPieRecipientKey</span>&#160;column, creating a unique value for each Recipient, if such value does not already exists. The user needs to define the format of the Recipient Key. For example:<br /><span class="FM_Code">[[First Name]].[[Last Name]]</span>&#160;uses the combination of the first name and last name of the Recipient to create a unique Recipient Key.</p>
+ <p class="FM_n3Num3Mid">iii.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Sets <span class="FM_Code">XMPieRecipientKey</span> to be the Plan’s Primary Field.</p>
+ <p class="FM_n1Num1Mid" style="font-weight : bold;">4.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>ADOR Object Write Expressions (“Write ADORs”)</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Need</span>: A website may contain forms for updating Recipient information or running a survey. XMPie websites use Write ADORs for this purpose. Write ADORs define how user-defined information should be stored in the database. The Print Campaign's Plan naturally does not have ADOR Object Write expressions.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Solution</span>: Web Campaign Wizard creates Write expressions for all fields in the Recipient database.</p>
+ <p class="FM_n1lNum1Last" style="font-weight : bold;">5.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold" style="font-weight : bold; "><b>Adding new users to the database</b></span></p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><span class="FM_Bold">Need</span>: You might want to use a website to add more recipients. Using XMPie this is possible in two ways: either by referring a friend or by registration. To support these methods, the Campaign Plan must have “Write ADORs” and an <span class="FM_Emphasis">INSERT Expression</span>. The INSERT Expression is used to define a new Recipient Key for a new Recipient. Print Campaigns do not have an INSERT Expression.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span><span class="FM_Bold">Solution</span>: Web Campaign Wizard sets the Plan’s INSERT Expression to match the Recipient Key Format, so that new Recipients’ XMPieRecipientKeys have the same format as existing ones.</p>
+ <p class="FM_c2Cont2">At the final page of the Wizard, the user can continue directly to the RURL Wizard to create an actual website. This is done by clicking the <span class="FM_ScreenObject">Create a website</span>&#160;button in the <span class="FM_ScreenObject">Done</span>&#160;page of the Web Campaign Wizard. Within a few additional mouse clicks, the user can have a working website. The transfer to the RURL Wizard is graceful, and does not require retyping the password or re-selecting the Account or Campaign.</p>
+ <p class="FM_bfBodyAfterHeading">Alternatively, the user may decide to create a website and run the RURL Wizard later.</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Data_Source_and_Recipient_Table_Selection</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\AdaptCampaignForWeb.fm" />
+ <link rel="stylesheet" href="AdaptCampaignForWeb.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Adapting Campaign for Web\nData Source and Recipient Table Selection");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction_to_Adapt_Campaign_for_Web_Wizard.htm\">Adapting Campaign for Web<\/a> &gt; Data Source and Recipient Table Selection<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_31671_Data_Source_and"></a>Data Source and Recipient Table Selection</p>
+ <p class="FM_bBody">The <span class="FM_ScreenObject">Recipients</span><span class="FM_Bold">&#160;</span>step allows you to select the Data Sources and Recipient table(s). Recipient Tables contain a list of the Campaign's Recipients. A Recipient Table is a critical component of any uProduce Campaign: any Campaign must include at least one Recipient Table.</p>
+ <p class="FM_h3Heading3">Recipient List </p>
+ <p class="FM_bBody">This section contains definitions of <span class="FM_ScreenObject">Recipient Data Source</span> and<span class="FM_Bold">&#160;</span><span class="FM_ScreenObject">Recipient Table</span>.</p>
+ <p class="FM_h4Heading4">Recipients Data Source </p>
+ <p class="FM_bBody">Select the Data Source on uProduce from which your Campaign will retrieve the Recipient data. When changing the <span class="FM_ScreenObject">Recipients Data Source</span>, the <span class="FM_ScreenObject">Recipient Table </span>field is replaced with the first Recipient Table from the new Data Source. </p>
+ <p class="FM_h4Heading4">Recipient Table</p>
+ <p class="FM_bBody">By default, this field displays the name of the first Recipient Table found in the selected Data Source. </p>
+ <p class="FM_bBody">The Recipient Table is the table that includes the information about the Recipients who will receive the personalized website. A Recipient Table is defined by the user in the <span class="FM_ScreenObject">Data Source Details</span>&#160;page. If you are uploading a new Campaign, the system automatically identifes Recipient Tables that match the Plan’s Schema (if the Data Source contains less than 20 tables). The <span class="FM_ScreenObject">XMPieRecipientKey</span>&#160;field is added automatically by the Adapt Campaign for the Web and Adapt Data Source for Web processes. </p>
+ <p class="FM_bBody">If you wish to select more than one Recipient table, click the <span class="FM_ScreenObject">Advanced Settings </span>link (recommended for advanced users only) (see <a href="Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm#XREF_80486_Advanced_Data">Advanced Data Source Settings Page (recommended for advanced users only)</a> for more information about multiple Recipient Tables.</p>
+ <p class="FM_h4Heading4">Additional Data Sources </p>
+ <p class="FM_bBody">In addition to the <span class="FM_ScreenObject">Recipients Data Source</span>, you will be required to define other Data Sources containing information related to your Campaign, as required by your Plan file. </p>
+ <p class="FM_bBody">The left column displays the names of the Data Schemas defined in the Campaign's Plan file. A Data Schema defines the Data Source structure expected by your Campaign Logic (including the required tables, their fields (column headers), the data type they represent and the relationship between them). For each listed Data Schema, select the relevant uProduce Data Source from the drop-down list in the right column. </p>
+ <p class="FM_h3Heading3">About Local Data Sources</p>
+ <p class="FM_bBody">Local Data Sources enable using file-based data in uProduce Web Campaigns.</p>
+ <p class="FM_bBody">File-based data, such as Excel, Access, or CSV files, is not suited for the demands of Web Campaigns. uProduce enables importing such file-based data into a dedicated data storage space as Local Data Sources, thus enabling using it in Web Campaigns. </p>
+ <p class="FM_bBody">Local Data Sources can be exported from uProduce to any supported file-based format.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Billing_Model.htm#XREF_93812_Billing_Model">Billing Model</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm#XREF_80486_Advanced_Data">Advanced Data Source Settings Page (recommended for advanced users only)</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Site_Domain.htm#XREF_67772_RURL_Base_Address">Site Domain</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipient_Key_Placement.htm#XREF_58537_Recipient_Key">Recipient Key Placement</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipient_Key_Format.htm#XREF_57088_Recipient_Key">Recipient Key Format</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Sample_Resulting_URL.htm#XREF_14508_Sample_Resulting">Sample Resulting URL</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Handling_Duplicate_Recipient_Key_Values.htm#XREF_87306_Handling_Duplicate">Handling Duplicate Recipient Key Values</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Modifying_the_Plan_INSERT_Expression.htm#XREF_61705_Modifying_the_Plan">Modifying the Plan INSERT Expression</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Configure_Campaign_Tracking.htm#XREF_74737_Configure_Campaign">Configure Campaign Tracking</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

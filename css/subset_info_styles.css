@@ -1,0 +1,11 @@
+#main_content li { font-size: 12px; }
+.image_name_disp { margin-right: 10px; font-weight: 900; }
+.is_link { color: #2D9AD3; }
+.is_link:hover { text-decoration: underline; cursor:pointer; }
+.fix_mult, .fix_mult_subset { margin-left: 15px; color: #2D9AD3; }
+.fade_50 { opacity: .40; }
+.example_img_chk { max-height: 130px; }
+.example_img_chk:hover { cursor: pointer; }
+.image_chk_tbl { width: auto; height: auto; margin-top: 10px; }
+.currently_picks_up { font-weight: 900; font-size: smaller; }
+#fix_options_wrap { display: inline; margin-left: 100px; }

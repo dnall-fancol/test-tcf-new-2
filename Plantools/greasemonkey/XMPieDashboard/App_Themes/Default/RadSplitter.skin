@@ -1,0 +1,5 @@
+<%@ Register TagPrefix="radSpl" Namespace="Telerik.WebControls" Assembly="RadSplitter.Net2" %>
+<radSpl:RadSplitter
+    runat="server" 
+    Skin="Default">
+</radSpl:RadSplitter>

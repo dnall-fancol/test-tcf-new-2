@@ -1,0 +1,116 @@
+.clearfix:after {
+    content: ".";
+    visibility: hidden;
+    display: block;
+    height: 0;
+    clear: both;
+}
+
+h5 {
+    color: #000;
+    margin: 0;
+}
+
+.filter-form-group {
+    float: left;
+    width: 200px;
+    margin-right: 30px;
+}
+
+.filter-form-group input {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.filter-form-group input[type="submit"] {
+    background-color: #fff;
+    width: auto;
+}
+
+.contact-lists {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    gap: 10px;
+}
+
+.contact-list-entry {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-list-entry:first-child {
+    margin-left: 0;
+}
+
+.contact-list-entry:last-child {
+    margin-right: 0;
+}
+
+.contact-list-entry h3 {
+    margin-top: 0;
+    margin-bottom: 2px;
+}
+
+.contact-list-entry-header {
+    margin-bottom: 8px;
+}
+
+.copy-contact-list-recipients {
+    font-size: 13px;
+    text-decoration: underline;
+    float: right;
+    font-weight: 600;
+}
+
+.copy-contact-list-recipients:hover {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.contact-list-keywords-list {
+    margin: 0;
+}
+
+.recipients-list {
+    margin-top: 15px;
+}
+
+.recipient-row {
+    word-break: break-all;
+}
+
+.recipient-project-manager-flag {
+    font-size: 12px;
+    color: #fff;
+    font-weight: 500;
+    margin-right: 5px;
+    border-radius: 9999px;
+    background-color: darkslateblue;
+    padding: 2px 6px;
+}
+
+.recipient-description-flag {
+    display: block;
+    font-size: 12px;
+    color: black;
+    font-weight: 600;
+}
+
+.download-email-instructions img {
+    width: 30px;
+}
+
+.contact-list-entry-description p:not(:first-child) {
+    margin-top: 15px;
+}
+
+.contact-list-entry-description ul {
+    list-style-position: outside;
+    list-style-type: circle;
+    margin-left: 10px;
+}

@@ -1,0 +1,380 @@
+h2 {
+    font-size: 13.5px;
+}
+
+h5 {
+    margin-top: 5px;
+    font-weight: 300;
+    text-transform: none;
+    font-size: 13px;
+}
+
+#content {
+    width: 960px !important;
+    padding-top: 10px !important;
+    padding-bottom: 5px !important;
+}
+
+#main_content {
+    width: 86.5% !important;
+}
+
+.secondary_content {
+    width: 11% !important;
+}
+
+textarea.proof_side {
+    margin-left: 0 !important;
+}
+
+span.proof_label {
+    padding-left: 8px !important;
+}
+
+.showAnnotationBox img {
+    width: 16px !important;
+    height: 16px !important;
+}
+
+#table_results {
+    max-height: 620px !important;
+}
+
+#table_results_related {
+    overflow: auto;
+    width: 100%;
+}
+
+.starImage {
+    cursor: pointer;
+}
+
+.showAnnotationBox img {
+    width: 13px !important;
+    height: 13px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.star img {
+    margin-top: 3px !important;
+}
+
+.light-link {
+    text-decoration: none;
+    color: #666;
+    border-bottom: 1px dotted #666;
+}
+
+.light-link:hover {
+    border-bottom: 1px solid #666;
+}
+
+.toggle_other_cards {
+    width: 8px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.not-in-proof td {
+    background-color: #f6f6f6 !important;
+}
+
+#proof_info_right {
+    float: right;
+}
+
+#proof_info_right b {
+    margin-left: 10px;
+}
+
+#proof_info {
+    position: absolute;
+    right: 120px;
+    top: 5px;
+    width: 240px;
+    float: right;
+    height: 40px;
+}
+
+#proof_info thead tr th, #proof_info tbody td, #proof-owner-table tbody th {
+    font-size: 10px;
+    padding: 1px 4px;
+}
+
+#proof_top_info {
+    margin-bottom: 10px !important;
+}
+
+.tcid_link {
+    text-decoration: underline;
+    color: #666;
+}
+
+.tcid_link:hover {
+    color: #2D9AD3;
+    text-decoration: none;
+}
+
+.pu_warnings_info {
+    display: none;
+}
+
+.verified, .notverified {
+    clear: both;
+    display: block;
+}
+
+.verified {
+    color: #8DCE9A;
+    display: none;
+}
+
+.notverified {
+    color: #F77;
+}
+
+.addressedCheckBox, .addressedText, .global_comment {
+    display: none !important;
+}
+
+.notes_comments_wrapper {
+    display: none;
+}
+
+.add_anno_com img {
+    width: 9px;
+    height: 9px;
+}
+
+.faded_comment_thread_box {
+    opacity: .3;
+}
+
+#top_nav {
+    width: 1000px !important;
+}
+
+.STET {
+    display: block !important;
+}
+
+.multi_annos_list {
+    margin: 0 0 0 20px;
+    font-size: 9px !important;
+    line-height: 17px;
+}
+
+.sub_disp {
+    font-size: 10px;
+}
+
+.multi_row td {
+    background-color: #eaf6fa;
+}
+
+#table_res th {
+    font-size: 11px;
+    padding: 2px 2px 2px 10px;
+}
+
+.anno_wrap {
+    display: block;
+}
+
+#batch_anno_cat, #new_anno_cat {
+    margin-top: 10px;
+}
+
+#batch_anno_cat {
+    max-width: 110px;
+}
+
+#new_anno_popup {
+    display: block;
+    clear: both;
+    width: 90%;
+}
+
+#bottom_anno_temp {
+    max-width: 140px;
+}
+
+#proof_template_wrapper {
+    display: block;
+    border-bottom: 1px dotted #666;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+#template_button_popup_wrapper {
+    margin-top: 10px;
+}
+
+#proof_template_wrapper .template_button, #template_button_popup_wrapper .template_button_popup {
+    display: inline;
+    margin-right: 10px;
+    padding: 1px 6px !important;
+}
+
+#proof_bottom_links {
+    float: left;
+}
+
+#globalAnnotationsWrapper {
+    float: left;
+    display: inline;
+    clear: none;
+    margin-right: 40px;
+    margin-top: 10px;
+}
+
+#additionalRequestsListings, #pagesNotRippedInProofListings {
+    clear: both;
+    margin-bottom: 10px;
+}
+
+#bottom_rects {
+    clear: both;
+    display: block;
+}
+
+#globalAnnotationsWrapper {
+    margin-bottom: 15px;
+}
+
+#globalAnnotationsWrapper li {
+    margin-left: 20px;
+}
+
+#additionalRequestsListings h5, #globalAnnotationsWrapper h5, #pagesNotRippedInProofListings h5 {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    font-weight: 900;
+    text-decoration: underline;
+}
+
+.delete_global_annotation_instance, .add_comment_to_global_annotation_instance,
+.stet_global_annotation_instance, .unstet_global_annotation_instance, .verify_global_annotation_instance {
+    height: 10px;
+    margin-right: 9px;
+}
+
+.delete_global_annotation_instance:hover, .add_comment_to_global_annotation_instance:hover,
+.stet_global_annotation_instance:hover, .unstet_global_annotation_instance:hover, .verify_global_annotation_instance {
+    cursor: pointer;
+}
+
+#showRequestBox {
+    margin-left: 6px;
+}
+
+#proof_bottom_links {
+    margin-bottom: 10px !important;
+}
+
+.search_suggestion {
+    display: block;
+}
+
+.search_suggestion:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#retouching_vendor_sel_wrap {
+    margin-top: 10px;
+}
+
+#new_anno_cat, #new_anno_temp, #retouching_vendor_name, #retouching_vendor_id, #retouching_vendor_sel_wrap {
+    display: none;
+}
+
+#example_annotation_output {
+    display: block;
+    margin-top: 10px;
+}
+
+#your_annotation_ex {
+    display: block;
+    font-weight: 600;
+}
+
+#standard_toggle_wrapper {
+    margin-top: 50px;
+}
+
+#select_standard_below {
+    font-weight: 900;
+    display: block;
+}
+
+#select_standard_below {
+    margin-bottom: 5px;
+}
+
+.suggestion_category {
+    font-weight: 900;
+    margin-bottom: 5px !important;
+    margin-top: 10px !important;
+}
+
+.global_from_other_round {
+    color: #F77;
+}
+
+#annotation_edit {
+    width: 90%;
+    height: 70px;
+}
+
+.delete_add_request:hover {
+    cursor: pointer;
+}
+
+.small_example_text {
+    font-size: 11px;
+    font-weight: 300;
+    text-decoration: none;
+    border: none;
+    display: inline;
+}
+
+td.icon_wrapper_td {
+    text-align: center;
+}
+
+.unlockImages img {
+    margin-top: 5px;
+}
+
+#retouching_vendor_sel_message {
+    margin-left: 10px;
+}
+
+#proof-owner-banner {
+    margin-bottom: 5px;
+}
+
+#proof-owner-table {
+    width: auto;
+}
+
+#assignment-log-container {
+    display: none;
+}
+
+#assignment-log-table {
+    width: auto;
+}
+
+#load-assignment-log, #close-assignment-log {
+    text-decoration: underline;
+    color: -webkit-link;
+}
+
+#load-assignment-log:hover, #close-assignment-log:hover {
+    cursor: pointer;
+}
+
+.cap-routing-flag { font-weight: 900; color: red; }

@@ -1,0 +1,420 @@
+﻿
+    .ContainerRelative
+    {
+    	position:relative;
+    }
+    #bannerDiv 
+    {
+    	width:100%;
+    	height: 66px;
+    }
+    
+    #leftBannerDiv
+    {
+    	background-image: url(/XMPieDashboard/Images/Header/uProduce_last2.png);
+    	background-repeat:no-repeat;
+    	height: 66px;
+    	width:337px;
+    	float:left;
+    }
+    
+    #mainBannerDiv
+    {
+    	height:66px;
+    	width:auto;
+    	/*float:left;*/
+    	background:white;
+    	border-top:1px solid #18ae51;
+    	border-right:1px solid #18ae51;
+    }
+    
+    #nav
+    {
+    	position:relative;
+    	height: 51px;
+    	margin-top:0;
+    	margin-left: 0;
+    	width:610px;
+    	float:left;
+    }
+    
+    #nav > div
+    {
+    	position:absolute;
+    	left:0;
+    }
+    
+    #nav div.divider
+    {
+		float:left;
+		font-size:17px;
+		margin-top:16px;
+		color: #18578b;
+		font-family:Arial;
+    }
+    
+    
+.HeaderCell 
+{
+	float:left;
+}	
+
+
+
+.HeaderCell a.HeaderLink
+{
+	background-image: url(/XMPieDashboard/Images/Header/right_side.jpg);
+	background-repeat:no-repeat;
+	background-position: right top;
+}
+.HeaderCell.hover a.HeaderLink
+{
+	background-position: right -51px;
+}
+.HeaderCell.selected .selectedHeaderTextLabel 
+{
+	text-align:left;
+	background-color:Transparent;
+	font-family: Verdana, Arial, Sans_Serif;
+	font-size:12px;	
+	color: #214057;
+	cursor: pointer;
+	display:inline-block;
+	overflow:hidden;		
+}
+
+.HeaderCell.hover a.wrapper
+{
+	background-position: right -51px;
+}
+
+.HeaderCell.selected a
+{
+	background-position: right -102px;
+}
+
+div.Accounts span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left top;
+}
+div.Accounts.hover span
+{
+	background-position: left -51px;
+}
+div.Accounts.selected span
+{
+	background-position: left -102px;
+}
+div.Campaign span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -153px;
+}
+div.Campaign.hover span
+{
+	background-position: left -204px;
+}
+div.Campaign.selected span
+{
+	background-position: left -255px;
+}
+
+div.JobCenter span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -306px;
+}
+
+
+div.JobCenter.hover span
+{
+	background-position: left -357px;
+}
+div.JobCenter.selected span
+{
+	background-position: left -408px;
+}
+
+div.Settings span, div.ServerSettings span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -459px;
+}
+div.Settings.hover span, div.ServerSettings.hover span
+{
+	background-position: left -510px;
+}
+div.Settings.selected span, div.ServerSettings.selected span
+{
+	background-position: left -561px;
+}
+
+div.Users span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -612px;
+}
+div.Users.hover span
+{
+	background-position: left -663px;
+}
+div.Users.selected span
+{
+	background-position: left -714px;
+}
+
+div.Balance span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -765px;
+}
+div.Balance.hover span
+{
+	background-position: left -816px;
+}
+div.Balance.selected span
+{
+	background-position: left -867px;
+}
+
+div.CustomHidden
+{
+	/* display:none;	*/
+}
+
+div.Custom span
+{
+	display:inline-block;
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -765px;
+}
+
+div.Custom span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -918px;	
+}
+div.Custom.hover span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-position: left -969px;
+}
+div.Custom.selected span
+{
+	background-position: left -1020px;
+}
+
+div.MonitorTools span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -1071px;	
+}
+div.MonitorTools.hover span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-position: left -1122px;
+}
+div.MonitorTools.selected span
+{
+	background-position: left -1173px;
+}
+
+/* status warning*/
+div.MonitorTools1 span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -1224px;	
+}
+div.MonitorTools1.hover span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-position: left -1275px;
+}
+div.MonitorTools1.selected span
+{
+	background-position: left -1326px;
+}
+
+/* status error*/
+div.MonitorTools2 span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -1377px;	
+}
+div.MonitorTools2.hover span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-position: left -1428px;
+}
+div.MonitorTools2.selected span
+{
+	background-position: left -1479px;
+}
+
+/* status error*/
+div.MonitorTools3 span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-repeat:no-repeat;
+	background-position: left -1530px;	
+}
+div.MonitorTools3.hover span
+{
+	background-image: url(/XMPieDashboard/Images/Header/ALL_icons.jpg);
+	background-position: left -1581px;
+}
+div.MonitorTools3.selected span
+{
+	background-position: left -1632px;
+}
+
+.HeaderLink
+{
+		float:left;
+		display:block;
+		text-decoration:none;
+		height: 50px;
+		top: 0;
+}
+.HeaderTextLabel
+{
+	text-align:left;
+	background-color:Transparent;
+	font-family: Verdana, Arial, Sans_Serif;
+	font-size:12px;	
+	color: #18578b;
+	cursor: pointer;
+	display:inline-block;
+	overflow:hidden;
+}
+
+.smallerLabel
+{
+	text-align:left;
+	background-color:Transparent;
+	font-family: Verdana, Arial, Sans_Serif;
+	font-size:9px;	
+	color: #18578b;
+	font-weight: bold;
+	cursor: pointer;
+	display:inline-block;
+	overflow:hidden;
+	text-decoration: underline;
+	margin-left: 3px;
+	
+}
+
+#nav span
+{
+	padding: 18px 10px 0 30px;
+	height: 30px;
+}
+
+.HeaderTextHiddenLabel
+{	
+	display:none;
+}
+
+#loggedContainer
+{
+	position:absolute;
+	right:10px;
+	top: 8px;
+	font-size: 9px;
+	/*background-color:Red;*/
+	text-align:right;
+	width: 200px;
+}
+#loggedContainer div.loggedBox
+{
+	position:absolute;
+	/*right: 0px;*/
+	color:#214057;	
+	top:12px;
+	right:50px; 
+}
+#home
+{
+	height: 30px;
+	width: 30px;
+	background: url(/XMPieDashboard/images/XMPie_Logo_30_30.jpg) no-repeat;
+	position:absolute;
+	right:10px;
+	top: 10px;
+	display: inline-block;
+}
+
+
+#logoutContainer
+{
+	color:#1b4167;
+}
+
+#headerTitle
+{
+	height:18px;
+	color:#17ae50;
+	background-color:White;
+	font-size:12px; 
+	font-weight:bold; 
+	padding-left:15px;
+	border-left: solid 1px #52ba1f; /*  #17ae50; */
+	border-right: solid 1px #52ba1f; /*  #17ae50; */
+	padding-top:5px;
+}
+
+
+div#CustomButtonList
+{
+	position:absolute;
+	top: 65px;
+	z-index: 999999;
+	background-color:#caeda9;
+	border: solid 1px #41c467;
+	border-top-width: 0;
+	cursor: pointer;
+	cursor: hand;
+	display:none;
+}
+
+div#CustomButtonList ul
+{	
+	list-style-type:none;
+	padding: 2px 0;
+	text-decoration: none;
+	white-space: nowrap;
+	font-family: Verdana, Arial,  Helvetica, sans-serif;
+	font-size: 12px;
+}
+div#CustomButtonList ul li
+{	
+	padding: 1px 5px;
+	width: 90px;
+	color: #214067;
+}
+
+#CustomButtonList li a
+{
+	width: auto;
+	text-decoration: none;
+	display: block;
+	padding: 2px 20px 4px 20px;
+	color: #18578b;
+}
+.contRadEditor
+{
+    padding:0 24px 15px 24px;
+}
+

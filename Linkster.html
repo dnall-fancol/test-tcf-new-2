@@ -1,0 +1,262 @@
+<!DOCTYPE html
+     PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
+
+
+
+
+
+
+<head>
+<title>Linkster</title>
+
+<style type="text/css">
+
+form {  /* set width in form, not fieldset (still takes up more room w/ fieldset width */
+  font:100% verdana,arial,sans-serif;
+  margin: 0;
+  padding: 0;
+  min-width: 500px;
+  max-width: 600px;
+  width: 550px; 
+}
+
+form fieldset {
+  / * clear: both; note that this clear causes inputs to break to left in ie5.x mac, commented out */
+  border-color: #000;
+  border-color: #666666;
+
+  border-width: 1px;
+  border-style: solid;
+  padding: 10px;        /* padding in fieldset support spotty in IE */
+  margin: 0;
+}
+
+form fieldset legend {
+	font-size:1.1em; /* bump up legend font size, not too large or it'll overwrite border on left */
+                       /* be careful with padding, it'll shift the nice offset on top of border  */
+}
+
+form label { 
+	display: block;  /* block float the labels to left column, set a width */
+	float: left; 
+	width: 150px; 
+	padding: 0; 
+	margin: 5px 0 0; /* set top margin same as form input - textarea etc. elements */
+	text-align: right; 
+}
+
+form fieldset label:first-letter { /* use first-letter pseudo-class to underline accesskey, note that */
+	text-decoration:underline;    /* Firefox 1.07 WIN and Explorer 5.2 Mac don't support first-letter */
+                                    /* pseudo-class on legend elements, but do support it on label elements */
+                                    /* we instead underline first letter on each label element and accesskey */
+                                    /* each input. doing only legends would  lessens cognitive load */
+                                   /* opera breaks after first letter underlined legends but not labels */
+}
+
+form input, form textarea {
+	/* display: inline; inline display must not be set or will hide submit buttons in IE 5x mac */
+	width:auto;      /* set width of form elements to auto-size, otherwise watch for wrap on resize */
+	margin:5px 0 0 10px; /* set margin on left of form elements rather than right of
+                              label aligns textarea better in IE */
+}
+
+form input#reset {
+	margin-left:0px; /* set margin-left back to zero on reset button (set above) */
+}
+
+textarea { overflow: auto; }
+
+form small {
+	display: block;
+	margin: 0 0 5px 160px; /* instructions/comments left margin set to align w/ right column inputs */
+	padding: 1px 3px;
+	font-size: 88%;
+}
+
+form .required{font-weight:bold;} /* uses class instead of div, more efficient */
+
+form br {
+	clear:left; /* setting clear on inputs didn't work consistently, so brs added for degrade */
+}
+
+
+</style>
+
+
+
+</head>
+<body >
+
+
+<a href="http://epace.rex3.com/epace/login.html" >E-pace</a><br/>
+<a href="http://rr3.rex3.com/rex3/mantis/main_page.php" >Mantis</a><br/>
+<a href="http://64.135.71.206/direct.do?action=rremote" >Rampage Remote</a><br/>
+<a href="http://r3.rex3.com/rex3/pma/" >PHP MyAdmin</a><br/>
+<a href="http://r3.rex3.com/rex3/pma/moved_to_148/index.php?db=topps_card_factory_dev&token=5ca83ce7d218940c319281de79b40064 >PHP MyAdmin - internal only</a><br/>
+<a href="./DataTools/setProofSetPublishedStatus.php" >Set Proof set Published Status</a><br/>
+<a href="./Pace/managePaceJobs.php" >Manage Pace Jobs</a><br/>
+<a href="https://rtc.rex3.com:9443/ccm/web/projects/Topps%20Card%20Factory#action=com.ibm.team.dashboard.viewDashboard" >RTC</a><br/>
+<br/>
+
+<form>
+	<fieldset>
+		<legend>Topps Card Factory</legend>
+			<fieldset>
+				<legend>Home Page</legend>
+				<label></label><a href="http://toppscardfactory.rex3.com" >PROD</a><br/>
+				<label></label><a href="http://dev.rex3.com/jmuccione/ToppsCardFactoryToppsCardFactory/" >DEV -- Jay</a><br/>
+			</fieldset>
+			<fieldset>
+				<legend>Subset -- Delete</legend>
+				<label></label><a href="http://toppscardfactory.rex3.com/ObjectManagementTools/deleteSubset.php">Prod</a><br/>
+				<label></label><a href="http://dev.rex3.com/jmuccione/ToppsCardFactory/ObjectManagementTools/deleteSubset.php">DEV -- Jay</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Cropster</legend>
+
+			<fieldset>
+				<legend>V3</legend>
+					<label></label><a href="http://toppscardfactory.rex3.com/cropster/" >PROD - STABLE</a><br/>
+					<label></label><a href="http://dev.rex3.com/jmuccione/ToppsCardFactory/Cropster_v3.1/topps.php" >DEV -- Jay</a><br/>
+			</fieldset>
+			
+			
+			<fieldset>
+				<legend>V2</legend>
+					<label></label><a href="http://toppscardfactory.rex3.com/V2_cropster/Cropster_V2_.php" >PROD</a><br/>
+					<label></label><a href="http://dev.rex3.com/jmuccione/ToppsCardFacotry/V2_cropster/Cropster_V2_.php" >DEV</a><br/>
+			</fieldset>
+
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Case Management</legend>
+			<label></label><a href="http://r3.rex3.com/rex3/CaseManagement/DashBoard/caseListing.php" >PROD</a><br/>
+			<label></label><a href="http://dev.rex3.com/jmuccione/CaseManagement/DashBoard/caseListing.php" >DEV</a><br/>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Cumulus</legend>
+			<fieldset>
+				<legend>Queue Reader</legend>
+					<label></label><a href="http://toppslicensor.rex3.com/pipqueue6/action_queue_list.asp?pagesize=500" >Reader</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Reportster</legend>
+			<fieldset>
+				<label></label><a href="http://tpm.rex3.com/Reports/reports.html" >Prod OLD Projects</a><br/>
+				<label></label><a href="http://toppscardfactory.rex3.com/Reports/reports.html" >Prod New Projects</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Retouchster</legend>
+			<fieldset>
+				<label></label><a href="http://toppscardfactory.rex3.com/cropsterretoucher/retouch.html" >Prod NEW Projects</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Aging Links</legend>
+			<fieldset>
+				<label></label><a href="http://tpm.rex3.com/DataTools/showCardVariableStatus.php" >Show Card Variables Status</a><br/>
+				<label></label><a href="http://tpm.rex3.com/DataTools/uploadCardVariablesValuesByCSV.php" >Upload Card Variable Values</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form>
+	<fieldset>
+		<legend>Get Card Images For PiP</legend>
+			<fieldset>
+				<label></label><a href="http://tpm.rex3.com/DataTools/getCardImagesForPIP.php" >Old Projects</a><br/>
+				<label></label><a href="http://toppscardfactory.rex3.com/DataTools/getCardImagesForPIP.php" >New Projects</a><br/>
+			</fieldset>
+	</fieldset>
+</form>
+
+<br/>
+<br/>
+<form name='f2' method='post' action='http://toppscardfactory.rex3.com/cardrevisioncenter/updatecardvariables.php' >
+	<fieldset>
+		<legend>Update Card Variables</legend>
+			<fieldset>
+				<label for="projectId"  >Project ID:</label>
+					<input type='text' name='projectId' id='projectId' value="1" size="1" maxlength="4" value="" /><br/>
+
+				<label for="cardId" >Card Number:</label>
+					<input type='text' name='cardId'    id='cardId'    value="8001" size="1" maxlength="4" value="" /><br/>
+		
+				<label for="sub1"></label><input type='submit' name='su1b' />
+			</fieldset>
+	</fieldset>
+</form>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

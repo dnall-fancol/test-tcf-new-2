@@ -1,0 +1,59 @@
+h4 {
+    border: none;
+}
+
+#categories_table {
+    width: 99%;
+}
+
+#categories_table th, #templates_table th {
+    font-size: 10px !important;
+}
+
+.template_name {
+    width: 200px;
+}
+
+.keyword_column {
+    width: 80px;
+}
+
+td {
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+}
+
+#add_category, .add_template {
+    padding: 1px 4px !important;
+    margin-left: 10px;
+    display: inline;
+}
+
+#add_category_name, .add_template_name {
+    margin-left: 10px !important;
+}
+
+input[type="text"] {
+    padding: 2px;
+    font-weight: 300;
+}
+
+.template_input_options {
+    margin-bottom: 10px;
+}
+
+.keyword_input, .category_name_input, .template_name_input, .category_keyword_input {
+    display: none;
+}
+
+.template_edit img, .category_edit img {
+    width: 12px;
+}
+
+label {
+    font-weight: 700;
+}
+
+.active_image {
+    width: 14px;
+}

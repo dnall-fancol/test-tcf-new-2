@@ -1,0 +1,41 @@
+table th { font-weight: 300 !important; font-size: 10px !important; }
+#DashFilters label { margin-right: 5px; float: left; }
+#DashFilters { float: left; }
+#DashRight { width: 135px; float: right; text-align: center; }
+h5 {
+    font-size: 11px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+#sl_wrapper {
+    max-width: 750px !important;
+    overflow: auto;
+    width: 750px !important;
+}
+.next_filters {
+    display: block;
+    clear: both;
+    padding: 10px 0;
+}
+a {
+    text-decoration: none;
+    color: #067EBD;
+}
+a:hover {
+    text-decoration: underline
+}
+.go_back {
+    float: left;
+}
+.go_front {
+    float: right;
+}
+#fancybox-left-ico {
+ left: 20px;
+}
+
+#fancybox-right-ico {
+ right: 20px;
+ left: auto;
+}
+ol { list-style-type: decimal; margin-left: 20px; }

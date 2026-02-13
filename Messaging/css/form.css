@@ -1,0 +1,14 @@
+/* FORM ELEMENTS */
+input, select, textarea { padding: 5px; }
+fieldset { border: 0; }
+label { font-weight: 900; color: #f5f5f5; }
+.short { width: 77%; }
+.long { width: 90%; }
+.checkbox, .radio { vertical-align: middle; padding: 0; margin-right: 10px; }
+.required { color: red; }
+legend { font-style: italic; padding-bottom: 10px; }
+form p { padding: 0px 0 10px 0; }
+input.submit { background-color: #8ec62c; color: #fff; font-weight: 900; cursor: pointer; padding: 8px 14px; font-size: 14px; }
+label { margin-bottom: 0px !important; }
+h4 { margin-bottom: 0px !important;}
+.stn-form { margin-top: 20px; }

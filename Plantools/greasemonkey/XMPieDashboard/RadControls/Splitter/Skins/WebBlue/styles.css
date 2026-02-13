@@ -1,0 +1,393 @@
+/* border style definition */
+.RadSplitter_WebBlue,
+.RadSplitter_WebBlue .resizeBar,
+.RadSplitter_WebBlue .slideContainerResize,
+.RadSplitter_WebBlue .resizeBarOver,
+.RadSplitter_WebBlue .slideContainerResizeOver,
+.RadSplitter_WebBlue .resizeBarInactive,
+.RadSplitter_WebBlue .resizeBarHorizontal,
+.RadSplitter_WebBlue .resizeBarOverHorizontal,
+.RadSplitter_WebBlue .resizeBarInactiveHorizontal,
+.RadSplitter_WebBlue .pane, 
+.RadSplitter_WebBlue .paneHorizontal
+{
+	/* border: 1px solid #a9aeb2; */
+	border: 1px solid #7eccda;
+}
+
+.RadSplitter_WebBlue
+{
+	border-collapse: collapse;
+	border-bottom:1px; /* half the size of the border, but at least 1px */
+}
+
+/* splitter table wrapper */
+.RadSplitter_WebBlue
+{
+	border-collapse: collapse;
+}
+
+.RadSplitter_WebBlue .pane,
+.RadSplitter_WebBlue .paneHorizontal
+{
+	padding: 0px;
+	text-align:left;
+}
+
+.RadSplitter_WebBlue .resizeBar,
+.RadSplitter_WebBlue .slideContainerResize,
+.RadSplitter_WebBlue .resizeBarOver,
+.RadSplitter_WebBlue .slideContainerResizeOver,
+.RadSplitter_WebBlue .resizeBarInactive,
+.RadSplitter_WebBlue .resizeBarHorizontal,
+.RadSplitter_WebBlue .resizeBarOverHorizontal,
+.RadSplitter_WebBlue .resizeBarInactiveHorizontal
+{
+	padding: 0px;
+	font-size:1px;
+	background: #e1e6eb;
+	text-align:center;
+}
+
+.RadSplitter_WebBlue .resizeBar,
+.RadSplitter_WebBlue .slideContainerResize,
+.RadSplitter_WebBlue .resizeBarOver,
+.RadSplitter_WebBlue .slideContainerResizeOver,
+.RadSplitter_WebBlue .resizeBarInactive
+{
+	width:4px;	
+}
+
+.RadSplitter_WebBlue .resizeBarHorizontal,
+.RadSplitter_WebBlue .resizeBarInactiveHorizontal
+{
+	height:4px;
+}
+
+.RadSplitter_WebBlue .resizeBarOver,
+.RadSplitter_WebBlue .resizeBarOverHorizontal
+{
+	background: #eef3f5;
+}
+/********************* Helper Bar ******************************/
+.RadSplitter_WebBlue .helperBarDrag, 
+.RadSplitter_WebBlue .helperBarSlideDrag,
+.RadSplitter_WebBlue .helperBarDragHorizontal
+{
+	font-size:1px;
+	background-color:#ccc;
+	filter:progid:DXImageTransform.Microsoft.Alpha(opacity=60); 
+	opacity: 0.6;
+}
+
+/* resize bar onerror */
+.RadSplitter_WebBlue .helperBarError, 
+.RadSplitter_WebBlue .helperBarSlideError,
+.RadSplitter_WebBlue .helperBarErrorHorizontal
+{
+	font-size:1px;
+	background-color: #f60;
+	filter:progid:DXImageTransform.Microsoft.Alpha(opacity=60); 
+	opacity: 0.6;
+}
+
+/********************* Colapse Bar *****************************/
+
+.RadSplitter_WebBlue .collapseBar
+{	
+
+}
+
+.RadSplitter_WebBlue .collapseBarHorizontal
+{	
+
+}
+
+.RadSplitter_WebBlue .collapseBarOver
+{
+	background: #fafbfc;
+}
+
+.RadSplitter_WebBlue .collapseBarOverHorizontal
+{
+	background: #fafbfc;
+}
+.RadSplitter_WebBlue .collapseBarError, 
+.RadSplitter_WebBlue .collapseBarErrorHorizontal
+{
+	background-color:red;
+}
+
+/***********************************************/
+/*             SLIDE                           */
+/***********************************************/
+
+/************************************************
+	sliding zone 
+*/
+.RadSplitter_WebBlue .slideZone
+{
+	background: white;
+}
+
+/************************************************ 
+	pane tabs 
+*/
+.RadSplitter_WebBlue .tabsContainer 
+{
+	color: #333;
+}
+
+.RadSplitter_WebBlue .paneTabContainer,
+.RadSplitter_WebBlue .paneTabContainerExpanded,
+.RadSplitter_WebBlue .paneTabContainerDocked
+{
+	width: 21px;
+	height:auto;
+	overflow:hidden;
+	cursor:default;
+	text-align:center;
+	font: bold 12px  Verdana, Arial, Sans-serif;
+	color: #276c9d;
+	padding: 6px 0px;
+	background: #e1e6eb url('Img/paneTabContainer.gif');
+	border: solid 1px #869bb3;
+	border-left: 0px;
+	border-top: 0px;
+}
+
+.RadSplitter_WebBlue .paneTabContainerExpanded
+{
+	background: #e1e6eb url('Img/paneTabContainerExpanded.gif');
+	border: solid 1px #869bb3;
+	border-left: 0px;
+	border-top: 0px;
+	color: #276c9d;
+	font: bold 12px  Verdana, Arial, Sans-serif;
+	width: 21px;
+}
+
+.RadSplitter_WebBlue .paneTabContainerDocked
+{
+	background: white url(Img/paneTabContainerDocked.gif) repeat-y;
+	border-color: #c5c5c5;
+	border-right: solid 1px #8e8e8e;
+	color: #000;
+}
+
+/***** tabs on right position *******/
+
+
+.RadSplitter_WebBlue .tabsContainer.right
+{
+}
+
+
+.RadSplitter_WebBlue .right .paneTabContainer,
+.RadSplitter_WebBlue .right .paneTabContainerExpanded,
+.RadSplitter_WebBlue .right .paneTabContainerDocked
+{
+	border: solid 1px #869bb3;
+	border-right: 0px;
+	border-top: 0px;
+	background: #e1e6eb url('Img/paneTabContainerRight.gif') right;
+}
+
+
+.RadSplitter_WebBlue .right .paneTabContainerExpanded
+{
+	background: #e1e6eb url('Img/paneTabContainerExpandedRight.gif') right;
+}
+
+.RadSplitter_WebBlue .right .paneTabContainerDocked
+{
+	background: url('Img/paneTabContainerDockedRight.gif') repeat-y;
+}
+
+
+/*****  -- End tabs on right position *******/
+
+.RadSplitter_WebBlue .paneTabText
+{
+	writing-mode: tb-rl;
+	font:10px Verdana, Arial, Sans-Serif;
+	white-space:nowrap;
+	margin:2px;
+}
+
+.RadSplitter_WebBlue .paneTabIcon
+{
+	margin:2px;
+}
+
+/************************************************ 
+	slide/dock containers 
+*/
+.RadSplitter_WebBlue .slideContainer 
+{
+	border:0px solid #e5e5e5;
+	border-collapse:collapse;
+}
+
+.RadSplitter_WebBlue .slideContainerDocked
+{
+	
+}
+
+.RadSplitter_WebBlue .slideHeader, 
+.RadSplitter_WebBlue .slideHeaderDocked
+{
+	background: url(Img/slideHeader.gif) repeat-x;
+}
+
+.RadSplitter_WebBlue .slideContainerResize
+{ 
+     background: #e1e6eb none;
+     border-left: solid 1px #a9aeb2;
+     border-right: solid 1px #a9aeb2;
+     width: 2px;
+}
+
+.RadSplitter_WebBlue .slideContainerResizeOver
+{
+	background:#fff none;
+}
+
+.RadSplitter_WebBlue .slideContainerResize,
+.RadSplitter_WebBlue .slideContainerResizeOver
+{
+	border-top:0px;
+	border-bottom:0px;
+}
+
+.RadSplitter_WebBlue .slideHeaderIcon
+{
+	margin: 1px 3px;
+	border:0px;
+} 
+
+.RadSplitter_WebBlue .slideHeaderIconOver
+{
+	margin: 0px 2px;
+	border:1px solid #c3c3c3;
+	cursor: hand;
+	cursor: pointer;
+} 
+
+.RadSplitter_WebBlue .slideTitle, 
+.RadSplitter_WebBlue .slideTitleDocked 
+{
+	font: bold 12px  Verdana, Arial, Sans-serif;
+	color: white;
+	white-space:nowrap;
+	margin-left:5px;
+	margin-right:5px;
+	text-align:left;
+	line-height: 25px;
+	cursor: pointer;
+	cursor: default;
+}
+
+.RadSplitter_WebBlue .slideTitleContainer
+{
+	background-color:#f7f7f7;
+	background: url(Img/slideHeader.gif) repeat-x;
+}
+
+.RadSplitter_WebBlue .slideContent, 
+.RadSplitter_WebBlue .slideContentDocked
+{
+	font:10px Verdana, Arial, Sans_Serif;
+	color:black;
+	background-color:white;
+	padding:5px;
+	text-align:left;
+}
+
+.RadSplitter_WebBlue .helperBarSlideDrag,
+.RadSplitter_WebBlue .slideContainerResize,
+.RadSplitter_WebBlue .slideContainerResizeOver
+{
+	cursor:w-resize;
+}
+
+
+/*****************************************************************************/
+/* these below are not skin/border size specific. Shared between all skins */
+/*****************************************************************************/
+.nested,
+.nestedHorizontal 
+{
+	border-width: 0px;
+}
+
+/************ nested vertical ****************/
+.nested .pane, 
+.nested .resizeBar,
+.nested .resizeBarOver,
+.nested .resizeBarInactive  
+{
+	border-top: 0px;
+	border-bottom: 0px;
+}
+
+.nested .pane.firstItem,
+.nested .resizeBar.firstItem,
+.nested .resizeBarOver.firstItem,
+.nested .resizeBarInactive.firstItem
+{
+	border-left: 0px;
+}
+
+.nested .pane.lastItem, 
+.nested .resizeBar.lastItem,
+.nested .resizeBarOver.lastItem,
+.nested .resizeBarInactive.lastItem
+{
+	border-right: 0px;
+}
+
+.nested .pane.firstItem.lastItem, 
+.nested .resizeBar.firstItem.lastItem,
+.nested .resizeBarOver.firstItem.lastItem,
+.nested .resizeBarInactive.firstItem.lastItem
+{
+	border-left: 0px;
+	border-right: 0px;
+}
+
+/************ nested horizontal ****************/
+
+.nestedHorizontal .paneHorizontal, 
+.nestedHorizontal .resizeBarHorizontal,
+.nestedHorizontal .resizeBarOverHorizontal,
+.nestedHorizontal .resizeBarInactiveHorizontal
+{
+	border-left: 0px;
+	border-right: 0px;
+}
+
+.nestedHorizontal .paneHorizontal.firstItem,
+.nestedHorizontal .resizeBarHorizontal.firstItem,
+.nestedHorizontal .resizeBarOverHorizontal.firstItem,
+.nestedHorizontal .resizeBarInactiveHorizontal.firstItem
+{
+	border-top: 0px;
+}
+
+.nestedHorizontal .paneHorizontal.lastItem, 
+.nestedHorizontal .resizeBarHorizontal.lastItem,
+.nestedHorizontal .resizeBarOverHorizontal.lastItem,
+.nestedHorizontal .resizeBarInactiveHorizontal.lastItem
+{
+	border-bottom: 0px;
+}
+
+.nestedHorizontal .paneHorizontal.firstItem.lastItem, 
+.nestedHorizontal .resizeBarHorizontal.firstItem.lastItem,
+.nestedHorizontal .resizeBarOverHorizontal.firstItem.lastItem,
+.nestedHorizontal .resizeBarInactiveHorizontal.firstItem.lastItem
+{
+	border-top: 0px;
+	border-bottom: 0px;
+}

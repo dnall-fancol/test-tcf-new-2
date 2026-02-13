@@ -1,0 +1,34 @@
+fieldset {
+    border: none !important;
+}
+
+table thead tr .header {
+    font-size: 11px;
+}
+
+.completion_td {
+    display: none;
+}
+
+.dropdown_filters {
+    height: 100px;
+}
+
+#sort_by_selector {
+    margin-left: 7px;
+}
+
+.view_proj_sched_link {
+    float: right;
+    margin-right: 35px;
+    color: #2D9AD3;
+    text-decoration: none;
+}
+
+.view_proj_sched_link:hover {
+    text-decoration: underline;
+}
+
+#anyid {
+    float: none !important;
+}

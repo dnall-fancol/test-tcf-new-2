@@ -1,0 +1,123 @@
+.clearfix:after {
+    content: ".";
+    visibility: hidden;
+    display: block;
+    height: 0;
+    clear: both;
+}
+
+h5 {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+h5, h6 {
+    color: #000;
+}
+
+.filter-form {
+    width: 100%;
+    display: block;
+}
+
+form.filter-form label, form.filter-form input {
+    float: left;
+    display: inline;
+    margin-right: 15px;
+}
+
+#form_name {
+    margin-top: 15px;
+}
+
+p {
+    font-size: 13px;
+    color: #000;
+}
+
+.add-form-form {
+    margin-top: 20px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+input, button, textarea, select {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #fff;
+}
+
+input[type="text"], input[type="number"] {
+    width: 200px;
+}
+
+.form-entry input[type="text"], .form-entry input[type="number"] {
+    width: 96%;
+}
+
+.add-form-form {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 97%;
+    margin-bottom: 25px;
+    margin-top: 0;
+}
+
+.add-form-form-group {
+    margin-bottom: 15px;
+}
+
+.subsets-list {
+    width: auto;
+}
+
+.form-entry-container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+    gap: 10px;
+}
+
+.form-entry {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-entry-header {
+    margin-bottom: 15px;
+}
+
+.form-entry-header h3, .form-entry-header input {
+    display: inline;
+}
+
+.subsets-wrap {
+    margin-top: 10px;
+}
+
+.add-subset {
+    margin-top: 10px;
+}
+
+.add-subset-select {
+    width: 100%;
+}
+
+.form-entry-view-details {
+    float: right;
+}
+
+.form-entry-view-details a {
+    color: #000;
+    font-size: 12px;
+}

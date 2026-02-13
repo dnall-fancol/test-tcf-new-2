@@ -1,0 +1,26 @@
+table { width: auto; }
+#title_top_line { border-bottom: 1px solid #777; margin-bottom: 5px; }
+#title_top_line span b { margin-right: 3px; margin-left: 30px; }
+#title_top_line h5 { display: inline; }
+.date-input { width: 65px; }
+.design_notes { display: none; width: 97%; height: 50px; }
+.design_notes, .mastering_notes { display: none; width: 97%; height: 50px; }
+.design_notes_show_edit, .mastering_notes_show_edit { float: right; width: 16px; height: 16px; }
+.design_notes_show_edit:hover, .mastering_notes_show_edit:hover { cursor: pointer; }
+#project-manager-dates span { margin-right: 35px; }
+#project-manager-dates span b { margin-right: 5px; }
+table.formatted-date-entry-tbl, table.formatted-date-entry-tbl tbody tr { border: none; }
+table.formatted-date-entry-tbl tbody tr { background-color: inherit !important; }
+table.formatted-date-entry-tbl tbody td { border: none; background-color: inherit !important; padding: 4px 7px; }
+table.formatted-date-entry-tbl tbody td.date-wrapper { padding-right: 35px; }
+.drp_delete_designer { width: 12px; height: 12px; }
+.drp_delete_designer:hover { cursor: pointer; }
+.drp_project_code, .drp_component, .drp_subset { font-size: 13px; line-height: 23px; }
+.drp_panel_tbl { margin-top: 10px }
+#designer_role_popup h5 { margin-bottom: 0; margin-top: 0; }
+.sub-assigned-initials { font-size: smaller; }
+span.ds-pn-w { margin-right: 5px; }
+.design-task-completed { color: #30b719; }
+.design-task-incomplete-late { color: red; }
+.design-task-incomplete-not-late { color: black; }
+.design-task-edited-field { color: #0000ff !important; }

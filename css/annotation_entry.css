@@ -1,0 +1,150 @@
+.annotation_type {
+    margin-bottom: 6px;
+}
+
+div.secondary_content p {
+    margin-left: 5px;
+    margin-bottom: 4px;
+}
+
+input#topps_card_id {
+    width: 55px !important;
+}
+
+input#panel_code, input#panel_side {
+    width: 45px !important;
+}
+
+input#annotation_text {
+    width: 300px !important;
+    margin-bottom: 10px;
+}
+
+#topps_card_id, #panel_code, #panel_side, #annotation_text {
+    margin-left: 3px;
+    margin-right: 9px;
+}
+
+#card_info p span#card_info_card_side, #card_info p span#card_info_subset {
+    margin-right: 15px;
+}
+
+select#project_select {
+    margin-bottom: 15px;
+}
+
+#bottom_filters .button2 {
+    display: inline;
+    margin-right: 20px;
+}
+
+#bottom_filters {
+    margin-top: 25px;
+    display: block;
+    clear: both;
+}
+
+#bottom_filters #submit, #bottom_filters #force_anno_queue {
+    float: right;
+    margin-right: 0;
+    padding: 0 4px;
+    margin-left: 15px;
+}
+
+#main_content {
+    display: none;
+}
+
+#table_results {
+    margin-top: 15px;
+}
+
+#card_info {
+    margin-top: 10px;
+    display: none;
+}
+
+.annos_holder span {
+    display: block;
+}
+
+#proof_comments {
+    float: right;
+    clear: both;
+    height: 60px;
+}
+
+#submit_area {
+    float: right;
+}
+
+#add_annotation {
+    text-decoration: none;
+    font-weight: bold;
+    color: #666;
+    font-size: 12px;
+    margin-left: 1px;
+    background: url('../ObjectManagementTools/ui/add.png') left center no-repeat;
+    padding-left: 20px;
+    margin-top: 5px;
+    display: block;
+}
+
+#not_found_info {
+    color: red;
+}
+
+#card_subject {
+    display: none;
+    margin-top: 10px;
+}
+
+#master-checkbox-wrap-entry {
+    margin-bottom: 6px;
+}
+
+#root_cause_sel_wrap {
+    margin-bottom: 10px;
+}
+
+#anno_master_check_entry_yes, #anno_master_check_entry_no {
+    margin: 0 0 0 10px;
+    vertical-align: baseline;
+}
+
+#master-checkbox-wrap-entry label {
+    vertical-align: text-bottom;
+}
+
+.filter-group {
+    margin-bottom: 10px;
+}
+
+.master-q {
+    vertical-align: top;
+}
+
+.cat_disp {
+    display: inline !important;
+}
+
+.annotation_check {
+    vertical-align: bottom;
+}
+
+#root_cause_sel_wrap {
+    margin-top: 10px;
+}
+
+#explanation_inp_wrap {
+    margin-top: 10px;
+}
+
+#explanation_inp {
+    width: 90%;
+}
+
+#explanation_inp_wrap {
+    display: none;
+    margin-bottom: 10px;
+}

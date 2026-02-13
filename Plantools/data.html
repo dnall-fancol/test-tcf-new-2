@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.frame{	
+display:inline;
+width:37%;
+height:730px;
+}
+
+.half_frame{	
+width:100%;
+height:359px;
+}
+
+table{
+	width:100%;height:800px;
+}
+
+td{
+	vertical-align:top;
+}
+
+iframe{
+	width:100%;
+	height:100%;
+	
+}
+
+
+#xmlframe{height:720px}
+
+.miniframe{
+	height:250px;
+}
+
+#tcf_upload{height:570px}
+
+</style>
+<script type="text/javascript" src="jquery-1.9.1.js"></script>
+<script type="text/javascript">
+	function geturl(){
+				var xml_url = $("#xml_frame").attr('src');
+				$("#url_input").attr('value',xml_url);
+	};
+
+
+
+$('#xmlframe').bind('click', function(event){ 
+
+    if(event.ctrlKey) {
+      if (event.ctrlLeft) {
+        console.log('ctrl-left'); 
+      }
+      else {
+        console.log('ctrl-right');
+      }
+    }
+    if(event.altKey) {
+      if (event.altLeft) {
+        console.log('alt-left'); 
+      }
+      else {
+        console.log('alt-right');
+      }
+    }
+    if(event.shiftKey) {
+      if (event.shiftLeft) {
+        console.log('shift-left'); 
+      }
+      else
+      {
+        console.log('shift-right');
+      }
+    }
+  });
+  
+$(document).ready(function() {
+/*
+    $('#xmlframe').contents().find('a').click(function() {
+		//console.log('click');
+		alert('click');
+	});
+	
+	//var iframeDoc = $('#xmlframe').contents();//.get(0);
+	$('#xmlframe').ready(function() {
+		//console.log($('#xmlframe').contents());
+	
+	});
+
+	$('#xmlframe').hover(function(){
+		//console.log($('#xmltd').contents());
+		console.log($.parseHTML($('#xmltd').html()));
+		$('#xmltd').bind('click',function(){
+			console.log('click');
+		});
+		console.log('hover');
+	});
+	var state = false;
+	*/
+	//dlframe
+
+});
+
+</script>
+
+
+</head>
+
+<body>
+<!--
+<table>
+	<tr>
+		<td width="601px"><b>XML URL:</b><input id="url_input" style="width:500px" id="XML_URL"></input>
+		<button type="button" id="reload" >Load URL</button> 
+		</td>
+		<td width="601px">
+		</td>
+		<td width="601px">
+		</td>
+	</tr>
+</table>
+-->
+<table>
+	<tbody>
+		<tr>
+			<td width="601px" height="101px">
+				<iframe scrolling="no" height="100px" width="600px" src="/planTools/email.php"></iframe>
+			</td>
+			<td class="miniframe" rowspan='2'>
+				<iframe id="dlframe" src="/planTools/xmlFileDownload.php"></iframe>
+			</td>
+			<td class="miniframe" rowspan='2'>
+				<iframe src="/planTools/XML_Teams_Import/SEARCH.php"></iframe>
+			</td>
+		</tr>
+		<tr>
+			<td id="xmltd" rowspan='3'><iframe  id="xmlframe" src="http://toppscards:r00k13@clients2.xmlteam.com/toppscards/depot/"></iframe></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<!--<td></td>-->
+			<td rowspan='2' colspan='2'>
+				<iframe  id="tcf_upload" src="/DataRepository/dataRepository.php"></iframe>
+			</td>
+			<!--<td></td>-->
+		</tr>
+		<tr>
+			<!--<td></td>-->
+			<!--<td></td>
+			<td></td>-->
+		</tr>
+	</tbody>
+</table>
+
+<!--
+<table style="margin-bottom:-20px">
+	<tr>
+		<td width="601px">
+		<iframe id="xml_frame"  scrolling="no" height="100px" width="600px" src="/planTools/email.php"></iframe>
+		</td>
+	</tr>
+</table>
+
+
+<br/>	
+<iframe id="xml_frame" onload="geturl()" class="frame" src="http://toppscards:r00k13@clients.xmlteam.com/toppscards/depot/"></iframe> 
+
+<table style="display:inline-block;vertical-align:top;width:24%">
+	<tr>
+		<td >	
+			<iframe class="half_frame" align="top" src="/planTools/XML_Teams_Import/SEARCH.php"></iframe> 
+		</td>
+		<td>
+			<iframe class="half_frame" style="display:block" src="/planTools/XML_Teams_Import/index.php"></iframe> 
+		</td>
+	</tr>
+</table>
+<iframe class="frame" src="/DataRepository/dataRepository.php"></iframe>
+-->
+<!--<iframe class="frame" src="/CardRevisionCenter/uploadCSVdata.php"></iframe>--->
+
+</body>
+</html>

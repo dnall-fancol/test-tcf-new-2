@@ -1,0 +1,167 @@
+﻿#LoginFormBody
+{
+	background-color: White;
+}
+
+#divLoginForm 
+{
+	position:relative;	
+	width: 290px;
+	margin: 100px auto;
+}
+
+#divLoginForm #uStoreIcon
+{
+	position:relative;
+	top: 16px;
+	z-index:100;
+}
+
+#divLoginForm .sectionHead
+{
+	padding-left:12px;
+    FONT-SIZE: 11pt;
+    line-height: 1.4em;
+    position:relative;
+    top: -16px;
+    display: inline-block;
+    COLOR: #ffffff;
+    FONT-STYLE: normal;
+    FONT-FAMILY: Verdana, Arial,  sans-serif;
+}
+
+#main
+{
+	clear:both;
+	padding:0 16px;
+	background-color:White;
+	position:relative;
+}
+
+#divLoginForm #header_middle
+{
+	background-image: url(/XMPieDashboard/images/Login/middle_header.png);
+	background-repeat:repeat-x;
+	height:32px;
+	width: 258px;
+	float:left;
+}
+
+#divLoginForm #header_left
+{
+	width: 16px;
+	height:32px;
+	float:left;
+	background-image: url(/XMPieDashboard/images/Login/left_corner_header.png);	
+	background-repeat:no-repeat;
+}
+
+#divLoginForm #header_right
+{
+	width: 16px;
+	height:32px;
+	float:right;
+	background-image: url(/XMPieDashboard/images/Login/right_corner_header.png);
+	background-repeat:no-repeat;
+}
+
+#divLoginForm .formfield {
+	color: #555555;
+	font-family: Verdana, Arial,  sans-serif;
+	font-size: 13px;
+	font-weight: normal;
+	position:absolute;
+	right:13px;
+	width: 150px;
+}
+
+#divLoginForm .formprompt {
+	font-family: Verdana, Arial,   sans-serif;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: normal;
+	line-height: 2.2em;
+	text-align: left;
+	vertical-align:bottom;
+	/* vertical align with next element (textbox) */
+	padding-top:10px;
+	color: #1b4167;
+}
+
+#divLoginForm .options
+{
+	position: absolute;
+	right: 16px;
+}
+
+.clear
+{
+	clear:both;
+}
+
+
+#divLoginForm #inputArea
+{
+	border: solid 1px #17ae50;
+	border-top: none;
+}
+
+#divLoginForm h2
+{
+	text-align:center;
+	width:100%;
+}
+
+#divButtonArea
+{
+	height:30px;
+	padding:10px 0;
+	position: relative;
+}
+.requiredField
+{
+	position:absolute;
+	right: 6px;
+}
+
+#divButtonArea .defaultButton
+{
+	background-image: url(/XMPieDashboard/images/login/login_normal.png);
+	background-repeat:no-repeat;
+	background-position:left top; 
+	text-decoration: none;       
+	display:block;
+	height:21px;
+	overflow:hidden;
+	margin: 10px 0px; 
+	color: White;
+	position:absolute;
+	right: 0px;
+	bottom: 0px;
+	padding-left:5px;
+	border:none;
+	background-color:Transparent;
+	width: 63px;
+	}
+
+
+    #divButtonArea .defaultButton:hover
+    {
+		background-image: url(/XMPieDashboard/images/login/login_hover.png);
+    }
+    #divButtonArea .defaultButton:active
+    {
+		background-image: url(/XMPieDashboard/images/login/login_selected.png);
+    }
+
+    #divButtonArea #logo
+    {
+    	position:absolute;
+    	bottom: 15px;
+    }
+    
+    #validationSummaryContainer
+    {
+    	
+    	/* margin-top: 60px; */
+    }

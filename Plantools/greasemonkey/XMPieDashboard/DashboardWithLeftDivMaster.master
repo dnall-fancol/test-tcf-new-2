@@ -1,0 +1,58 @@
+<%@ master language="C#" autoeventwireup="true" inherits="DashboardMasterPage, App_Web_dashboardwithleftdivmaster.master.cdcab7d2" %>
+<%@ Register Src="UIControls/Header.ascx" TagName="Header" TagPrefix="xmpie" %>
+<%@ Register Src="/XMPieDashboard/UIControls/XMPieTitle.ascx" TagName="XMPieTitle" TagPrefix="xmpie" %>
+<%@ Register Src="UIControls/MasterJS.ascx" TagName="MasterJS" TagPrefix="xmpie" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <script src="/XMPieDashboard/Handlers/LoadScripts.ashx?Scripts=jQuery/jQuery-Latest.min%2cjQuery/UI/ui.core.min%2cjQuery/UI/ui.dialog.min%2cJsonParser.min%2cXMPiEScripts.min&BuildNum=<!-- #include virtual='/XmpieDashboard/BuildNumber.txt' -->" language="javascript" type="text/javascript"></script>
+    <link rel="stylesheet" href="/XMPieDashboard/Styles/jQueryUI/ui.all.css" type="text/css"/>  
+    <link rel="shortcut icon" href="/XMPieDashboard/images/favicon.ico" type="image/x-icon" />
+    <xmpie:XMPieTitle ID="XMPieTitle1" runat="server" />    
+</head>
+<body id="DashboardWithLeftDivMasterBody" onload="ResizeDiv()">
+    <form id="form1" runat="server" style="height:100%;margin:0px;width:100%">
+    <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+    <asp:PlaceHolder runat="server" id="plhWaitingDiv"></asp:PlaceHolder>
+    <div id="shadowBox">
+        <div id="masterContainer">
+            <div class="masterBox">
+                <div id="CreditMessageDiv" class="DestroyDialogPanel CreditMessage">
+                    <iframe id="iframeCreditMessage" frameborder='0' width="100%" height="100%" scrolling="auto" style="display:none;"></iframe>
+                </div>
+                <div id="ProviderMessageDiv" class="DestroyDialogPanel ProviderMessage">
+                    <iframe id="iframeProviderMessage" frameborder='0' width="100%" height="100%" scrolling="auto" style="display:none;"></iframe>
+                </div>
+                <xmpie:Header id="DashboardHeader" runat="server" />
+            
+                <div id="innerContainer">
+                    <div class="innerBox">
+                        <div id="mainarea" class="mainarea">
+                            <div id="treeNavigation" >
+                                            <asp:contentplaceholder id="LeftContentPlaceHolder" runat="server">
+                                            </asp:contentplaceholder>                        
+                            </div>
+                            <div id="mainContent" >
+                                            <asp:contentplaceholder id="RightContentplaceholder" runat="server">
+                                            </asp:contentplaceholder>
+                            </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="AdminFooter">
+        <asp:ContentPlaceHolder ID="cphFooter" runat="server"></asp:ContentPlaceHolder>
+                <span  dir="ltr">©2013 XMPie . All rights reserved</span>
+
+    </div>
+    
+    </form>
+</body>
+</html>
+
+<xmpie:MasterJS ID="MasterJS1" runat="server" />

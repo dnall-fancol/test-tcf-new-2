@@ -1,0 +1,42 @@
+table th { font-weight: 300 !important; font-size: 10px !important; }
+h4 a { border: none !important; padding-left: 10px; }
+#linkHolder { margin-top: -7px !important; }
+.sorting { background: none }
+.annotation_center_link { width: 15px; }
+.variable_holder {
+    display: none;
+    background-color: #E5E5E5;
+    padding: 15px 15px 5px 15px;
+    height: 145px;
+    width: 120px;
+}
+table tbody tr.inactive-row td, table tbody tr.sub-not-identified-row td { opacity: .5; !important; }
+table tbody tr.inactive-row:hover td, table tbody tr.sub-not-identified-row:hover td { opacity: 1; !important; }
+.locks-n-queues {
+    font-weight: 300;
+    text-decoration: none;
+    color: #067EBD;
+}
+#lock_queue { width: 20px; height: 20px; }
+.top_bar_img { width: 20px; height: 20px; }
+.anno_queues { text-decoration: none !important; }
+a.btn {
+    line-height: 17px;
+    font-size: 11px;
+    height: 16px;
+    margin-left: 10px;
+}
+.variable_holder_close {
+    position: absolute;
+    bottom: 5px;
+    left: 40px;
+    color: #666;
+}
+.do_not_compose { opacity: .5; }
+.commonRow, .commonRow td { background-color: #FDE8E3 !important; }
+.show_lightbox_dm_images { margin-left: 8px; padding-bottom: 3px; width: 12px !important; height: 8px !important; }
+.subset_setup_link { padding-left: 8px; }
+#statusSelect { max-width: 150px; }
+#DashFilters { margin-top: 10px; }
+#cardListTable_wrapper { margin-top: 15px; }
+#cardListTable tr.cardRow td a.impoStatus { border-bottom: none; }

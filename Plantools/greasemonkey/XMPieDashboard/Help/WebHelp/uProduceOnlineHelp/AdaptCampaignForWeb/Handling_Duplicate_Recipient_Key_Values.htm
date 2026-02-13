@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Handling_Duplicate_Recipient_Key_Values</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\Reference Manual\FM\AdaptCampaignForWeb.fm" />
+ <link rel="stylesheet" href="AdaptCampaignForWeb.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Adapting Campaign for Web\nHandling Duplicate Recipient Key Values");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction_to_Adapt_Campaign_for_Web_Wizard.htm\">Adapting Campaign for Web<\/a> &gt; Handling Duplicate Recipient Key Values<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_87306_Handling_Duplicate"></a>Handling Duplicate Recipient Key Values</p>
+ <p class="FM_bBody">The Recipient Key values created by uProduce are always unique within each Recipient Table. If the values in the fields used in the <span class="FM_ScreenObject">Recipient Key Format</span>&#160;are identical for two Recipients, uProduce automatically adds a unique numeric suffix to one of them. Any consequent Recipient that has the same field values will also have a unique numeric suffix added to its <span class="FM_Bold">Recipient Key</span>&#160;value. The <span class="FM_ScreenObject">Handling duplicate Recipient Key values</span>&#160;section enables you to configure this numeric suffix.</p>
+ <p class="FM_bBody">In the <span class="FM_ScreenObject">Handling duplicate Recipient Key values</span> section, fill in the following fields:</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the <span class="FM_ScreenObject">Add numeric suffix</span>: digits drop-down list, select the number of digits in the numeric suffix.</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the <span class="FM_ScreenObject">Suffix separator </span>field, select the separator between the added digits and the Recipient Key. </p>
+ <p class="FM_bBody" style="margin-top  : 5.000pt; font-weight : bold; font-size  : 9.5pt;"><span class="FM_ScreenObject" style="font-family : Arial; font-style : normal; font-weight : bold; font-size  : 9.5pt; color   : #000000; text-decoration : none; letter-spacing : 0.00em; "><font size="2" color="black" style="font-size:9.500000pt;"><b>Example</b></font></span></p>
+ <p class="FM_bBody">Let us assume:</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>There are three Recipients named &quot;John Smith&quot; in the Recipient Table, one from New York, one from London and one from Tokyo. </p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The Recipient Key Format is set to &quot;[[First Name]].[[Last Name]]&quot;.</p>
+ <p class="FM_bBody">The Recipient Key created for all of these 3 recipients, as implied by the <span class="FM_ScreenObject">Recipient Key Format</span>&#160;, should be &quot;John.Smith&quot;. However, as previously described, the <span class="FM_ScreenObject">Recipient Key</span>&#160;value created by uProduce is always unique. Let us now assume:</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Add numeric suffix is set to 3 digits (this is the default setting)</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Suffix separator is set to . (period). </p>
+ <p class="FM_bBody">There is no guarantee as to the numeric suffix used in the Recipient Key, but it is guaranteed to create a value that is unique within the Recipient Table. Therefore the Recipient Key values (the value in the <span class="FM_ScreenObject">XMPieRecipientKey</span><span class="FM_Bold">&#160;</span>column) created for the three &quot;John Smith&quot; Recipients in the Recipient Table may be as in the table below, but will probably have a different numeric suffix for the &quot;John Smith&quot; of London and Tokyo.</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="float: alignleft; margin-top: 12.00pt; margin-bottom: 6.00pt; width: 351.75pt;">
+  <tr>
+  <td>
+  <p style="text-align  : center; word-spacing : 0.250em; padding-top : 0.000pt; padding-left : 0.000pt; padding-right : 0.000pt; padding-bottom : 0.000pt; font-family : Times New Roman; font-style : normal; font-weight : bold; font-size  : 12.0pt; color   : #000000; text-decoration : none; letter-spacing : 0.00em;">Table 10: </p>
+</td></tr>
+ </table>
+</div>
+<div align="left">
+ <table style="border-spacing: 0; padding-left: 6.00pt; padding-top: 6.00pt; padding-right: 6.00pt; padding-bottom: 4.00pt;float: alignleft;margin-bottom: 12.00pt; width: 351.75pt;" cellspacing="0">
+  <tr style=" height : 35.00pt;">
+  <td style="width : 72.000pt; border-top-style: solid; border-top-width: 1px; border-top-color: #666666; border-left-style: solid; border-left-width: 1px; border-left-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: double; border-bottom-width: 3px; border-bottom-color: #000000; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thCellHead"><span class="FM_Bold">First Name</span></p>
+</td>
+  <td style="width : 72.000pt; border-top-style: solid; border-top-width: 1px; border-top-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: double; border-bottom-width: 3px; border-bottom-color: #000000; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thCellHead"><span class="FM_Bold">Last Name</span></p>
+</td>
+  <td style="width : 72.000pt; border-top-style: solid; border-top-width: 1px; border-top-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: double; border-bottom-width: 3px; border-bottom-color: #000000; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thCellHead"><span class="FM_Bold">City</span></p>
+</td>
+  <td style="width : 135.750pt; border-top-style: solid; border-top-width: 1px; border-top-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: double; border-bottom-width: 3px; border-bottom-color: #000000; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thCellHead"><span class="FM_Bold">XMPieRecipientKey</span></p>
+</td>
+</tr>
+  <tr style=" height : 24.00pt;">
+  <td style="width : 72.000pt; border-left-style: solid; border-left-width: 1px; border-left-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">Smith</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">New York</p>
+</td>
+  <td style="width : 135.750pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John.Smith</p>
+</td>
+</tr>
+  <tr style=" height : 24.00pt;">
+  <td style="width : 72.000pt; border-left-style: solid; border-left-width: 1px; border-left-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">Smith</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">London</p>
+</td>
+  <td style="width : 135.750pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John.Smith321</p>
+</td>
+</tr>
+  <tr style=" height : 24.00pt;">
+  <td style="width : 72.000pt; border-left-style: solid; border-left-width: 1px; border-left-color: #666666; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">Smith</p>
+</td>
+  <td style="width : 72.000pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">Tokyo</p>
+</td>
+  <td style="width : 135.750pt; border-right-style: solid; border-right-width: 1px; border-right-color: #666666; border-bottom-style: solid; border-bottom-width: 1px; border-bottom-color: #666666; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_thsCellHeadSide">John.Smith663</p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_h3Heading3">Ensuring Recipient Key Uniqueness across Multiple Recipient Table</p>
+ <p class="FM_bBody">As described above, the Recipient Key value is guaranteed to be unique only within a single Recipient Table. If the Campaign contains several Recipient Tables, the Recipient Key values created in each table may not be unique across all Recipient Tables. </p>
+ <p class="FM_prProcedure">To ensure Recipient Key values are unique in the entire Campaign:</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Create one Recipient Table that contains all Recipients from all Recipient Tables.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the <span class="FM_ScreenObject">Data Sources</span>&#160;page of the Campaign, upload the unified Recipient Table. This will create a new Data Source in the Campaign.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Data_Source_and_Recipient_Table_Selection.htm#XREF_31671_Data_Source_and">Data Source and Recipient Table Selection</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Billing_Model.htm#XREF_93812_Billing_Model">Billing Model</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Data_Source_Settings_Page_recommended_for_advanced.htm#XREF_80486_Advanced_Data">Advanced Data Source Settings Page (recommended for advanced users only)</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Site_Domain.htm#XREF_67772_RURL_Base_Address">Site Domain</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipient_Key_Format.htm#XREF_57088_Recipient_Key">Recipient Key Format</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Sample_Resulting_URL.htm#XREF_14508_Sample_Resulting">Sample Resulting URL</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Modifying_the_Plan_INSERT_Expression.htm#XREF_61705_Modifying_the_Plan">Modifying the Plan INSERT Expression</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Configure_Campaign_Tracking.htm#XREF_74737_Configure_Campaign">Configure Campaign Tracking</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        

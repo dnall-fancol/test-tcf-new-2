@@ -1,0 +1,8 @@
+to automate socket starting
+add 2 tasks
+first task starts on server boot it will run socketStart.bat name the tast socketStart
+
+second task will run every 2 minutes and will call socketTest.bat name the tast socketTest
+
+socketStart.bat starts the server
+socketTest.bat tests if php is running if it is not running it will call the socketStart task if it is running it will exit

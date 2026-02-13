@@ -1,0 +1,1 @@
+<%@ control language="C#" autoeventwireup="true" inherits="UIControls_XMPieTitle, App_Web_xmpietitle.ascx.ccb98de5" %>

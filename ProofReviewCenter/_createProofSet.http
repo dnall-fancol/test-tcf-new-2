@@ -1,0 +1,50 @@
+###
+POST toppscardfactory.rex3.com/ProofReviewCenter/_createProofSet.php
+Content-Type: application/x-www-form-urlencoded
+
+cardPanelSides[0][card_panel_id] = 311055 &
+cardPanelSides[0][card_panel_side] = F
+
+###
+
+###
+POST http://192.168.14.220/ToppsERQ/hybrid/createPDFProofsFolderForProject.php
+Content-Type: application/x-www-form-urlencoded
+
+projectCode = 99ZZZZ &
+groupName = TEST11
+
+###
+
+GET http://192.168.14.220/ToppsERQ/hybrid/getLatestAssetVersionForList.php?cardPanelSides=%7B%22311055_F%22%3A%7B%22card_panel_id%22%3A311055%2C%22card_panel_side%22%3A%22F%22%7D%7D
+
+###
+
+###
+
+GET http://192.168.14.220/ToppsERQ/hybrid/getLatestAssetVersionForList.php?cardPanelSides=%7B%22311055_F%22%3A%7B%22card_panel_id%22%3A1350613%2C%22card_panel_side%22%3A%22F%22%7D%7D
+
+###
+
+###
+POST http://192.168.14.220/ToppsERQ/hybrid/getLatestAssetVersionForList.php
+Content-Type: application/x-www-form-urlencoded
+
+cardPanelSides%5B1350610_F%5D%5Bcard_panel_id%5D=1350610&cardPanelSides%5B1350610_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350611_F%5D%5Bcard_panel_id%5D=1350611&cardPanelSides%5B1350611_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350612_F%5D%5Bcard_panel_id%5D=1350612&cardPanelSides%5B1350612_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350613_F%5D%5Bcard_panel_id%5D=1350613&cardPanelSides%5B1350613_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350614_F%5D%5Bcard_panel_id%5D=1350614&cardPanelSides%5B1350614_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350615_F%5D%5Bcard_panel_id%5D=1350615&cardPanelSides%5B1350615_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350616_F%5D%5Bcard_panel_id%5D=1350616&cardPanelSides%5B1350616_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350617_F%5D%5Bcard_panel_id%5D=1350617&cardPanelSides%5B1350617_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350618_F%5D%5Bcard_panel_id%5D=1350618&cardPanelSides%5B1350618_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350619_F%5D%5Bcard_panel_id%5D=1350619&cardPanelSides%5B1350619_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350620_F%5D%5Bcard_panel_id%5D=1350620&cardPanelSides%5B1350620_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350621_F%5D%5Bcard_panel_id%5D=1350621&cardPanelSides%5B1350621_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350622_F%5D%5Bcard_panel_id%5D=1350622&cardPanelSides%5B1350622_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350623_F%5D%5Bcard_panel_id%5D=1350623&cardPanelSides%5B1350623_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350624_F%5D%5Bcard_panel_id%5D=1350624&cardPanelSides%5B1350624_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350625_F%5D%5Bcard_panel_id%5D=1350625&cardPanelSides%5B1350625_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350626_F%5D%5Bcard_panel_id%5D=1350626&cardPanelSides%5B1350626_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350627_F%5D%5Bcard_panel_id%5D=1350627&cardPanelSides%5B1350627_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350628_F%5D%5Bcard_panel_id%5D=1350628&cardPanelSides%5B1350628_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350629_F%5D%5Bcard_panel_id%5D=1350629&cardPanelSides%5B1350629_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350630_F%5D%5Bcard_panel_id%5D=1350630&cardPanelSides%5B1350630_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350631_F%5D%5Bcard_panel_id%5D=1350631&cardPanelSides%5B1350631_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350632_F%5D%5Bcard_panel_id%5D=1350632&cardPanelSides%5B1350632_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350633_F%5D%5Bcard_panel_id%5D=1350633&cardPanelSides%5B1350633_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350634_F%5D%5Bcard_panel_id%5D=1350634&cardPanelSides%5B1350634_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350635_F%5D%5Bcard_panel_id%5D=1350635&cardPanelSides%5B1350635_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350636_F%5D%5Bcard_panel_id%5D=1350636&cardPanelSides%5B1350636_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350637_F%5D%5Bcard_panel_id%5D=1350637&cardPanelSides%5B1350637_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350638_F%5D%5Bcard_panel_id%5D=1350638&cardPanelSides%5B1350638_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350639_F%5D%5Bcard_panel_id%5D=1350639&cardPanelSides%5B1350639_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350640_F%5D%5Bcard_panel_id%5D=1350640&cardPanelSides%5B1350640_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350641_F%5D%5Bcard_panel_id%5D=1350641&cardPanelSides%5B1350641_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350642_F%5D%5Bcard_panel_id%5D=1350642&cardPanelSides%5B1350642_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350643_F%5D%5Bcard_panel_id%5D=1350643&cardPanelSides%5B1350643_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350644_F%5D%5Bcard_panel_id%5D=1350644&cardPanelSides%5B1350644_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350645_F%5D%5Bcard_panel_id%5D=1350645&cardPanelSides%5B1350645_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350646_F%5D%5Bcard_panel_id%5D=1350646&cardPanelSides%5B1350646_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350647_F%5D%5Bcard_panel_id%5D=1350647&cardPanelSides%5B1350647_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350648_F%5D%5Bcard_panel_id%5D=1350648&cardPanelSides%5B1350648_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350649_F%5D%5Bcard_panel_id%5D=1350649&cardPanelSides%5B1350649_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350650_F%5D%5Bcard_panel_id%5D=1350650&cardPanelSides%5B1350650_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350651_F%5D%5Bcard_panel_id%5D=1350651&cardPanelSides%5B1350651_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350652_F%5D%5Bcard_panel_id%5D=1350652&cardPanelSides%5B1350652_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350653_F%5D%5Bcard_panel_id%5D=1350653&cardPanelSides%5B1350653_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350654_F%5D%5Bcard_panel_id%5D=1350654&cardPanelSides%5B1350654_F%5D%5Bcard_panel_side%5D=F&cardPanelSides%5B1350655_F%5D%5Bcard_panel_id%5D=1350655&cardPanelSides%5B1350655_F%5D%5Bcard_panel_side%5D=F
+
+###
+
+###
+POST http://192.168.14.220/ToppsERQ/hybrid/generateLicensorsFromStitch.php
+Content-Type: application/x-www-form-urlencoded
+
+id = 451
+
+###
+
+POST http://192.168.14.220/ToppsERQ/hybrid/generateLicensorsFromStitch.php
+Content-Type: application/x-www-form-urlencoded
+
+id = 484
+
+###

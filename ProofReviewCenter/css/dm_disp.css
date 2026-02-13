@@ -1,0 +1,7 @@
+#design_masters_list th { font-size: 10px; }
+#design_masters_list thead tr .header { padding-left: 6px; }
+#design_masters_wrapper select { margin-left: 20px; }
+.subset_in_doc { display: none; }
+.subset_in_doc:first-child { display: inline; }
+.extra_subs { width: 10px; margin-left: 5px; }
+#dm_create_link_button { position: absolute; top: 7px; right: 15px; padding: 0px 5px; font-size: 10px; }

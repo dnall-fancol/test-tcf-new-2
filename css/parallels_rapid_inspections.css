@@ -1,0 +1,64 @@
+#card_num_prefix_filter {
+    width: 28%;
+}
+
+#card_num_filter {
+    width: 28%;
+}
+
+div span.combobox {
+    display: inline !important;
+}
+
+div span.combobox a.combobox_button {
+    top: -35px !important;
+}
+
+div.note_filter_wrap span.combobox a.combobox_button {
+    top: -30px !important;
+}
+
+div.row.filter_row {
+    height: 91px;
+    background-color: #ddd;
+}
+
+input[type=text], input[type=number] {
+    height: 70px;
+    color: #000;
+    font-size: 36px;
+    font-weight: 900;
+    width: 60%;
+}
+
+#note_filter {
+    font-size: 24px;
+}
+
+label {
+    margin-right: 3px;
+    color: #888;
+    font-size: 15px;
+}
+
+button {
+    font-size: 22px;
+}
+
+div.combobox_selector ul li {
+    height: 42px;
+    font-size: 16px;
+    padding: 10px 5px;
+}
+
+#card_num_filter_label {
+    font-weight: 900;
+    font-size: 28px;
+}
+
+ul.process_errors_list {
+    padding-left: 0;
+    margin-top: 5px;
+    color: #c41c37;
+    margin-bottom: 0;
+}

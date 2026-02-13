@@ -1,0 +1,11 @@
+
+DROP TRIGGER IF EXISTS rdm_file_status_before_update
+$$
+CREATE TRIGGER rdm_file_status_before_update
+	BEFORE UPDATE ON rdm_file_status
+FOR EACH ROW
+BEGIN 
+	insert _his_rdm_file_status 
+	(rdm_file_status_id, date_updated, project_id, project_code, component_id, subset_id, subset_panel_id, topps_card_id, card_type, card_panel_code, alternate, common, card_panel_side, file_orientation, by_board, board, inkorder_processed, ripped, rdm_deactived, proof_set_page_rejected, number_of_licensors, rampage_name, lic_1_generated, lic_1_published, lic_1_version, lic_2_generated, lic_2_published, lic_2_version, lic_3_generated, lic_3_published, lic_3_version, lic_4_generated, lic_4_published, lic_4_version, lic_5_generated, lic_5_published, lic_5_version, lic_6_generated, lic_6_published, lic_6_version, lic_7_generated, lic_7_published, lic_7_version, lic_8_generated, lic_8_published, lic_8_version, lic_9_generated, lic_9_published, lic_9_version, published_rdm_version, monitor_proof_published, current_proof_set_id, proof_set_published, current_proof_set_page_status, impo_id, impo_version, impo_ripped, impo_status) values (old.id, old.date_updated, old.project_id, old.project_code, old.component_id, old.subset_id, old.subset_panel_id, old.topps_card_id, old.card_type, old.card_panel_code, old.alternate, old.common, old.card_panel_side, old.file_orientation, old.by_board, old.board, old.inkorder_processed, old.ripped, old.rdm_deactived, old.proof_set_page_rejected, old.number_of_licensors, old.rampage_name, old.lic_1_generated, old.lic_1_published, old.lic_1_version, old.lic_2_generated, old.lic_2_published, old.lic_2_version, old.lic_3_generated, old.lic_3_published, old.lic_3_version, old.lic_4_generated, old.lic_4_published, old.lic_4_version, old.lic_5_generated, old.lic_5_published, old.lic_5_version, old.lic_6_generated, old.lic_6_published, old.lic_6_version, old.lic_7_generated, old.lic_7_published, old.lic_7_version, old.lic_8_generated, old.lic_8_published, old.lic_8_version, old.lic_9_generated, old.lic_9_published, old.lic_9_version, old.published_rdm_version, old.monitor_proof_published, old.current_proof_set_id, old.proof_set_published, old.current_proof_set_page_status, old.impo_id, old.impo_version, old.impo_ripped, old.impo_status); 
+END;
+$$

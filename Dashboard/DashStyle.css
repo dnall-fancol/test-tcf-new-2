@@ -1,0 +1,206 @@
+#contatiner, #footer, #nav { width: 1024px !important; }            
+#main_content, #content { width: 96% !important; }            
+#projectListTable a, #projectDetailTable a, #subsetListTable a, #cardListTable a, #configurations a, #past_configurations a { color: #666; text-decoration: none; border-bottom: 1px dotted #ba0000; }            
+#projectListTable a:hover, #projectDetailTable a:hover, #cardListTable a:hover, #subsetListTable a:hover, #configurations a:hover, #past_configurations a:hover { border-bottom: 1px solid #ba0000; }                        
+.popupOverlay { float:left; background: #F5F5F5; display:none; }
+.dialog_title { float:left; padding-top:5px; font-size:11px; color: #01659A; display: inline !important; width: 100%;}
+.popupOverlay a, #configurations a, #past_configurations a { color: #666; text-decoration: none; border-bottom: 1px dotted #ba0000; }
+.popupOverlay a:hover, #configurations a:hover, #past_configurations a:hover { border-bottom: 1px solid #ba0000; }
+.dialog_title p a { margin-bottom:5px; margin-left: 4px; margin-right: 4px; font-size:11px; }
+.dialog_title p a:first-child { margin-left: 0; }
+.dialog_text { padding-top: 0; font-size:11px; }            
+.popupOverlay { width: 985px !important; }   
+.popupOverlayTable { width: 970px !important; }   
+th { font-weight: 300 !important; font-size: 10px !important; }  
+select { 
+	margin-left: 5px; 
+	margin-right: 5px;
+	padding: 0px !important;
+}
+input { 
+	display: inline; 
+	margin-left: 5px;
+}
+.dataTables_filter, .dataTables_length { padding-bottom: 10px !important; padding-top: 10px !important; }
+.popupOverlay select { padding-top: 3px !important; padding-bottom: 3px !important; padding-right: 3px !important; font-weight: 300 !important; font-size: 11px !important;}
+#projectListTable, #projectDetailTable, #subsetListTable, #cardListTable { float: left !important; clear: both !important; margin-top: 0px !important; }
+.margin-right { margin-right: 20px; }
+.goBackToProjectButton, .goBackToSubsetButton { float: right; margin-right: 20px; }
+
+#imageInformationSpan {
+    
+    float: right;
+    display: inline !important;
+    text-align: right;
+}
+
+.back {
+    
+    text-decoration: none;
+    color: #666;
+    border-bottom: 1px dotted #ba0000;
+}
+
+.back:hover {
+    
+    border-bottom: 1px solid #ba0000;
+}
+
+#page_history_detail label, #DashFilters label {
+    
+    display: inline;
+	font-size: 13px;
+	font-family: Verdana; 
+	color: #444;
+    text-transform: none !important;
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+}
+
+#DashFilters {
+	display: inline;
+}
+
+#DashFilters label {
+    
+	font-size: 11px;
+}
+
+#DashFilters select {
+    
+	margin-right: 15px;
+    max-width: 175px;
+}
+
+.dialog_text table {
+    
+    clear: both !important;
+}
+
+.AllReceived { border-bottom: 1.5px solid green !important; }
+.SomeReceived { border-bottom: 1.5px solid yellow !important; }
+.NoneReceived { border-bottom: 1.5px solid red !important; }
+.noLine { border-bottom: 0px solid red !important; }
+
+.sb-box, .sb-box-inner {border-radius: 7px;-moz-border-radius: 7px;-webkit-border-radius: 7px;}
+.sb-box {margin: 0;border: 1px solid #e4e4e4; width: 300px; float: left;}
+.sb-box-inner {/*position: relative;*/padding: 1px;background: #f8f8f8;border: 1px solid #fff;}
+.sb-box-inner .header {height: 38px;margin: 1px -1px -1px;padding: 0 15px;line-height: 38px;background: transparent url("../images/bg-sb-title.png") repeat-x left top;}
+.sb-box-inner .header h3 {font-weight: 600; letter-spacing: 0px; color: #444;float:left; margin-top: 0 !important;}
+.sb-box-inner .header ul {float:right;font-size:11px;margin:0;font-weight:bold;text-shadow:1px 1px 0 rgba(255,255,255,0.5);text-transform:uppercase;}
+.sb-box-inner .header ul li {float:left;padding:0 0 0 10px;}
+.sb-box-inner .header ul li a {display:block;padding:4px 10px;margin-top:5px;padding:3px 10px;text-decoration:none;outline:none;}
+.sb-box-inner .header ul li.active a, .sb-box-inner .header ul li a:hover {color:#535353;border-radius: 5px;-moz-border-radius: 5px;-webkit-border-radius: 5px;background: rgb(246, 246, 246);background-color:rgba(255,255,255,0.5);}
+.sb-box-inner .header ul li a:hover {color:#767676;background: rgb(242, 242, 242);background-color:rgba(255,255,255,0.2);}
+.sb-box-inner .header ul li.active a:hover {background: rgb(246, 246, 246);background-color:rgba(255,255,255,0.5);}
+.sb-box-inner .bcont { padding-left: 14px; border-top:1px solid #f8f8f8;margin:1px 0 0;}
+.sb-box-inner .nopadding { padding:0; }
+
+#configurations { float: left; width: 500px; }
+
+.dialog_title p label {
+    
+    font-family: Arial;
+    font-size: 11px;
+    font-weight: 300;
+    display: inline;
+    margin-right: 0px !important; 
+}
+
+.dialog_title p select {
+    
+    margin-bottom: 5px;
+    margin-right: 10px; 
+    margin-left: 0px !important;
+    max-width: 175px;
+}
+
+.statusFilterSelect {
+    max-width: 120px !important;
+    margin-right: 0 !important;
+}
+
+#past_configurations { float: right; width: 275px; }
+
+label {
+	display: block;
+	font-size: 2em;
+	font-family: Georgia, serif; 
+	color: #444;
+    text-transform: none !important;
+    margin-bottom: 0 !important;
+    margin-top: 20px !important;
+}
+
+.asmHighlight {
+	color: #777; 
+}
+
+.asmSelect {
+	margin: 1em 0 0.25em 0;
+}
+
+.asmContainer {
+	/* container that surrounds entire asmSelect widget */
+}
+
+.asmSelect {
+	/* the newly created regular 'select' */
+	display: inline; 
+}
+
+.asmOptionDisabled {
+	/* disabled options in new select */
+	color: #999; 
+}
+
+.asmHighlight {
+	/* the highlight span */
+	padding: 0;
+	margin: 0 0 0 1em;
+}
+
+.asmList {
+	/* html list that contains selected items */
+	margin: 0.25em 0 1em 0; 
+	position: relative;
+	display: block;
+	padding-left: 0; 
+	list-style: none;    
+    width: 350px !important; 
+}
+
+.asmListItem {
+	/* li item from the html list above */
+	position: relative; 
+	margin-left: 0;
+	padding-left: 0;
+	list-style: none;
+	background: #ddd;
+	border: 1px solid #bbb; 
+	width: 100%; 
+	margin: 0 0 -1px 0; 
+	line-height: 1em;
+}
+
+.asmListItem:hover {
+	background-color: #e5e5e5;
+}
+
+.asmListItemLabel {
+	/* this is a span that surrounds the text in the item, except for the remove link */
+	padding: 5px; 
+	display: block;
+}
+
+.asmListSortable .asmListItemLabel {
+	cursor: move; 
+}
+
+.asmListItemRemove {
+	/* the remove link in each list item */
+	position: absolute;
+	right: 0; 
+	top: 0;
+	padding: 5px; 
+}

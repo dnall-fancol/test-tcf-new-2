@@ -1,0 +1,207 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>XMPieMonitorToolsPluginIF</name>
+    </assembly>
+    <members>
+        <member name="T:XMPieMonitorToolsPluginIF.IXMPieMonitorTool">
+            <summary>
+            Implement this class to add a new Monitoring Tool.
+            </summary>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.Init">
+            <summary>
+            This method is called the first time the Monitoring Tool is added to the Dashboard (Not implemented in the current version).
+            </summary>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.ExecuteTaskScheduler(System.Int32,System.Nullable{System.DateTime})">
+            <summary>
+            This method is called periodically from the Task Scheduler to update the Monitoring Tool status.
+            </summary>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <param name="nextModification">The time of the next status update. This parameter is used by the Monitoring Tools Manager to check if all the Monitoring tools are reporting as scheduled.</param>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.DoAction(System.Int32,System.String,System.String)">
+            <summary>
+            This method is called from the Monitoring Tool user interface to get the display information.
+            </summary>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <param name="action">Optional string to identify the action that caused this call.</param>
+            <param name="privateData">Monitoring Tool private data</param>
+            <returns>The string containing display information.</returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.Remove">
+            <summary>
+            This method is called when the user wants to remove the Monitoring Tool from the user interface (Not implemented in the current version).
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.MonitorToolID">
+            <summary>
+            The ID of the Monitoring Tool
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.PrivateParams">
+            <summary>
+            Private parameters of the Monitoring Tool (XML or any format used by the implementation).
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.TokenServerName">
+            <summary>
+            Security token
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.TokenPassword">
+            <summary>
+            Security password token
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.ServerName">
+            <summary>
+            The server name
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.IXMPieMonitorTool.MTapi">
+            <summary>
+            Monitoring Tool API to be used by the Monitoring Tool implementation
+            </summary>
+        </member>
+        <member name="T:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI">
+            <summary>
+            Set of utilities used by the Monitoring Tool implementation to perform operations, such as sending email notifications, updating and retrieving the Monitoring Tool status, etc.
+            </summary>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.ServerToolSet(System.String,System.String,System.String,System.Int32,System.String,XMPieMonitorToolsPluginIF.MTStatusEnumDC,System.Nullable{System.DateTime})">
+            <summary>
+             Updates the Monitoring Tool instance information. An instance is a Monitoring Tool installation of a specific server.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="serverName">Server name</param>
+            <param name="toolID">Monitoring Tool ID</param>
+            <param name="privateParameters">Private parameters</param>
+            <param name="status">Monitoring Tool status</param>
+            <param name="nextModification">Next modification time</param>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.ServerToolGet(System.String,System.String,System.String,System.Int32)">
+            <summary>
+            Retrieves the Monitoring Tool instance information. An instance is a Monitoring Tool installation of a specific server.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="serverName">Server name</param>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <returns>Monitoring Tool instance information</returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.ToolSet(System.String,System.String,System.Int32,System.String)">
+            <summary>
+            Updates the Monitoring Tool information. This information is common to all instances of the Monitoring Tool.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <param name="privatePrameters">Private parameters</param>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.ToolGet(System.String,System.String,System.Int32)">
+            <summary>
+            Retrieves the Monitoring Tool information. This information is common to all instances of the Monitoring Tool.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="monitorToolID"></param>
+            <returns>Monitoring Tool information</returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.DoAction(System.String,System.String,System.Int32,System.String,System.String)">
+            <summary>
+            This method can be called from the user interface to retrieve the display information.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="action">Optional string to identify the action that caused this call.</param>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.GetServersList(System.String,System.String)">
+            <summary>
+            Retrieves the list of uProduce servers
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <returns>The list of uProduce servers</returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.GetServersListWithToolID(System.String,System.String,System.Int32)">
+            <summary>
+            Retrieves the list of servers on which a specific Monitoring Tool is installed.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:XMPieMonitorToolsPluginIF.IXMPieMonitorToolsAPI.Notify(System.String,System.String,System.String,System.Int32,System.String,System.String)">
+            <summary>
+            Sends an email notification to the subscribers as defined in the uProduce Settings > Notifications.
+            </summary>
+            <param name="tokenServerName">Server token</param>
+            <param name="tokenPassword">Server token password</param>
+            <param name="serverName">Server name</param>
+            <param name="monitorToolID">Monitoring Tool ID</param>
+            <param name="subject">Email subject</param>
+            <param name="body">Email body</param>
+        </member>
+        <member name="T:XMPieMonitorToolsPluginIF.MTStatusEnumDC">
+            <summary>
+            Monitoring Tool status
+            </summary>
+        </member>
+        <member name="F:XMPieMonitorToolsPluginIF.MTStatusEnumDC.OK">
+            <summary>
+            The tool functions properly
+            </summary>
+        </member>
+        <member name="F:XMPieMonitorToolsPluginIF.MTStatusEnumDC.Warning">
+            <summary>
+            Warning
+            </summary>
+        </member>
+        <member name="F:XMPieMonitorToolsPluginIF.MTStatusEnumDC.Error">
+            <summary>
+            Error
+            </summary>
+        </member>
+        <member name="F:XMPieMonitorToolsPluginIF.MTStatusEnumDC.ErrorNoResponse">
+            <summary>
+            The Monitoring Tool did not report any status.
+            </summary>
+        </member>
+        <member name="T:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo">
+            <summary>
+            Monitoring Tool information
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo.ServerName">
+            <summary>
+            The server name
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo.PrivateParams">
+            <summary>
+            Monitoring Tool private parameters
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo.Status">
+            <summary>
+            Monitoring Tool status
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo.ModifiedDate">
+            <summary>
+            Modification date
+            </summary>
+        </member>
+        <member name="P:XMPieMonitorToolsPluginIF.XMPieMonitorToolInfo.NextModificationDate">
+            <summary>
+            The time of the next modification
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,139 @@
+<html>
+	<head>
+	<title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+
+	<!--  BEGIN Browser History required section -->
+	<link rel="stylesheet" type="text/css" href="history/history.css" />
+	<!--  END Browser History required section -->
+    <style>
+		html, body{
+			height:100%;
+			width:100%;
+		}
+		body {
+			margin:0;
+			padding:0;
+			overflow:hidden;
+		}
+    </style>
+    
+<!--  BEGIN Browser History required section -->
+<script src="history/history.js" language="javascript"></script>
+<!--  END Browser History required section -->
+
+    <script type="text/javascript" src="swfobject.js">
+    </script>
+    <script type="text/javascript">
+    
+    
+    
+		 function loaded() {
+			var flashvars={}, params={}, attributes={}, tmp, version, width, height, container, flashObj;
+			
+			//2007
+		//	flashvars.cardPanelID	= "24190";
+		//	flashvars.projectcode	= "99ZZZZ";
+		//	flashvars.cardid		= "2007";
+		//	flashvars.panelcode		= "A";
+		//	flashvars.panelside		= "F";
+		//	flashvars.channel		= "99ZZZZ_1002AF_5541";
+		//	flashvars.userName		= "Jay";
+		//	flashvars.userId		= "30";
+			
+			// 2006
+		//	flashvars.cardPanelID	= "23061";
+		//	flashvars.projectcode	= "99ZZZZ";
+		//	flashvars.cardid		= "2006";
+		//	flashvars.panelcode		= "A";
+		//	flashvars.panelside		= "F";
+		//	flashvars.channel		= "99ZZZZ_1002AF_5541";
+		//	flashvars.userName		= "Jay";
+		//	flashvars.userId		= "30";
+		
+		//	flashvars.cardPanelID	= "24201";
+		//	flashvars.projectcode	= "99ZZZZ";
+		//	flashvars.cardid		= "4001";
+		//	flashvars.panelcode		= "L";
+		//	flashvars.panelside		= "F";
+		//	flashvars.channel		= "99ZZZZ_4001LF_4171";
+		//	flashvars.userName		= "Jay";
+		//	flashvars.userId		= "30";
+
+			flashvars.cardPanelID	= "24184";
+			flashvars.projectcode	= "99ZZZZ";
+			flashvars.cardid		= "2001";
+			flashvars.panelcode		= "A";
+			flashvars.panelside		= "F";
+			flashvars.channel		= "99ZZZZ_2001AF_6675";
+			flashvars.userName		= "Jay";
+			flashvars.userId		= "30";
+			
+
+			params.menu = "true";
+			params.quality = "high";
+			params.bgcolor = "#869ca7";
+			params.allowscriptaccess = "always";
+			params.allownetworking = "all";
+	
+			attributes.id = "testLocalConnectionChild";
+			attributes.name = "testLocalConnectionChild";
+			attributes.align = "middle";
+			attributes.allowscriptaccess = "always";
+			attributes.allownetworking = "all";
+			
+			tmp = "expressInstall.swf";
+			version = "9.0.124";
+			width = "100%";
+			height = "100%";
+			container = "replaceMe";
+			flashObj = "testLocalConnectionChild.swf?t=" + new Date().getTime();
+
+			swfobject.embedSWF(flashObj, container, width, height, version, tmp, flashvars, params, attributes);
+		}
+			
+		// usage
+		// spawnWindow( 'www.google.com', 'googllle' )
+		function spawnWindow(URL, Name) {
+	//		if(Name == null || Name.closed){
+	//			//if the pointer to the window object in memory does not exist
+	//			// or if such pointer exists but the window was closed
+	//			//Name = window.open("http://www.spreadfirefox.com/",
+	//			var features = 'toolbar=0,location=0,status=0,menubar=0,scrollbars=0,resizable=0,width=1200,height=700';
+	//			Name = window.open(URL, Name, features);
+	//			// then create it. The new window will be created and will be brought on top of any other window. */
+	//		}else{
+	//			Name.focus();
+	//			//else the window reference must exist and the window
+	//			//is not closed; therefore, we can bring it back on top of any other
+	//			//window with the focus() method. There would be no need to re-create
+	//			//the window or to reload the referenced resource. */
+	//		};
+		
+		
+		
+		
+		
+			var features = 'toolbar=0,location=0,status=0,menubar=0,scrollbars=0,resizable=0,width=1200,height=700';
+			try{
+				var popup = window.open(URL, Name, features);
+				if ( popup == null )
+					return false;
+				if ( window.opera )
+					if (!popup.opera)
+						return false;
+			}catch(err){
+				return false;
+			}
+			return popup;
+		}
+    </script>
+    
+    
+    
+  </head>
+  <body onLoad="loaded()" onunload"doUnload( )">
+  <div id="replaceMe">Loading content.</div>
+
+  </body>
+</html>

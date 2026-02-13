@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Using_the_Merge_Output_Option</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\User Guide\FM\ProducePrintOutputFiles.fm" />
+ <link rel="stylesheet" href="ProducePrintOutputFiles.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Producing Print Output Files\nRange\nUsing the Merge Output Option");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction.htm\">Producing Print Output Files<\/a> &gt; <a href=\"Range.htm\">Range<\/a> &gt; Using the Merge Output Option<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_43507_Using_the_Merge"></a>Using the Merge Output Option</p>
+ <p class="FM_bBody">The <span class="FM_ScreenObject">Range</span>&#160;section’s <span class="FM_ScreenObject">Merge Output</span>&#160;option is intended to be used together with the <span class="FM_ScreenObject">Split job</span>&#160;<span class="FM_ScreenObject">to</span>&#160;(that is, Split to Batches) option, in order to speed up production. This is achieved by splitting the job into batches that are processed in parallel, and then merging the output of these batches into a single Print Output file.</p>
+ <p class="FM_bBody">Enabling <span class="FM_ScreenObject">Merge Output</span> has the following results:</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The <span class="FM_ScreenObject">Split job</span>&#160;<span class="FM_ScreenObject">to</span>&#160;option allows you to control the number of processors producing this job (for example, if you split the job to twenty batches, and you have eight processors, than all processors will be used to produce this job).</p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>While the job is being processed, all job parts appear as a single job on the <span class="FM_ScreenObject">Job Center</span>&#160;page&#160;Through this job, you can receive the messages related to all batches, abort the job production and receive the Print Output file.</p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The produced job output is a single file. All job features (Compression, Send to Print etc., as defined in the <span class="FM_ScreenObject">Process</span> page) are applied to this single file.</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="border-spacing: 0;float: alignleft; width: 341.14pt;" cellspacing="0">
+  <tr style=" height : 24.00pt;">
+  <td style="width : 26.678pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteIcon">&nbsp;</p>
+</td>
+  <td style="width : 314.464pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteText"><span class="FM_Bold">Note: </span>The Merge Output feature supports a variety of Print Output formats: VIPP, Postscript, PPML, PDF and VPS.</p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_h3Heading3">When to Use “Split to Batches” with “Merge Output”?</p>
+ <p class="FM_bBody">The “Merge Output” feature is not suitable for all scenarios when faster processing speed is required and may not, at times, be the best option for enhancing the performance of uProduce. Before enabling “Merge Output”, Make sure that the following conditions apply to the job you are about to run: </p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The job is to be processed as a VIPP, Postscript, PPML, PDF or VPS Print Output file. Output options: </p>
+ <p class="FM_b2fBul2First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>A single file should be generated.</p>
+ <p class="FM_b2Bul2Mid"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span>The jobs are automatically submitted to a printer via uProduce and the order of the records in the print output is important.</p>
+ <p class="FM_b2lBul2Last"><span class="FM_BulletedSymbol">n<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span></span>There are too many batches to allow convenient monitoring of the entire job in the <span class="FM_ScreenObject">Job Center </span>page of uProduce.</p>
+ <p class="FM_c1Cont1">In any of the above cases, it is preferable to use the “Merge Output” feature in addition to the “Split to batches” option, weighing the benefits of this workflow against the added time it takes to merge the output.</p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>The uProduce installation is either based on Multi-Instance (MI) engines, or uProduce has extensions. Note that the processing speed is expected to grow in correlation with the number of instances used.</p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Introduction.htm#XREF_18882_Introduction">Introduction</a>&#160;</p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipients.htm#XREF_40422_Recipients_Range">Recipients</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Range.htm#XREF_84750_Range_verify">Range</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Production_and_Deployment.htm#XREF_98087_Production_and">Production and Deployment</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Tracking.htm#XREF_30550_Tracking">Tracking</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Policies.htm#XREF_19113_Policies">Policies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Copies.htm#XREF_26185_Copies">Copies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Imposition.htm#XREF_88009_Imposition">Imposition</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Parameters.htm#XREF_19570_Advanced_Parameters">Advanced Parameters</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="JDF.htm#XREF_95245_JDF">JDF</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Working_with_Global_Caching.htm#XREF_55263_Working_with">Working with Global Caching</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

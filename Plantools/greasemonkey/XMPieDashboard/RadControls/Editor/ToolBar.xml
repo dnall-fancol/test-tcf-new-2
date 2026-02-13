@@ -1,0 +1,106 @@
+<root>
+  <modules>
+    <module name="RadEditorStatistics" dockingZone="Module" enabled="true" visible="true" dockable="true" />
+    <module name="RadEditorDomInspector" dockingZone="Module" enabled="true" visible="true" dockable="true" />
+    <module name="RadEditorNodeInspector" dockingZone="Module" enabled="true" visible="true" dockable="true" />
+    <module name="RadEditorDiagnostics" dockingZone="Module" enabled="true" visible="true" dockable="true" />
+  </modules>
+
+  <tools name="MainToolbar" dockable="true" enabled="true">
+    <tool name="Undo" />
+    <tool name="Redo" />
+    <tool separator="true"/>
+    <tool name="Cut" />
+    <tool name="Copy" />
+    <tool name="Paste" shortcut="CTRL+!"/>
+    <tool name="FormatStripper" />
+    <tool name="FindAndReplace" />
+  </tools>
+  <tools name="InsertToolba1r" dockable="true" enabled="true" >
+    <tool name="Indent" />
+    <tool name="Outdent" />
+    <tool name="InsertOrderedList" />
+    <tool name="InsertUnorderedList"/>
+    <tool separator="true"/>
+    <tool name="InsertHorizontalRule" />
+    <tool name="InsertSymbol" />
+  </tools>
+  <tools name="InsertToolbar" dockable="true" enabled="true" >
+    <tool name="InsertTable" />
+    <tool name="InsertRowAbove" />
+    <tool name="InsertRowBelow" />
+    <tool name="DeleteRow" />
+    <tool name="InsertColumnLeft" />
+    <tool name="InsertColumnRight" />
+    <tool name="DeleteColumn" />
+    <tool separator="true"/>
+    <tool name="MergeColumns" />
+    <tool name="MergeRows" />
+    <tool separator="true"/>
+    <tool name="SplitCell" />
+    <tool name="DeleteCell" />
+    <tool name="SetCellProperties" />
+    <tool name="SetTableProperties" />
+    <tool name="ToggleTableBorder" />
+  </tools>
+
+  <tools enabled="true" dockable="true">
+    <tool name="LinkManager" />
+    <tool name="Unlink" />
+  </tools>
+
+  <tools enabled="true" dockable="true">
+    <tool name="InsertImage" />
+  </tools>
+
+  <tools name="DropdownToolbar" dockable="true" >
+    <tool name="AjaxSpellCheck"/>
+    <tool separator="true"/>
+    <tool name="Bold" />
+    <tool name="Italic" />
+    <tool name="Underline" />
+    <tool name="StrikeThrough" />
+    <tool name="ForeColor" />
+    <tool name="BackColor"/>
+    <tool separator="true"/>
+    <tool name="FontName"/>
+    <tool name="RealFontSize"/>
+    <tool name="FormatBlock"/>
+    <tool separator="true"/>
+    <tool name="JustifyLeft" />
+    <tool name="JustifyCenter" />
+    <tool name="JustifyRight" />
+    <tool name="JustifyFull" />
+    <tool name="JustifyNone" />
+    <tool separator="true"/>
+    <tool name="Superscript" />
+    <tool name="Subscript" />
+  </tools>
+  
+  <links>
+  </links>
+  <snippets>
+
+  </snippets>
+
+  <symbols>
+
+  </symbols>
+  <fontNames>
+  </fontNames>
+  <fontSizes>
+  </fontSizes>
+
+  <colors>
+  </colors>
+  <classes>
+  </classes>
+
+  <paragraphs>
+  </paragraphs>
+
+  <dialogParameters>
+  </dialogParameters>
+  <languages>
+  </languages>
+</root>

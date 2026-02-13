@@ -1,0 +1,22 @@
+div.sched-wrap {
+    padding: 10px;
+    background-color: #EEEEEE;
+    border: 1px solid #E5E5E5;
+    float: left;
+    margin-right: 15px;
+    margin-top: 15px;
+}
+
+div.sched-wrap div.sched-wrap-head {
+    margin-bottom: 5px;
+}
+
+div.sched-wrap div.sched-wrap-head h1 {
+    font-size: 12px;
+    border-top: none;
+    margin-top: 0;
+}
+
+div.sched-wrap div.sched-wrap-body {
+
+}

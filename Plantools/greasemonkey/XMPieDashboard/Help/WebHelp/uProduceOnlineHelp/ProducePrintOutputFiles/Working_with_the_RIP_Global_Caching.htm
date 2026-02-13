@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+ <title>Working_with_the_RIP_Global_Caching</title>
+
+ <meta name="generator" content="Adobe RoboHelp 8" />
+ <meta name="Originator" content="ImportMif" />
+ <meta name="OriginalFile" content="V:\Documents\UserDocs\uProduce\User Guide\FM\ProducePrintOutputFiles.fm" />
+ <link rel="stylesheet" href="ProducePrintOutputFiles.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+//<![CDATA[
+function reDo() {
+  if (innerWidth != origWidth || innerHeight != origHeight)
+     location.reload();
+}
+if ((parseInt(navigator.appVersion) == 4) && (navigator.appName == "Netscape")) {
+	origWidth = innerWidth;
+	origHeight = innerHeight;
+	onresize = reDo;
+}
+onerror = null; 
+//]]>
+</script>
+<style type="text/css">
+<!--
+div.WebHelpPopupMenu { position:absolute;
+left:0px;
+top:0px;
+z-index:4;
+visibility:hidden; }
+-->
+</style>
+<script type="text/javascript" language="javascript1.2" src="../../whmsg.js"></script>
+<script type="text/javascript" language="javascript" src="../../whver.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whproxy.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whutils.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whlang.js"></script>
+<script type="text/javascript" language="javascript1.2" src="../../whtopic.js"></script>
+
+</head>
+
+<body><script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.gbWhTopic)
+{
+	var strUrl = document.location.href;
+	var bc = 0;
+	var n = strUrl.toLowerCase().indexOf("bc-");
+	if(n != -1)
+	{
+		document.location.href = strUrl.substring(0, n);
+		bc = strUrl.substring(n+3);
+	}
+
+	if (window.addTocInfo)
+	{
+	addTocInfo("Producing Print Output Files\nWorking with Global Caching\nWorking with the RIP Global Caching");
+addButton("show",BTN_TEXT,"Show","","","","",0,0,"","","");
+
+	}
+	if (window.writeBtnStyle)
+		writeBtnStyle();
+
+	if (window.writeIntopicBar)
+		writeIntopicBar(1);
+
+	
+	document.write("<p style=\"text-align:right\"> ");
+AddMasterBreadcrumbs("../../uProduce_Online_Help.htm", "", "&gt;", "Home", "../../Welcome.htm");
+document.write("<a href=\"Introduction.htm\">Producing Print Output Files<\/a> &gt; <a href=\"Working_with_Global_Caching.htm\">Working with Global Caching<\/a> &gt; Working with the RIP Global Caching<\/p>");
+
+
+	if (window.setRelStartPage)
+	{
+	setRelStartPage("../../uProduce_Online_Help.htm");
+
+		autoSync(1);
+		sendSyncInfo();
+		sendAveInfoOut();
+	}
+}
+else
+	if (window.gbIE4)
+		document.location.reload();
+
+//-->
+//]]></script>
+ <p class="FM_h2Heading2"><a name="XREF_76877_Working_with_the"></a>Working with the RIP Global Caching</p>
+ <p class="FM_bBody">The RIP Global Caching feature caches the Ready to Print (RTP) graphics of reusable elements in the process of printing Print Output files. This feature is available on Printers that support Global Caching for PPML and Scitex VPS Print Output formats. uProduce enables this feature by providing global names for reusable elements, thereby allowing the RIP to identify and reuse elements that appeared in previous jobs.</p>
+ <p class="FM_bBody">The following sections provide instructions on <a href="#XREF_76924_Enabling_the_RIP">Enabling the RIP Global Caching</a>&#160;and on <a href="#XREF_76924_Enabling_the_RIP">Enabling the RIP Global Caching</a>.</p>
+ <p class="FM_h3Heading3"><a name="XREF_76924_Enabling_the_RIP"></a>Enabling the RIP Global Caching</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>In the uProduce Dashboard, select a Document you intend to produce multiple times and click <span class="FM_ScreenObject">Process</span>.</p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>On the <span class="FM_ScreenObject">Process</span>&#160;page, go to the <span class="FM_ScreenObject">Advanced Parameters</span>&#160;section and check <span class="FM_ScreenObject">Use RIP Global Caching</span>. </p>
+ <p class="FM_n1Num1Mid">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Click <span class="FM_ScreenObject">Submit</span>. </p>
+ <p class="FM_bBody">While the job is being processed for the first time, each reusable element receives a global name. The association between a reusable element and its name is saved in uProduce. The next time you process this Document, each reusable element will receive the same global name. The global names allow the RIP to identify and reuse elements that appeared in previous jobs.</p>
+ <p class="FM_h3Heading3"><a name="XREF_45490_Clearing_RIP"></a>Clearing RIP Global Caching</p>
+ <p class="FM_bkBodyKeepWithNext">uProduce has a naming generation mechanism that can create an extensive amount of global names. In the rare event that all possible names are used, a warning will be displayed, requiring that you clear the RIP global cache as explained below.</p>
+ <p class="FM_n1fNum1First">1.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Log in to uProduce as an administrator. </p>
+ <p class="FM_n1Num1Mid">2.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Click the <span class="FM_ScreenObject">Settings</span>&#160;button. </p>
+ <p class="FM_c1Cont1">The uProduce for Administrators - <span class="FM_ScreenObject">Settings</span> page is displayed.</p>
+ <p class="FM_n1Num1Mid">3.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>From the <span class="FM_ScreenObject">Server Settings </span>tree, select <span class="FM_ScreenObject">Global Caching.</span></p>
+ <p class="FM_n1Num1Mid">4.<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span>Click <span class="FM_ScreenObject">Clear</span>.</p>
+ <p class="FM_bBody">The RIP Global Caching information is cleared from uProduce.</p>
+ <p class="FM_anAnchor"></p>
+<div align="left">
+ <table style="border-spacing: 0;float: alignleft; width: 360.00pt;" cellspacing="0">
+  <tr style=" height : 24.00pt;">
+  <td style="width : 26.678pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteIcon">&nbsp;</p>
+</td>
+  <td style="width : 333.322pt; vertical-align : top;padding-left: 6.00pt; padding-top: 3.00pt; padding-right: 6.00pt; padding-bottom: 3.00pt;">
+  <p class="FM_zNoteText"><span class="FM_Bold">Note: </span>When you clear the RIP Global Caching via uProduce, you must also go to the RIP and clear the Global Elements cache.</p>
+</td>
+</tr>
+ </table>
+</div>
+ <p class="FM_anAnchor"></p>
+ <p class="FM_RelatedTopics">Related Topics</p>
+ <p class="FM_b1fBul1First">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Introduction.htm#XREF_18882_Introduction">Introduction</a>&#160;</p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Recipients.htm#XREF_40422_Recipients_Range">Recipients</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Range.htm#XREF_84750_Range_verify">Range</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Production_and_Deployment.htm#XREF_98087_Production_and">Production and Deployment</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Tracking.htm#XREF_30550_Tracking">Tracking</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Policies.htm#XREF_19113_Policies">Policies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Copies.htm#XREF_26185_Copies">Copies</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Imposition.htm#XREF_88009_Imposition">Imposition</a></p>
+ <p class="FM_b1Bul1Mid">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Advanced_Parameters.htm#XREF_19570_Advanced_Parameters">Advanced Parameters</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="JDF.htm#XREF_95245_JDF">JDF</a></p>
+ <p class="FM_b1lBul1Last">•<span style="font-family:Times New Roman; font-size:7.0pt"><font size="1" style="font-size:7pt;">&nbsp;&nbsp;&nbsp;</font></span><a href="Working_with_Global_Caching.htm#XREF_55263_Working_with">Working with Global Caching</a></p>
+ <p class="FM_bBody">&nbsp;</p>
+ <p class="FM_bBody">&nbsp;</p>
+<script type="text/javascript" language="javascript1.2">//<![CDATA[
+<!--
+if (window.writeIntopicBar)
+	writeIntopicBar(0);
+
+
+highlightSearch();
+//-->
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+--%>
+<asp:GridView runat="server" cellpadding="1" BorderStyle="None" GridLines="None" width="100%">
+    <HeaderStyle CssClass="listHeader" HorizontalAlign="Left" BackColor="#dbebf2" Wrap="false" />
+    <RowStyle CssClass="listtext" BackColor="#ffffff"/> 
+    <SelectedRowStyle BackColor="#d7f4f4" />
+    <AlternatingRowStyle CssClass="listtext" BackColor="#F2F3F4" />    
+</asp:GridView>
+
+<asp:DetailsView runat="server" AutoGenerateRows="False" 
+cellspacing="4" cellpadding="0" BorderStyle="None" GridLines="None">
+    <RowStyle CssClass="formtext"/>
+    <FieldHeaderStyle CssClass="DetailsViewHeader"/>
+    <InsertRowStyle CssClass="formtext"/>
+    <EditRowStyle CssClass="formtext"/>
+   
+</asp:DetailsView>
+
+<asp:CheckBoxList runat="server" CssClass="formtext"
+                  BorderStyle="Solid" BorderColor="#003366" BorderWidth="1px" >
+</asp:CheckBoxList>
+
+

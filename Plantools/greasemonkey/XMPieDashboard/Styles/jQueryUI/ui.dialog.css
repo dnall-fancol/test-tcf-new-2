@@ -1,0 +1,13 @@
+/* Dialog
+----------------------------------*/
+.ui-dialog { position: relative; width: 300px;  background:url(/XMPieDashboard/Images/Popup/left_popup_green.png) no-repeat left top !important; border-bottom: 1px #20c359 solid !important; }
+.ui-dialog .ui-dialog-titlebar {  height: 31px;background:url(/XMPieDashboard/Images/Popup/middle_popup_green.png) repeat-x left top;margin: 0 22px 0 12px !important;line-height:20px; overflow:hidden;}
+.ui-dialog .ui-dialog-title { float: left; margin: 8px 0 0 2px; color:white; } 
+.ui-dialog .ui-dialog-titlebar-close { position: absolute; right: 0; top: 0; width: 22px; height: 31px; background:url(/XMPieDashboard/Images/Popup/right_popup.png) no-repeat right top transparent; }
+.ui-dialog .ui-dialog-titlebar-close span { display: block; margin: 8x 4px 0 0; }
+.ui-dialog .ui-dialog-titlebar-close:hover, .ui-dialog .ui-dialog-titlebar-close:focus { padding: 0; }
+.ui-dialog .ui-dialog-content { border: 1px #20c359 solid; border-bottom:0; border-top:0; padding: 0; background: #fff; overflow: auto; zoom: 1;text-align: left }
+.ui-dialog .ui-dialog-buttonpane { text-align: left;border: 1px #20c359 solid; border-top: 1px #86cedb solid; background-image: none; margin: 0 0 0 0; padding: 0; background: #e8f3f7; display:none;  }
+.ui-dialog .ui-dialog-buttonpane button { float: right; display:none; }
+.ui-dialog .ui-resizable-se { width: 14px; height: 14px; right: 3px; bottom: 3px; }
+.ui-draggable .ui-dialog-titlebar { cursor: move; }

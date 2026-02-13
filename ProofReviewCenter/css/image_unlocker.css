@@ -1,0 +1,35 @@
+.image_unlocker_img { width: 150px; }
+.image_unlocker_unlock_text { display: inline; }
+#image_unlocker_warnings p { padding-bottom: 5px; }
+.image_unlocker_popup_image {
+    display: inline;
+    padding: 10px;
+    border: 1px solid #eeeeff;
+    float: left;
+    text-align: center;
+    margin-right: 10px;
+}
+#image_unlocker_top_menu {
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #333;
+}
+#image_unlocker_bottom_menu {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+}
+#image_unlocker_unlock_selected { float: right; }
+.clearfixit:before,
+.clearfixit:after {
+    content:"";
+    display:table;
+}
+.clearfixit:after {
+    clear:both;
+}
+.clearfixit {
+    zoom:1; /* For IE 6/7 (trigger hasLayout) */
+}
+#image_unlocker_modal_close { float: right; }
+#image_unlocker_modal_close:hover { cursor: pointer; }

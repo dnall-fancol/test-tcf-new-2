@@ -1,0 +1,17 @@
+#main_content {
+    width: auto;
+    margin: 0px 440px 20px 220px;
+}
+#contatiner {
+    width: auto !important;
+    padding : 0 10px;
+}
+#footer {
+    width: 98%;
+}
+#content {
+    padding-left: 10px !important;
+    padding-right: 2px !important;
+    width: 99%;
+    min-height: 750px !important;
+}

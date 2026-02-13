@@ -1,0 +1,33 @@
+#top_nav_main { width: 99.85%; }
+h1 {
+    background: none;
+    font-size: 14px;
+    border: none;
+    margin-bottom: 10px;
+}
+table { width: auto; }
+table thead tr { background: none; }
+table tbody tr td, table thead tr th { border: 1px solid #E5E5E5; padding: 3px 7px; font-size: 12px; }
+div.inline-form-wrap { padding-right: 15px; }
+div.inline-form-wrap form label { display: inline; margin-right: 7px; }
+div.inline-form-wrap form div.form_group { display: inline; margin-right: 20px; }
+div.inline-form-wrap form div.form_group:last-of-type { margin-right: 5px; }
+div.inline-form-wrap { margin-bottom: 15px; }
+.inline, .inline form { display: inline; }
+.right { float: right; }
+.errors-wrap { color: red; }
+.editImgWrap img, img.descriptionMarker, img.schedule_description_edit_link, img.schedule_description_save { width: 16px; height: 16px; }
+.collapse-phase:hover, .expand-phase:hover, .collapse-category:hover, .expand-category:hover, #export-schedule-list-excel { cursor: pointer; }
+img.descriptionMarker { margin-left: 10px; }
+tr.pastDue, tr.pastDue td { background-color: #fbe0e0; }
+tr.completed, tr.completed td { background-color: #d5febf; }
+.dataTables_length, .dataTables_filter, .dataTables_info, .dataTables_paginate { display: none; }
+#viewScheduleListTable_wrapper { width: 35%; }
+img.schedule_description_edit_link:hover, img.schedule_description_save { cursor: pointer; }
+.schedule_description_edit { display: none; }
+#main_content div.chosen-container { width: 95% !important; }
+#main_content div.chosen-container li { font-size: 11px; }
+img.date-override-indicator { margin-left: 4px; width: 12px; height: 12px; }
+div.health-bar-wrap { width: 100px; height: 20px; }
+h1 img { margin-left: 10px; width: 14px; height: 14px; }
+.up-row:hover, .down-row:hover { cursor: pointer; }

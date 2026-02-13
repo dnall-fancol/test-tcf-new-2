@@ -1,0 +1,1731 @@
+﻿
+BODY {
+        
+	margin-right: 24px;
+	margin-left: 36px;
+	font-family: Arial;
+	font-size: 10pt;
+
+}
+p.FM_zTableTitle {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       2.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thsCellHeadSideColor {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       8.5pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n1lNum1Last {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Footnote {
+        margin-left:     7.200pt;
+        margin-right:    18.000pt;
+        text-align:      left;
+        text-indent:     -7.200pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b2Bul2Mid {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      1.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zzFigureTitle {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      3.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       2.0pt;
+        color:           #333333;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Product {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n2Num2Mid {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_c4Cont4 {
+        margin-left:     64.800pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b1fBul1First {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zFigure {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #00ff00;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_RelatedTopics {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      8.000pt;
+        margin-bottom:   3.000pt;
+        word-spacing:    0.250em;
+        font-family:     Tahoma;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       12.0pt;
+        color:           #44872a;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ProductuStore {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_pbPageBreak {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   792.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       2.0pt;
+        color:           #00ff00;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n3fNum3First {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b2lBul2Last {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      1.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zWarningIcon {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       2.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_zCodeTitle {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ths2CellHeadSide2 {
+        margin-left:     10.800pt;
+        margin-right:    0.000pt;
+        text-align:      right;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       8.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ProductPE {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_h3Heading3 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      9.000pt;
+        margin-bottom:   4.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       12.0pt;
+        color:           #616b60;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b5Bul5Mid {
+        margin-left:     75.600pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      4.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zTipText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_zNoteIcon {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       2.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_bBodyafterhead {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b1Bul1Mid {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n1Num1Mid {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Heading1 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      36.000pt;
+        margin-bottom:   12.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       18.0pt;
+        color:           #333399;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Chapter {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      24.000pt;
+        margin-bottom:   10.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       24.0pt;
+        color:           #016dad;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b2fBul2First {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      1.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zPgNumLeft {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      right;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zNoteTextBullet {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b1lBul1Last {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zTableFootnote {
+        margin-left:     30.000pt;
+        margin-right:    18.000pt;
+        text-align:      left;
+        text-indent:     -12.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thsCellHeadSide {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thCellHeadTo {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       8.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ProductuEdit {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zWarningText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_zFooter {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      justify;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thCellHead {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.15em;
+        
+}
+p.FM_tb2CellBullet2 {
+        margin-left:     21.600pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      4.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ntNoticesText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       8.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n3lNum3Last {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_h1Heading1 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      18.000pt;
+        margin-bottom:   8.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       18.0pt;
+        color:           #326520;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Default {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   6.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_CodeCaption {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      5.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_b4Bul4Mid {
+        margin-left:     64.800pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      4.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Appendix {
+        margin-left:     0.720pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -0.720pt;
+        margin-top:      24.000pt;
+        margin-bottom:   12.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       24.0pt;
+        color:           #326520;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zNoteText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_thCellHeadOption {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.20em;
+        
+}
+p.FM_h4Heading4 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      13.000pt;
+        margin-bottom:   6.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       11.0pt;
+        color:           #333333;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b3fBul3First {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zPgNumRight {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zHeaderRight {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      right;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_nttNoticesTable {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      1.000pt;
+        margin-bottom:   1.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       8.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_DocType {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_Version {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       18.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thCellHeadIcon {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.20em;
+        
+}
+p.FM_anAnchor {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       2.0pt;
+        color:           #00ff00;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zTableTitleIndent1 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       2.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_thCellHeadDescription {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.15em;
+        
+}
+p.FM_tbCellBulletCont1 {
+        margin-left:     10.800pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_tbCellBody {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      4.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ProductuDirect {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n2lNum2Last {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n1fNum1First {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_bBody {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b3Bul3Mid {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zzFigureTitleIndented {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      1.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       2.0pt;
+        color:           #333333;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zHeaderLeft {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_tbCellBulletCont2 {
+        margin-left:     21.600pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -12.074pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_tbCellBullet {
+        margin-left:     10.800pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      4.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ProductuImage {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      center;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n3Num3Mid {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_coCode {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      5.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_c1Cont1 {
+        margin-left:     18.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_anAnchorSuppress {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   -6.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       8.0pt;
+        color:           #00ff00;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_ths2CellHeadSide2Bullet {
+        margin-left:     9.360pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -9.360pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_NoticesText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       8.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_h2Heading2 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      10.000pt;
+        margin-bottom:   4.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       15.0pt;
+        color:           #44872a;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_c2Cont2 {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_b3lBul3Last {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_bkBodyKeepWithNext {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zHeaderFirst {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      right;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       18.0pt;
+        color:           #016dad;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_tb3CellBullet3 {
+        margin-left:     32.400pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -10.800pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       8.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_prProcedure {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      12.000pt;
+        margin-bottom:   5.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_n2fNum2First {
+        margin-left:     36.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     -18.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_h5Heading5 {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      12.000pt;
+        margin-bottom:   6.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      italic;
+        font-weight:     normal;
+        font-size:       11.0pt;
+        color:           #333333;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_zTipIcon {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       2.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_zNotesText {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.300em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.01em;
+        
+}
+p.FM_GeneratedTitle {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      0.000pt;
+        margin-bottom:   24.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       18.0pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_c3Cont3 {
+        margin-left:     54.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      2.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+p.FM_bfBodyAfterHeading {
+        margin-left:     0.000pt;
+        margin-right:    0.000pt;
+        text-align:      left;
+        text-indent:     0.000pt;
+        margin-top:      6.000pt;
+        margin-bottom:   0.000pt;
+        word-spacing:    0.250em;
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+OL, UL {
+        margin-top: 0px;
+        margin-bottom: 0px;
+}
+
+span.FM_CodeNarrow {
+        font-family:     Courier New;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_Superscript {
+        
+}
+span.FM_links {
+        color:           #0000ff;
+        
+}
+span.FM_EquationVariables {
+        font-style:      italic;
+        
+}
+span.FM_zzChapterNum {
+        font-family:     Tahoma;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       44.0pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_Bold {
+        font-weight:     bold;
+        
+}
+span.FM_zzInvisible {
+        font-family:     Arial Narrow;
+        font-size:       2.0pt;
+        color:           #f5f5f5;
+        
+}
+span.FM_bulletChar2Char {
+        
+}
+span.FM_Emphasis {
+        font-style:      italic;
+        
+}
+span.FM_BulletedSymbol {
+        font-family:     Wingdings;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       6.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_BulletedWebdings {
+        font-family:     Webdings;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #0136ff;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_ScreenObject {
+        font-family:     Arial;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_CoverSuperscript {
+        font-family:     Times New Roman;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       22.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_Code {
+        font-family:     Courier New;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       9.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_u {
+        font-family:     Times New Roman;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       36.0pt;
+        color:           #ff0000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_BulletedWingdings {
+        font-family:     Wingdings;
+        font-style:      normal;
+        font-weight:     normal;
+        font-size:       10.0pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}
+span.FM_CrossRef {
+        color:           #0136ff;
+        
+}
+span.FM_Color {
+        color:           #0136ff;
+        
+}
+span.FM_BulletedWindings {
+        font-family:     Tahoma;
+        font-style:      normal;
+        font-weight:     bold;
+        font-size:       8.5pt;
+        color:           #000000;
+        text-decoration: none;
+        letter-spacing:  0.00em;
+        
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  

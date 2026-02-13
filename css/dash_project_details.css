@@ -1,0 +1,96 @@
+table th { font-weight: 300 !important; font-size: 10px !important; }
+#configurator label {
+    display: inline;
+    margin: 5px 0px 10px 5px !important;
+}
+#configurator p {
+    margin-bottom: 10px !important;
+}
+
+h4 a {
+    border: none !important;
+    padding-left: 4px;
+}
+#linkHolder {
+    margin-top: -7px !important;
+}
+.topLink {
+    font-size: 12px;
+    text-decoration: underline;
+    color: #444;
+}
+.topLink:hover {
+    text-decoration: none;
+}
+#searchResultsCard a {
+    text-decoration: none;
+    border-bottom: 1px dotted #444;
+    color: #444;
+}
+#searchResultsCard a:hover {
+    border-bottom: 1px solid #444;
+}
+.refresh_subset, .osle_open, .print_osle {
+    height: 14px;
+    width: 14px;
+    float: right;
+    margin: 0 0 0 5px;
+    padding: 0;
+}
+.refresh_subset, .osle_open {
+    cursor: pointer;
+}
+.impo_desc {
+    border: none !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
+}
+.green td {
+    background-color: #bde2c4 !important;
+}
+.red td {
+    background-color: #f77 !important;
+}
+.yellow td {
+    background-color: #e4f2a0 !important;
+}
+.sorting {
+    background: none;
+}
+.focus_link {
+    color: red;
+}
+.inactive_td {
+    background-color: #fdd !important;
+    cursor: pointer;
+}
+.popup_label {
+    font-family: Arial;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+}
+#ship_note, #extra_emails { width: 300px; height: 50px; }
+.save_shipped_impo { padding: 0px !important; display: block; margin-top: 20px; }
+.shipped_check:hover { cursor: default; }
+#file_uploadUploader { margin-top: 15px !important; }
+.popup_label span { font-size: 10px; font-weight: 300; }
+#shipped_img_disp { display: block; }
+#shipped_img_disp img { cursor: default; }
+.frame_status_led, .dash-led-light { width: 20px; }
+.project_admin_frame_link { border-bottom: 0 !important; }
+.floating_frame { display: none; }
+.floating_frame_sep { display: block; }
+.isDesign td { background-color: #daeeee !important; }
+.show_designs_from_master { float: right; width: 12px; margin-right: 5px; }
+.multi_frame_led { width: 20px; }
+.subset_is_dnc { float: right; font-weight: 900; margin-right: 5px; }
+.plate-sticker-status-led { width: 20px; }
+.view_content_docs { height: 19px; }
+#projectDetailTable td a.text-led-data-repo-link { border-bottom: none; }
+tr td.group-approved { background-color: #ddf2e0 !important; }
+span.contact-info-wrap { font-weight: 300; margin-right: 15px; font-size: 12px; }
+img.on-impo-led:hover { cursor: pointer; }
+#main_content ul.impo-names-wrap li { font-size: 11px !important; }

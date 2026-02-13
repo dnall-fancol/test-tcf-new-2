@@ -1,0 +1,169 @@
+.clearfix:after {
+    content: ".";
+    visibility: hidden;
+    display: block;
+    height: 0;
+    clear: both;
+}
+
+h5 {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+h5, h6 {
+    color: #000;
+}
+
+.filter-form {
+    width: 100%;
+    display: block;
+}
+
+form.filter-form label, form.filter-form input {
+    float: left;
+    display: inline;
+    margin-right: 15px;
+}
+
+.filter-form-group input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.filter-form-group input[type="submit"] {
+    background-color: #fff;
+}
+
+#list_name {
+    margin-top: 15px;
+}
+
+.keyword {
+    margin-top: 5px;
+}
+
+p {
+    font-size: 13px;
+    color: #000;
+}
+
+.add-contact-list-form {
+    margin-top: 20px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+input, button, textarea {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #fff;
+}
+
+input[type="text"] {
+    width: 200px;
+}
+
+.contact-list-entry input[type="text"], .contact-list-entry textarea {
+    width: 96%;
+}
+
+.contact-list-entry textarea {
+    height: 100px;
+}
+
+.add-contact-list-form {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 97%;
+    margin-bottom: 25px;
+    margin-top: 0;
+}
+
+.add-contact-list-form-group {
+    margin-bottom: 15px;
+}
+
+.acceptable-project-contact-list {
+    font-size: 13px;
+    color: #000;
+    margin: 8px;
+}
+
+.acceptable-project-contact-list:before {
+    content: "• ";
+}
+
+.acceptable-project-contact-list:first-child {
+    margin-left: 0;
+}
+
+.acceptable-project-contact-list:last-child {
+    margin-right: 0;
+}
+
+.top-info {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.acceptable-project-contact-list-header {
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.recipients-list, .keywords-list {
+    width: auto;
+}
+
+.contact-list-entry-container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+    gap: 10px;
+}
+
+.contact-list-entry {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-list-entry-header {
+    margin-bottom: 15px;
+}
+
+.contact-list-entry-header h3, .contact-list-entry-header input {
+    display: inline;
+}
+
+.recipients-wrap, .keywords-wrap {
+    margin-top: 10px;
+}
+
+.add-recipient, .add-keyword {
+    margin-top: 10px;
+}
+
+.contact-list-entry-description, .contact-list-entry-include-editorial-team {
+    margin-bottom: 10px;
+}
+
+.recipients-header, .keywords-header, .description-header, .settings-header {
+    margin-top: 20px;
+}
+
+.add-contact-list-description {
+    width: 350px;
+    height: 200px;
+}

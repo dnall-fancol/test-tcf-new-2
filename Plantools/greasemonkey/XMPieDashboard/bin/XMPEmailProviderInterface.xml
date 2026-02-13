@@ -1,0 +1,980 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>XMPEmailProviderInterface</name>
+    </assembly>
+    <members>
+        <member name="T:EmailProviderExInterface.AutomaticAdors">
+            <summary>
+            Special ADOR Objects that can be overriden with Delivery Provider implementation, for example View in browser etc.
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.XMPIE_RECIPIENT_KEY_ADOR">
+            <summary>
+            Recipient Key
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.XMPIE_RI_PRIMARY_FIELD_ADOR_MAX_LENGTH">
+            <summary>
+            Maximum length of the Recipient Key ADOR
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_NAME_ADOR">
+            <summary>
+            Business name
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_ADDRESS_ADOR">
+            <summary>
+            Sender's address
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_CITY_ADOR">
+            <summary>
+            Sender's city name
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_STATE_ADOR">
+            <summary>
+            Sender's state
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_ZIPCODE_ADOR">
+            <summary>
+            Sender's ZIP code
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_COMPANY_COUNTRY_ADOR">
+            <summary>
+            Sender's country
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.CANSPAM_UNSUBSCRIBE_URL_ADOR">
+            <summary>
+            Unsubscribe URL for commercial emails
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.VIEW_IN_BROWSER">
+            <summary>
+            View in browser link
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.XMPIE_DYNAMIC_START_TAG">
+            <summary>
+            ADOR Object 'Start' tag 
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.AutomaticAdors.XMPIE_DYNAMIC_END_TAG">
+            <summary>
+            ADOR Object 'End' tag
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.AutomaticAdors.AutomaticAdorsDict">
+            <summary>
+            The dictionary containing ADOR Objects
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailGeneralParameters">
+            <summary>
+            General email parameters
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailGeneralParameters.Header">
+            <summary>
+            Email header
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailHeader">
+            <summary>
+            Email header
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailHeader.#ctor">
+            <summary>
+            Initializes an empty instance of the EmailHeader class.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailHeader.#ctor(EmailProviderExInterface.EmailHeader)">
+            <summary>
+            Initializes an empty instance of the EmailHeader class by using the specified EmailHeader class objects. 
+            </summary>
+            <param name="inEmailHeader">Email header object</param>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.Subject">
+            <summary>
+            The email message subject line.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.To">
+            <summary>
+            The list of email addresses of all email recipients.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.CC">
+            <summary>
+            The list of email addresses of all the carbon copy (CC) recipients.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.BCC">
+            <summary>
+            The list of email addresses of all the blind carbon copy (BCC) recipients.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.From">
+            <summary>
+            The 'From' address of the email message.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.ReplyTo">
+            <summary>
+            The 'ReplyTo' address of the email message.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailHeader.CharacterSet">
+            <summary>
+            The email message body encoding.
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailAddress">
+            <summary>
+            Email address of an email sender or recipient
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailAddress.#ctor">
+            <summary>
+            Initializes a new instance of the EmailAddress class. 
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailAddress.#ctor(EmailProviderExInterface.EmailAddress)">
+            <summary>
+            Initializes a new instance of the EmailAddress class using the specified address. 
+            </summary>
+            <param name="inEmailAddress">Email Address</param>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailAddress.Address">
+            <summary>
+            Email address
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailAddress.Display">
+            <summary>
+            Email address display name
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.ProxyInfo">
+            <summary>
+            Proxy information
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.ProxyInfo.#ctor">
+            <summary>
+            Initializes a new instance of the ProxyInfo class
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.HttpServer">
+            <summary>
+            The HTTP server name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.HttpPort">
+            <summary>
+            The HTTP port name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.HttpsServer">
+            <summary>
+            The HTTPS server name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.HttpsPort">
+            <summary>
+            The HTTPS port name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.FtpServer">
+            <summary>
+            The FTP server name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.ProxyInfo.FtpPort">
+            <summary>
+            The FTP port name
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderContext">
+            <summary>
+            uProduce data that can be used by the Delivery provider to perform various operations 
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_JobOutputFolder">
+            <summary>
+            Job output folder.
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_MachineID">
+            <summary>
+            Machine ID - unique ID of the current uProduce server
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_OldMachineID">
+            <summary>
+            Obsolete - old Machine ID
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_EstimatedRecordCount">
+            <summary>
+            Estimated record count
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_IsComposedBody">
+            <summary>
+            'True' if the email message body is created using the URL mechanism or a template.
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_IsTrackedJob">
+            <summary>
+            'True' if the job is tracked.
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderContext.EmailContextProperty_IsLinksClicksTracked">
+            <summary>
+            'True' if the links clicks in the email body are tracked.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.CustomerID">
+            <summary>
+            Customer ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.CustomerName">
+            <summary>
+            Customer name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.EmailProviderID">
+            <summary>
+            Delivery Provider ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.EmailProviderName">
+            <summary>
+            Delivery Provider name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.EmailContextProperties">
+            <summary>
+            A dictionary of additional email contexts, for example, email type (commercial or transactional)
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderContext.Proxy">
+            <summary>
+            Proxy information
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderTrackingContext">
+            <summary>
+            Produce tracking data that can be used by the Delivery Provider to perform various tracking operations 
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderSendContext">
+            <summary>
+            uProduce send data that can be used by the Delivery Provider to perform various tracking operations  
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.AccountID">
+            <summary>
+            Account ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.AccountName">
+            <summary>
+            Account name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.CampaignID">
+            <summary>
+            Campaign ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.CampaignName">
+            <summary>
+            Campaign name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.JobID">
+            <summary>
+            Job ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.JobName">
+            <summary>
+            Job name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.JobType">
+            <summary>
+            Job type
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderSendContext.PublicationID">
+            <summary>
+            (For future use) The publication list ID. If 0, the Account ID will be used instead.
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.JobTypeEnum">
+            <summary>
+            Job Type values
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.Send">
+            <summary>
+            Send emails - Batch mode
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.Test">
+            <summary>
+            Send emails - Test mode
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.Preflight">
+            <summary>
+            Preflight
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.Port">
+            <summary>
+            Port
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.OnDemand">
+            <summary>
+            Send email - On Demand mode
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.JobTypeEnum.TestProvider">
+            <summary>
+            Test Delivery Provider
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailMessagesTypeEnum">
+            <summary>
+            Report message type values
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailMessagesTypeEnum.IllegalAddress">
+            <summary>
+            Illegal address
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailMessagesTypeEnum.Unknown">
+            <summary>
+            Unknown error
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailAbortEnum">
+            <summary>
+            Abort reason values
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailAbortEnum.FatalError">
+            <summary>
+            Fatal error
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailAbortEnum.AbortRequest">
+            <summary>
+            User abort request
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailUtils">
+            <summary>
+            A set of email helper utilities that the Delivery Provider can use to display a message or to update tracking parameters.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailUtils.MessageReport(EmailProviderExInterface.EmailMessagesTypeEnum,System.String,System.String)">
+            <summary>
+            Report a message - attach a message to the uProduce job. This message can be viewed in the uProduce Dashboard Job Center.
+            </summary>
+            <param name="msgType">job message type, for example "Illegal address" or "Unknown error"</param>
+            <param name="recipientKey">Recipient key</param>
+            <param name="messageStr">The text of the job message</param>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailUtils.UpdateTrackingPrivateParameters(System.String)">
+            <summary>
+            Update tracking provider private parameters
+            </summary>
+            <param name="privParams">Delivery provider's private tracking parameters</param>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderServices">
+            <summary>
+            A set of utilities that can be used by the Delivery Provier, for example, to attach a message to the uProduce job. 
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.ReportJobMessage(System.Int32,EmailProviderExInterface.EmailProviderServices.JobMessageSeverity,System.String)">
+            <summary>
+            This method allows to report a message and attach it to the uProduce Job. This message can be viewed in the uProduce Dashboard Job Center.
+            </summary>
+            <param name="inJobID">Job ID</param>
+            <param name="inSeverity">Severity - Error, Warning or Information</param>
+            <param name="inMessage">The text of the job message</param>
+            <returns></returns>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderServices.EmailTrackingServices">
+            <summary>
+            A set of email helper utilities that the Delivery Provider can use to display a message or to update tracking parameters.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderServices.EmailSubscriberListServices">
+            <summary>
+            A set of email Subscriber List helper utilities that the Delivery Provider can use to display a message or to update tracking parameters.
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices">
+            <summary>
+            Email provider tracking services
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.AddEmailOpenedTrackingEvent(System.Int32,System.Int32,System.String,System.String,System.Nullable{System.DateTime},System.String,System.Boolean)">
+            <summary>
+            This method adds the 'Opened' tracking event to the database.
+            </summary>
+            <param name="inCampaignID">Campaign ID</param>
+            <param name="inJobID">Job ID</param>
+            <param name="inRecipientID">Recipient ID</param>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inUtcDate">Event Date</param>
+            <param name="inEmailProviderEventID">Provider event ID</param>
+            <param name="inIgnoreIfExist">If this parameter's value is TRUE, the event that already exists in the database will not be added.</param>
+            <returns>TRUE - If the event has been successfully added to the databalse, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.AddEmailFailedTrackingEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.String,System.Nullable{System.DateTime},System.String,System.Boolean)">
+            <summary>
+            Adds the 'Failed' tracking event to the database.
+            </summary>
+            <param name="inCampaignID">Campaign ID</param>
+            <param name="inJobID">Job ID</param>
+            <param name="inRecipientID">Recipient ID</param>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inFailureType">Failure Type</param>
+            <param name="inAdditionalInfo">Additional information</param>
+            <param name="inUtcDate">Event Date</param>
+            <param name="inEmailProviderEventID">Provider Event ID</param>
+            <param name="inIgnoreIfExist">If this parameter's value is TRUE, the event that already exists in the database will not be added.</param>
+            <returns>TRUE - If the event has been successfully added to the databalse, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.AddEmailUnsubscibedTrackingEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.String,System.Nullable{System.DateTime},System.String,System.Boolean)">
+            <summary>
+            Adds the 'Unsubscribed' tracking event to the database.
+            </summary>
+            <param name="inCampaignID">Campaign ID</param>
+            <param name="inJobID">Job ID</param>
+            <param name="inRecipientID">Recipient ID</param>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inUnsubscribeType">Unsubscribe Type</param>
+            <param name="inAdditionalInfo">Additional information</param>
+            <param name="inUtcDate">Event Date</param>
+            <param name="inEmailProviderEventID">Provider Event ID</param>
+            <param name="inIgnoreIfExist">If this parameter's value is TRUE, the event that already exists in the database will not be added.</param>
+            <returns>TRUE - If the event has been successfully added to the databalse, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.AddLinkClickedTrackingEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.Nullable{System.DateTime},System.String,System.Boolean)">
+            <summary>
+            This method adds the 'Email Link Clicked' tracking event to the database.
+            </summary>
+            <param name="inCampaignID">Campaign ID</param>
+            <param name="inJobID">Job ID</param>
+            <param name="inRecipientID">Recipient ID</param>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inURL">Email URL</param>
+            <param name="inUtcDate">Event Date</param>
+            <param name="inEmailProviderEventID">Provider event ID</param>
+            <param name="inIgnoreIfExist">If this parameter's value is TRUE, the event that already exists in the database will not be added.</param>
+            <returns>TRUE - If the event has been successfully added to the databalse, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.AddEmailTrackingEvent(System.Int32,System.Int32,System.String,System.String,System.String,System.Nullable{System.DateTime},System.String,System.Boolean,EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.TrackingEventProperty[])">
+            <summary>
+            Adds a custom 'Tracking' event to the database.
+            </summary>
+            <param name="inCampaignID">Campaign ID</param>
+            <param name="inJobID">Job ID</param>
+            <param name="inEventType">Event Type</param>
+            <param name="inRecipientID">Recipient ID</param>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inUtcDate">Event Date</param>
+            <param name="inEmailProviderEventID">Provider Event ID</param>
+            <param name="inIgnoreIfExist">If this parameter's value is TRUE, the event that already exists in the database will not be added.</param>
+            <param name="inProperties">Properties</param>
+            <returns>TRUE - If the event has been successfully added to the databalse, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.UpdateEmailProviderTrackingParameters(System.Int32,System.String)">
+            <summary>
+            Updates the Delivery Provider's tracking parameters.
+            </summary>
+            <param name="inEmailProviderID">Email Delivery Provider ID</param>
+            <param name="inParameters">Parameters</param>
+            <returns>TRUE - if the update succeeded, FALSE - otherwise</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.UpdateJobTrackingParameters(System.Int32,System.Int32,System.String)">
+            <summary>
+            Updates the Job tracking parameters.
+            </summary>
+            <param name="inJobID">Job ID</param>
+            <param name="inEmailProviderID">Email Delivery Provider ID</param>
+            <param name="inParameters">Parameters</param>
+            <returns>TRUE - if the update succeeded, FALSE - otherwise</returns>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.TrackingEventProperty">
+            <summary>
+            Tracking event property - used to specify additional information about the Tracking event. 
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.TrackingEventProperty.Name">
+            <summary>
+            The name of the property.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailProviderServices.EmailProviderTrackingServices.TrackingEventProperty.Value">
+            <summary>
+            The value of the property.
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderServices.EmailProviderSubscriberListServices">
+            <summary>
+            Email Provider Subscriber List Services
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderSubscriberListServices.GetEmailProviderSubscriberListID(System.Int32,System.Int32,System.Nullable{System.Int32})">
+            <summary>
+            Get Email Provider subscriber list ID
+            </summary>
+            <param name="inEmailProviderID">Email provider ID</param>
+            <param name="inAccountID">Account ID</param>
+            <param name="inPublicationID">Publication list ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderSubscriberListServices.UpdateEmailProviderSubscriberListID(System.String,System.Int32,System.Int32,System.Nullable{System.Int32})">
+            <summary>
+            Update Email Provider Subscriber List ID
+            </summary>
+            <param name="inEmailProviderSubscriberListID">Email Provider Subscriber List ID</param>
+            <param name="inEmailProviderID">Email Provider ID</param>
+            <param name="inAccountID">Account ID</param>
+            <param name="inPublicationID">Publication List ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderServices.EmailProviderSubscriberListServices.SyncEmailProviderSubscriberStatus(System.String,System.Int32,System.Boolean,System.Nullable{System.DateTime},System.String,System.Nullable{System.DateTime},System.String)">
+            <summary>
+            Synchronize Email Provider Subscriber Status
+            </summary>
+            <param name="inEmailAddress">Email Address</param>
+            <param name="inAccountID">Account ID</param>
+            <param name="inIsActive">True if the subscription is Active</param>
+            <param name="inUnsubscribedDate">Unsubscribed Date</param>
+            <param name="inUnsubscribedReason">The reason of un subscription</param>
+            <param name="inResubscribedDate">Resubscription date</param>
+            <param name="inCustomData">custom data</param>
+            <returns></returns>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderServices.JobMessageSeverity">
+            <summary>
+            Job message severity values: Error, Warning or Information
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderServices.JobMessageSeverity.Error">
+            <summary>
+            Error severity
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderServices.JobMessageSeverity.Warning">
+            <summary>
+            Warning severity
+            </summary>
+        </member>
+        <member name="F:EmailProviderExInterface.EmailProviderServices.JobMessageSeverity.Information">
+            <summary>
+            Information severity
+            </summary>
+        </member>
+        <member name="T:EmailProviderInterface.IEmbeddedEmailProvider">
+            <summary>
+            Note, must implement IEmailProvider and call Initialize prior to any methods, and Cleanup after..
+            </summary>
+        </member>
+        <member name="M:EmailProviderInterface.IEmailProviderInformation.GetStatus(System.Boolean)">
+            returns serialized EmailProviderUtils.EmailProviderStatus 
+        </member>
+        <member name="M:EmailProviderInterface.IEmailProviderInformation.GetVersionID">
+            returns version ID
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailComposedOnDemandProvider">
+            <summary>
+            Composed On-Demand Provider Interface<para>The Delivery Provider wishing to use different implementations for batch and On-Demand email send can implement the IEmailComposedOnDemandProvider interface in addition to the IEmailComposedProvider interface.</para>
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedOnDemandProvider.ComposedInitialize(System.String,EmailProviderExInterface.EmailProviderSendContext,EmailProviderExInterface.EmailComposedParameters,EmailProviderExInterface.AutomaticAdors@)">
+            <summary>
+            The Initialize method is called only once when the plug-in is loaded to allow the Delivery Provider implementation to initialize its resources. 
+            </summary>
+            <param name="inEmailProviderParameters">Email Provider parameters</param>
+            <param name="inContext">uProduce context</param>
+            <param name="inParameters">Future use</param>
+            <param name="inoutAutomaticAdors">ADOR Objects - the Delivery Provider can override the values of the ADOR Objects with its own values.</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedOnDemandProvider.ComposedOnDemandProcess(EmailProviderExInterface.EmailComposedProcessParameters)">
+            <summary>
+            The Process method is called for the On Demand recipient. The Delivery Provider implementation should send an email to this recipient.
+            </summary>
+            <param name="inParameters">The recipient email message information.</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedOnDemandProvider.ComposedFinalize">
+            <summary>
+            The Finalize method is called only once at the end of the email send process.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedOnDemandProvider.ComposedAbort(EmailProviderExInterface.EmailAbortEnum)">
+            <summary>
+            The Abort method is called  when an error occurs. This method allows the Delivery Provider implementation to clean up and close resources, if needed.
+            </summary>
+            <param name="inReason">The Abort reason</param>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailComposedProvider">
+             <summary>
+             Composed Delivery Provider Interface<para>This interface can be used when working with Delivery Providers that do not support email composition from a template. These Delivery Providers can only send pre-composed email messages.</para>
+             </summary>
+            <example>In the following code sample we implement a Composed Delivery Provider that sends the emails using SMTP.
+            <!-- Failed to insert some or all of included XML --><include file="V:\PersonalTouch\SDK\EmailProviderSDK\Doc\CodeSample.xml" path="MyDocs/MyMembers[@name=&quot;IEmailComposedProviderCode&quot;]/*"/>
+            </example>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailProvider">
+            <summary>
+            Email Provider Interface <para>This is the base class for the XMPie Email Interfaces.</para>
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProvider.EmailServices">
+            <summary>
+            Email services - a set of utilities that can be used by the Delivery Provier, for example, to attach a message to the uProduce job. 
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedProvider.ComposedInitialize(System.String,EmailProviderExInterface.EmailProviderSendContext,EmailProviderExInterface.EmailComposedParameters,EmailProviderExInterface.AutomaticAdors@)">
+            <summary>
+            The ComposedInitialize method is called only once when the plug-in is loaded to allow the Delivery Provider implementation to initialize its resources. 
+            </summary>
+            <param name="inEmailProviderParameters">Email Delivery Provider private parameters</param>
+            <param name="inContext">uProduce context containing data that can be used by the Delivery Provider to perform various operations.</param>
+            <param name="inParameters">For future use</param>
+            <param name="inoutAutomaticAdors">ADOR Objects that are used to allow email sending, for example, CAN-SPAM Act ADORs, View in Browser, etc. The Delivery Provider can override the ADOR Object values with its own values.</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedProvider.ComposedProcess(EmailProviderExInterface.EmailComposedProcessParameters)">
+            <summary>
+            The Process method is called for every recipient. The Delivery Provider can send an email for each recipient, or save the recipient data and send email batches instead.
+            </summary>
+            <param name="inParameters">The recipient email message information, such as, Email header, email message body, recipient ID, etc.</param>		
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedProvider.ComposedFinalize">
+            <summary>
+            The Finalize method is called only once at the end of the email send process. 
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailComposedProvider.ComposedAbort(EmailProviderExInterface.EmailAbortEnum)">
+            <summary>
+            The Abort method is called  when an error occurs during the email send process or when a user decides to abort the process. This method allows the Delivery provider to clean up and close its resources if needed.
+            </summary>
+            <param name="inReason">The reason for the abort</param>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailComposedParameters">
+            <summary>
+            Composed parameters - for future use
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailComposedProcessParameters">
+            <summary>
+            Composed process parameters. This class contains email message data, such as recipient ID, header, message body, etc.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailComposedProcessParameters.RecipientID">
+            <summary>
+            Recipient ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailComposedProcessParameters.Header">
+            <summary>
+            Email header
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailComposedProcessParameters.HTMLComposedBody">
+            <summary>
+            Composed HTML message body
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailComposedProcessParameters.TEXTComposedBody">
+            <summary>
+            Composed Text message body
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailProviderUserControl">
+            <summary>
+            Email Provider User Control<para>This class is used to implement the Delivery Provider Settings user control.</para><para>The user control is displayed in uProduce Dashboard (<b>Settings->Delivery Providers</b>) and contains the private parameters of the Delivery Provider (for example, SMTP server name, user name, etc.).</para>
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailProviderUserControl.InitControls">
+            <summary>
+            Allows the Delivery Provider implementation to initialize the controls in the user control.
+            </summary>
+            <returns>For internal use. This function should return NULL.</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailProviderUserControl.ValidatePage">
+            <summary>
+            Allows the Delivery Provider to validate the Delivery Provider Settings page before saving.
+            </summary>
+            <returns>TRUE - if the page is valid, FALSE - otherwise.</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailProviderUserControl.PopulateControlValues">
+            <summary>
+            Allows the Delivery Provider to populate the control values in the User Control.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailProviderUserControl.SaveControlValues">
+            <summary>
+            Allows the Delivery Provider to save the control's values.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailProviderUserControl.Test">
+            <summary>
+            If the Delivery Provider supports the Email Test option, this function is called when the user clicks the <b>Test</b> button in the <b>New/Edit Delivery Provider</b> window in uProduce Dashboard.
+            </summary>
+            <returns> TRUE - if the email send succeeded, FALSE - otherwise.</returns>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProviderUserControl.DeliveryProviderID">
+            <summary>
+            Delivery Provider ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProviderUserControl.Name">
+            <summary>
+            Delivery Provider Name
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProviderUserControl.TypeID">
+            <summary>
+            Delivery Provider Type ID. In custom implementations the ID values start from 1000.
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProviderUserControl.DeliveryProviderParameters">
+            <summary>
+            Delivery Provider private parameters
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.IEmailProviderUserControl.SupportTest">
+            <summary>
+            This property returns 'True' if the Delivery Provider implements the 'Test' option. The 'Test' option allows to test the email sending for a single email address.
+            <para>In uProduce Dashboard, the <b>Test</b> button is available in the <b>Edit/New Delivery Provider</b> window.</para>
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailTemplateOnDemandProvider">
+            <summary>
+            Template On Demand Provider Interface<para>The Delivery Provider wishing to use different implementations for batch and On Demand email send, can implement the IEmailTemplateOnDemandProvider interface in addition to the IEmailTemplateProvider interface.</para>
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateOnDemandProvider.TemplateInitialize(System.String,EmailProviderExInterface.EmailProviderSendContext,EmailProviderExInterface.EmailTemplateParameters,EmailProviderExInterface.AutomaticAdors)">
+            <summary>
+            The Initialize method is called only once when the plug-in is loaded to allow the Delivery Provider implementation to initialize its resources. 
+            </summary>
+            <param name="inEmailProviderParameters">Email Provider parameters</param>
+            <param name="inContext">uProduce context</param>
+            <param name="inParameters">Template parameters</param>
+            <param name="inAutomaticAdors">ADOR Objects - the Delivery Provider can override the values of the ADOR Objects with its own values.</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateOnDemandProvider.TemplateOnDemandProcess(EmailProviderExInterface.EmailTemplateProcessParameters)">
+            <summary>
+            The Process method is called for the On Demand recipient. The Delivery Provider implementation should send an email to this recipient.
+            </summary>
+            <param name="inParameters">Process parameters</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateOnDemandProvider.TemplateFinalize">
+            <summary>
+            The Finalize method is called only once at the end of the email send process.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateOnDemandProvider.TemplateAbort(EmailProviderExInterface.EmailAbortEnum)">
+            <summary>
+            The Abort method is called  when an error occurs. This method allows the Delivery Provider implementation to clean up and close resources, if needed
+            </summary>
+            <param name="inReason">The Abort reason.</param>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailTemplateProvider">
+             <summary>
+             Email Template Delivery Provider<para>The Template plug-in can be used by Delivery Providers that know how to compose the email from a template and a list of recipients with ADOR values.</para>
+             </summary>
+            <example>In the following code sample, we implement a Template Delivery Provider that creates a text file containing a template and a CSV file with the recipients' information.
+            <!-- Failed to insert some or all of included XML --><include file="V:\PersonalTouch\SDK\EmailProviderSDK\Doc\CodeSample.xml" path="MyDocs/MyMembers[@name=&quot;IEmailTemplateProviderCode&quot;]/*"/>
+            </example>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateProvider.TemplateInitialize(System.String,EmailProviderExInterface.EmailProviderSendContext,EmailProviderExInterface.EmailTemplateParameters,EmailProviderExInterface.AutomaticAdors)">
+            <summary>
+            The Initialize method is called only once when the plug-in is loaded to allow the Delivery Provider implementation to initialize its resources.  
+            </summary>
+            <param name="inEmailProviderParameters">Email Provider parameters</param>
+            <param name="inContext">uProduce context</param>
+            <param name="inParameters">Template parameters</param>
+            <param name="inAutomaticAdors">ADOR Objects - the Delivery Provider can override the values of the ADOR Objects with its own values.</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateProvider.TemplateProcess(EmailProviderExInterface.EmailTemplateProcessParameters)">
+            <summary>
+            The Process method is called for the On Demand recipient. The Delivery Provider implementation should send an email to this recipient.
+            </summary>
+            <param name="inParameters">Process parameters</param>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateProvider.TemplateFinalize">
+            <summary>
+            The Finalize method is called only once at the end of the email send process.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTemplateProvider.TemplateAbort(EmailProviderExInterface.EmailAbortEnum)">
+            <summary>
+            The Abort method is called  when an error occurs. This method allows the Delivery Provider implementation to clean up and close resources, if needed.
+            </summary>
+            <param name="inReason">The Abort reason.</param>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailTemplateParameters">
+            <summary>
+            Email Template parameters
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailTemplateParameters.Header">
+            <summary>
+            Header
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailTemplateParameters.HTMLTemplateBody">
+            <summary>
+            HTML template body
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailTemplateParameters.TEXTTemplateBody">
+            <summary>
+            Text template body
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailTemplateProcessParameters">
+            <summary>
+            Email Template process parameters
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailTemplateProcessParameters.RecipientID">
+            <summary>
+            Recipient ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.EmailTemplateProcessParameters.DynamicObjects">
+            <summary>
+            ADOR Objects dictionary
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.IEmailTrackingProvider">
+             <summary>
+             Tracking provider<para> This interface allows the Delivery Provider to add tracking events to the uProduce database.</para>
+             <para>The Tracking implementation is called every hour in order to update the tracked events using the EmailServices API.</para>
+             </summary>
+             <example>In the following code sample, we add a Tracking implementation to the XMPie Email Plug-in. <note>The same code can be added either to the Composed plug-in or to the Template plug-in.</note>
+            <!-- Failed to insert some or all of included XML --><include file="V:\PersonalTouch\SDK\EmailProviderSDK\Doc\CodeSample.xml" path="MyDocs/MyMembers[@name=&quot;IEmailTrackingProviderCode&quot;]/*"/>
+            </example>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTrackingProvider.TrackingInitialize(System.String,System.String,EmailProviderExInterface.EmailProviderTrackingContext)">
+            <summary>
+            The Initialize method is called to initalize Delivery Provider's resources.
+            </summary>
+            <param name="inEmailProviderParameters">Email Provider parameters</param>
+            <param name="inEmailProviderTrackingParameters">Email Provider tracking parameters</param>
+            <param name="inContext">uProduce context</param>
+            <returns>TRUE - if the Initialize succeeded, FALSE - otherwise.</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTrackingProvider.TrackingProcess(EmailProviderExInterface.JobTrackingParameters)">
+            <summary>
+            The Process method is called to allow the Delivery Provider to update the tracking events.
+            </summary>
+            <param name="inJobTrackingParameters">Job Tracking parameters, such as Job ID, Campaign ID, etc.</param>
+            <returns>TRUE - if the Process succeeded, FALSE - otherwise.</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTrackingProvider.TrackingFinalize">
+            <summary>
+            The Finalize method is called only once at the end of the email process.
+            </summary>
+            <returns>TRUE - if the Finalize succeeded, FALSE - otherwise.</returns>
+        </member>
+        <member name="M:EmailProviderExInterface.IEmailTrackingProvider.TrackingAbort(EmailProviderExInterface.EmailAbortEnum)">
+            <summary>
+            The Abort method is called  when an error occurs. This method allows the Delivery Provider to clean up and close resources, if needed.
+            </summary>
+            <param name="inReason">The Abort reason.</param>
+        </member>
+        <member name="T:EmailProviderExInterface.JobTrackingParameters">
+            <summary>
+            Job tracking parameters
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.JobTrackingParameters.JobID">
+            <summary>
+            Job ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.JobTrackingParameters.CampaignID">
+            <summary>
+            Campaign ID
+            </summary>
+        </member>
+        <member name="P:EmailProviderExInterface.JobTrackingParameters.EmailProviderParameters">
+            <summary>
+            Delivery Provider parameters 
+            </summary>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderBaseException">
+            <summary>
+            Email Delivery Provider exception. If the Delivery Provider encounters an error, it can return an exception to stop the email process.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderBaseException.#ctor">
+            <summary>
+            Email Provider Base Exception
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderBaseException.#ctor(System.String)">
+            <summary>
+            Email Provider Base Exception 
+            </summary>
+            <param name="message">Exception message</param>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderFatalErrorException">
+            <summary>
+            Email Delivery Provider fatal error exception. This exception stops the email send process.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderFatalErrorException.#ctor">
+            <summary>
+            Email Provider Fatal Error Exception
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderFatalErrorException.#ctor(System.String)">
+            <summary>
+            Email Provider Fatal Error Exception
+            </summary>
+            <param name="message">Exception message</param>
+        </member>
+        <member name="T:EmailProviderExInterface.EmailProviderProcessException">
+            <summary>
+            Email Provider Process Exception. This exception stops the email send process for the current recipient. The sending operation will continue for all the other recipients.
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderProcessException.#ctor">
+            <summary>
+            Email Provider Process Exception
+            </summary>
+        </member>
+        <member name="M:EmailProviderExInterface.EmailProviderProcessException.#ctor(System.String)">
+            <summary>
+            Email Provider Process Exception
+            </summary>
+            <param name="message">Exception message</param>
+        </member>
+    </members>
+</doc>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
